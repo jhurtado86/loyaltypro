@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Home Services in [City 2], [ST] | Your Business Name</title>
-  <meta name="description" content="Professional home services in [City 2], [ST] — same-day appointments, free estimates, and clear, upfront pricing. Call Your Business Name at (555) 000-0000." />
-  <meta name="keywords" content="home services [City 2] [ST], home services [City 2], local home services [City 2], mobile home services [City 2], professional home services [City 2], home services near me [City 2], Your Business Name [City 2]" />
+  <title>Service One in [City] &amp; [Region] | Your Business Name</title>
+  <meta name="description" content="Professional Service One in [City], [ST] and across the [Region]. Same-day service and free estimates. Call Your Business Name at (555) 000-0000." />
+  <meta name="keywords" content="Service One [City] [ST], Service One [Region], Service One Pharr, Service One McAllen, home services [City] [ST], Your Business Name" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <link rel="canonical" href="https://yourbusiness.com/areas/city-two.html" />
+  <link rel="canonical" href="https://yourbusiness.com/services/income-tax-preparation.html" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Home Services in [City 2], [ST] | Your Business Name" />
-  <meta property="og:description" content="Professional home services in [City 2], [ST]. Same-day appointments, free estimates, clear upfront pricing, and mobile service to your door. Call (555) 000-0000." />
-  <meta property="og:url" content="https://yourbusiness.com/areas/city-two.html" />
+  <meta property="og:title" content="Service One in [City] &amp; [Region] | Your Business Name" />
+  <meta property="og:description" content="Professional Service One in [City], [ST]. Same-day service, free estimates, mobile to your door. Call Your Business Name at (555) 000-0000." />
+  <meta property="og:url" content="https://yourbusiness.com/services/income-tax-preparation.html" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://placehold.co/1200x630" /><!-- PLACEHOLDER: create 1200×630 social share image -->
   <meta property="og:image:width" content="1200" />
@@ -22,8 +22,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Home Services in [City 2], [ST] | Your Business Name" />
-  <meta name="twitter:description" content="Professional home services in [City 2], [ST]. Same-day appointments, free estimates, and clear, upfront pricing. Call (555) 000-0000." />
+  <meta name="twitter:title" content="Service One in [City] &amp; [Region] | Your Business Name" />
+  <meta name="twitter:description" content="Professional Service One in [City], [ST]. Same-day service, free estimates, mobile to your door. Call Your Business Name at (555) 000-0000." />
   <meta name="twitter:image" content="https://placehold.co/1200x630" /><!-- PLACEHOLDER: same 1200×630 image -->
 
   <script src="https://cdn.tailwindcss.com"></script>
@@ -385,7 +385,7 @@
         max-width: none !important; margin-left: 0 !important; margin-right: 0 !important;
         padding-left: clamp(48px, 5vw, 96px) !important; padding-right: 0 !important;
       }
-      .hero-text-block { max-width: 600px !important; }
+      .hero-text-block { max-width: 580px !important; }
     }
 
     /* ── Scrollbar ── */
@@ -457,37 +457,39 @@
       background: rgba(255,255,255,0.12); border-color: rgba(var(--color-accent-rgb), 0.45); transform: translateY(-1px);
     }
 
-    /* ---- Why-Us section: deep-navy treatment (page rhythm, matches insurance) ---- */
-    #why-us.dark-section {
-      background:
-        radial-gradient(ellipse 90% 70% at 12% 0%,   rgba(var(--color-dark-rgb), 0.20) 0%, transparent 55%),
-        radial-gradient(ellipse 85% 65% at 100% 100%, rgba(var(--color-accent-rgb), 0.08) 0%, transparent 52%),
-        var(--color-dark);
-    }
     #insurance strong { color: var(--color-accent) !important; }
   </style>
 
-  <!-- LocalBusiness ref — same @id as the homepage business entity (NOT a re-declaration). Single-city areaServed. -->
+  <!-- Service Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "[BUSINESS @TYPE]",
-    "@id": "https://yourbusiness.com/#business",
-    "name": "Your Business Name",
-    "url": "https://yourbusiness.com/",
-    "telephone": "+15550000000",
-    "email": "hello@yourbusiness.com",
-    "description": "Professional home services in [City 2], [ST] — covering all six core services, with same-day appointments, free estimates, and mobile service across [City 2] and the [Region].",
-    "areaServed": {
-      "@type": "City",
-      "name": "[City 2]",
-      "containedInPlace": { "@type": "State", "name": "[State]" }
+    "@type": "Service",
+    "name": "Income Tax Preparation",
+    "description": "Professional Service One in [City], [ST] and across the [Region]. Same-day service, free estimates, and clear upfront pricing. Serving San Juan, Pharr, McAllen, Edinburg, and Mission.",
+    "url": "https://yourbusiness.com/services/income-tax-preparation.html",
+    "provider": {
+      "@type": "[BUSINESS @TYPE]",
+      "@id": "https://yourbusiness.com/#business",
+      "name": "Your Business Name",
+      "telephone": "+15550000000",
+      "email": "hello@yourbusiness.com"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "[City]",   "containedInPlace": { "@type": "State", "name": "[State]" } },
+      { "@type": "City", "name": "Pharr",  "containedInPlace": { "@type": "State", "name": "[State]" } },
+      { "@type": "City", "name": "McAllen",   "containedInPlace": { "@type": "State", "name": "[State]" } },
+      { "@type": "City", "name": "Edinburg",     "containedInPlace": { "@type": "State", "name": "[State]" } },
+      { "@type": "City", "name": "Mission",  "containedInPlace": { "@type": "State", "name": "[State]" } }
+    ],
+    "offers": {
+      "@type": "Offer",
+      "description": "Free estimates and clear, upfront pricing - call for a quote."
     }
   }
   </script>
 
-  <!-- FAQPage Structured Data — REQUIRED on every city page (min 4 city-scoped
-       Q&As). Keep in sync with the visible #faq section (CITY-SWAP: faq zone). -->
+  <!-- FAQPage Structured Data (min 6 Q&As — replace placeholder tokens per client) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -495,35 +497,33 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Do you come to me in [City 2]?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Our team runs mobile service across all of [City 2], so most jobs happen at your home, office, or wherever works for you. Prefer to reach us another way? Just call and we'll sort it out."
-        }
+        "name": "[Question 1 about Service One in [City]?]",
+        "acceptedAnswer": { "@type": "Answer", "text": "[Answer 1]" }
       },
       {
         "@type": "Question",
-        "name": "How fast can you get to my [City 2] job?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Most [City 2] jobs are same-day. Call in the morning and we can usually take care of it by that afternoon, depending on what the job needs."
-        }
+        "name": "[Question 2 about Service One in [City]?]",
+        "acceptedAnswer": { "@type": "Answer", "text": "[Answer 2]" }
       },
       {
         "@type": "Question",
-        "name": "How much will the job cost?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Every job is quoted up front. We look at what you need, explain your options, and give you a clear price before any work begins — no surprises after the fact."
-        }
+        "name": "[Question 3 about Service One in [City]?]",
+        "acceptedAnswer": { "@type": "Answer", "text": "[Answer 3]" }
       },
       {
         "@type": "Question",
-        "name": "My problem seems small — should I wait?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Usually not. Small problems tend to get bigger — and more expensive — the longer they wait. Most jobs are quick and quoted upfront, so it's worth calling early."
-        }
+        "name": "[Question 4 about Service One in [City]?]",
+        "acceptedAnswer": { "@type": "Answer", "text": "[Answer 4]" }
+      },
+      {
+        "@type": "Question",
+        "name": "[Question 5 about Service One in [City]?]",
+        "acceptedAnswer": { "@type": "Answer", "text": "[Answer 5]" }
+      },
+      {
+        "@type": "Question",
+        "name": "[Question 6 about Service One in [City]?]",
+        "acceptedAnswer": { "@type": "Answer", "text": "[Answer 6]" }
       }
     ]
   }
@@ -536,8 +536,8 @@
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://yourbusiness.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://yourbusiness.com/#service-area" },
-      { "@type": "ListItem", "position": 3, "name": "[City 2]", "item": "https://yourbusiness.com/areas/city-two.html" }
+      { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://yourbusiness.com/#services" },
+      { "@type": "ListItem", "position": 3, "name": "Income Tax Preparation", "item": "https://yourbusiness.com/services/income-tax-preparation.html" }
     ]
   }
   </script>
@@ -565,12 +565,10 @@
             <svg class="nav-chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown-menu" aria-label="Services">
-            <a href="/services/service-one.html">Service One</a>
-            <a href="/services/service-two.html">Service Two</a>
-            <a href="/services/service-three.html">Service Three</a>
-            <a href="/services/service-four.html">Service Four</a>
-            <a href="/services/service-five.html">Service Five</a>
-            <a href="/services/service-six.html">Service Six</a>
+            <a href="/services/income-tax-preparation.html" aria-current="page">Income Tax Preparation</a>
+            <a href="/services/credit-repair.html">Credit Repair</a>
+            <a href="/services/insurance.html">Insurance</a>
+            <a href="/services/notary-public.html">Certified Notary Public</a>
           </div>
         </div>
         <!-- SHARED ZONE: Areas We Serve dropdown — do NOT modify during
@@ -581,12 +579,11 @@
             <svg class="nav-chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown-menu" aria-label="Areas We Serve">
-            <a href="/areas/city-one.html" aria-current="page">[City]</a>
-            <a href="/areas/city-two.html">[City 2]</a>
-            <a href="/areas/city-three.html">[City 3]</a>
-            <a href="/areas/city-four.html">[City 4]</a>
-            <a href="/areas/city-five.html">[City 5]</a>
-            <a href="/areas/city-six.html">[City 6]</a>
+            <a href="/areas/san-juan.html">[City]</a>
+            <a href="/areas/pharr.html">Pharr</a>
+            <a href="/areas/mcallen.html">McAllen</a>
+            <a href="/areas/edinburg.html">Edinburg</a>
+            <a href="/areas/mission.html">Mission</a>
           </div>
         </div>
         <!-- END SHARED ZONE: Areas We Serve dropdown -->
@@ -618,12 +615,10 @@
           <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
         <div id="mobile-services-submenu" class="mobile-services-submenu">
-          <a href="/services/service-one.html">Service One</a>
-          <a href="/services/service-two.html">Service Two</a>
-          <a href="/services/service-three.html">Service Three</a>
-          <a href="/services/service-four.html">Service Four</a>
-          <a href="/services/service-five.html">Service Five</a>
-          <a href="/services/service-six.html">Service Six</a>
+          <a href="/services/income-tax-preparation.html" aria-current="page">Income Tax Preparation</a>
+          <a href="/services/credit-repair.html">Credit Repair</a>
+          <a href="/services/insurance.html">Insurance</a>
+          <a href="/services/notary-public.html">Certified Notary Public</a>
         </div>
         <!-- SHARED ZONE: Areas We Serve dropdown — do NOT modify during
              city-page clone-and-localize pass. All city entries constant. -->
@@ -632,12 +627,11 @@
           <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
         <div id="mobile-areas-submenu" class="mobile-services-submenu">
-          <a href="/areas/city-one.html" aria-current="page">[City]</a>
-          <a href="/areas/city-two.html">[City 2]</a>
-          <a href="/areas/city-three.html">[City 3]</a>
-          <a href="/areas/city-four.html">[City 4]</a>
-          <a href="/areas/city-five.html">[City 5]</a>
-          <a href="/areas/city-six.html">[City 6]</a>
+          <a href="/areas/san-juan.html">[City]</a>
+          <a href="/areas/pharr.html">Pharr</a>
+          <a href="/areas/mcallen.html">McAllen</a>
+          <a href="/areas/edinburg.html">Edinburg</a>
+          <a href="/areas/mission.html">Mission</a>
         </div>
         <!-- END SHARED ZONE: Areas We Serve dropdown -->
         <!-- OPTIONAL MODULE LINK (mobile nav, #insurance): re-enable with the Insurance module: <a href="/#insurance" class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Insurance</a> -->
@@ -655,14 +649,14 @@
   <!-- ============================================================
        HERO
   ============================================================ -->
-  <section class="hero-bg relative min-h-screen flex items-center overflow-hidden" style="padding-top: clamp(88px, 14vw, 128px); padding-bottom: clamp(56px, 8vw, 96px);" aria-label="Home Services in [City 2], [ST]">
+    <section class="hero-bg relative min-h-screen flex items-center overflow-hidden" style="padding-top: clamp(88px, 14vw, 128px); padding-bottom: clamp(56px, 8vw, 96px);" aria-label="Service One in [City]">
 
     <!-- OFF-LIMITS: hero-background — dedicated named file only, never a content photo -->
     <img
       src="https://placehold.co/1920x1080"
-      alt="Professional home services in [City 2], [ST] — Your Business Name serving the [Region]"
+      alt="Service One by Your Business Name in [City]"
       fetchpriority="high"
-      style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; z-index: 0;"
+      style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 65% center; z-index: 0;"
     />
 
     <!-- Overlay -->
@@ -681,22 +675,23 @@
         <nav class="breadcrumb mb-5" aria-label="Breadcrumb">
           <a href="/">Home</a>
           <span class="sep" aria-hidden="true">/</span>
-          <a href="/#service-area">Service Areas</a>
+          <a href="/#services">Services</a>
           <span class="sep" aria-hidden="true">/</span>
-          <span class="current">[City 2]</span>
+          <span class="current">Income Tax Preparation</span>
         </nav>
 
 
         <!-- Eyebrow -->
-        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-line); margin-bottom: 20px; text-shadow: 0 1px 8px rgba(0,0,0,0.45);">Trusted Local Home Services</p>
+        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-line); margin-bottom: 20px; text-shadow: 0 1px 8px rgba(0,0,0,0.45);">Our Services — [City] &amp; [Region]</p>
 
         <h1 class="font-display text-white mb-5" style="font-size: clamp(2.4rem, 6vw, 3.8rem); letter-spacing: -0.03em; line-height: 1.06; font-weight: 800; text-shadow: 0 2px 24px rgba(0,0,0,0.45);">
-          Home Services<br />
-          <span style="color: var(--color-accent-bright);">in [City 2], [ST]</span>
+          Service One<br />
+          in [City] —<br />
+          <span style="color: var(--color-accent-bright);">Done Right the First Time.</span>
         </h1>
 
         <p class="mb-8 max-w-xl" style="color: rgba(255,255,255,0.88); font-size: clamp(1rem, 2.2vw, 1.125rem); line-height: 1.72; text-shadow: 0 1px 8px rgba(0,0,0,0.35);">
-          Looking for reliable home services in [City 2]? Your Business Name shows up on time, works clean, and treats your home like our own. Same-day appointments, fair pricing, and every job <strong style="color: var(--color-bg);">handled start to finish by our own crew</strong>.
+          Our team handles your Service One from start to finish — clear, upfront pricing, careful work, and a result you'll be glad you called for. <strong style="color: var(--color-bg);">Serving [City] and the surrounding [Region]</strong>, with free estimates on every job.
         </p>
 
         <!-- CTAs -->
@@ -725,13 +720,13 @@
           <div class="w-px" style="background: rgba(255,255,255,0.14);"></div>
           <div>
             <div class="font-display font-bold text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Free</div>
-            <div class="text-muted text-sm mt-0.5">Free Estimates</div>
+            <div class="text-muted text-sm mt-0.5">Estimates</div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Ember accent bridge -->
+    <!-- Accent bridge -->
     <div class="absolute bottom-0 left-0 right-0 z-20" style="height: 4px; background: linear-gradient(90deg, transparent 0%, var(--color-accent) 18%, var(--color-accent) 82%, transparent 100%); opacity: 0.90;"></div>
   </section>
 
@@ -740,83 +735,59 @@
   ============================================================ -->
   <main id="main-content">
 
-    <!-- SECTION: intro -->
-    <div class="divider"></div>
-    <!-- CITY-SWAP: intro — replace city name, opening hook, distance reference -->
-    <section id="intro" class="section-dark atmo wash-navy-tr py-20" aria-label="Local home services in [City 2]">
+    <!-- SECTION: intro (single column, no photo) -->
+    <section class="section-mid atmo wash-navy-tr py-20" aria-label="About Service One in [City]">
       <div class="max-w-3xl mx-auto px-5 text-center fade-up">
         <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 14px;">[City 2], [ST] · The [Region]</p>
+        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 14px;">Service One · [City], [ST]</p>
         <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.1;">
-          Your Local Home Services Team in [City 2]
+          Professional Service One in [City]
         </h2>
         <p class="text-muted text-lg mb-4" style="line-height: 1.7;">
-          Your Business Name is based right here in [City 2]. We are not a call center or an out-of-town franchise — we live and work in the [Region], and when you call, you talk to the same team that does the work.
-        </p>
-        <p class="text-muted text-lg mb-4" style="line-height: 1.7;">
-          Homes in the [Region] take a beating from the weather, and small problems do not stay small for long. Put off a repair and it usually costs more later — we know how fast you need it handled.
+          Your Business Name handles Service One for homes and businesses across [City] and the surrounding [Region]. We come to you, quote up front, and stand behind clean, careful work.
         </p>
         <p class="text-muted text-lg" style="line-height: 1.7;">
-          From [Neighborhood] to the [Highway] corridor and out toward [Landmark], our team keeps [City 2] homes in good shape. Most jobs are done the same day you call.
+          Below is what the job covers, how our team works, and answers to the questions [City] customers ask most.
         </p>
       </div>
     </section>
-    <!-- END CITY-SWAP: intro -->
 
     <div class="divider"></div>
 
-    <!-- SECTION: coverage split (text left / photo right) -->
-    <section class="section-mid atmo wash-navy-br py-24" aria-label="[City 2] neighborhoods Your Business Name serves">
+    <section class="section-dark atmo wash-navy-tr py-24" aria-label="What Our Service One Covers in [City]">
       <div class="max-w-6xl mx-auto px-5">
         <div class="grid lg:grid-cols-2 gap-14 items-center">
 
-          <!-- Text left -->
-          <div class="fade-up lg:order-1">
-            <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 14px;">Coverage Across [City 2]</p>
+          <div class="fade-up lg:order-1" style="transition-delay: 0.1s;">
+            <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 14px;">Service One in [City]</p>
             <h2 class="font-display text-4xl lg:text-[2.5rem] font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.12;">
-              Home Services in Every [City 2] Neighborhood
+              What Our Service One Covers in [City]
             </h2>
-            <p class="text-muted text-lg mb-6" style="line-height: 1.7;">
-              From one side of town to the other, our team covers all of [City 2]. Here is where [City 2] homeowners find us most.
-            </p>
-            <!-- CITY-SWAP: local-anchors — replace highways/neighborhoods/landmarks -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">[City 2] &amp; central neighborhoods</div>
-                  <p class="text-sm" style="color: var(--color-muted); line-height: 1.6;">Our home turf — jobs in central [City 2] near [Landmark] are usually same-day.</p>
-                </div>
+            <p class="text-muted text-lg mb-5" style="line-height: 1.7;">This is placeholder copy for Service One. Describe the problem this service solves for the customer, what's included, and why it matters — the way you'd explain it to a neighbor.</p>
+            <p class="text-muted text-lg mb-7" style="line-height: 1.7;">Our team handles Service One across [City] and the surrounding [Region] every day. We come to you, work on schedule, and give you a clear quote before any work starts.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 mt-2 mb-2">
+              <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted); line-height: 1.6;">
+                <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                You've noticed the first warning signs
               </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Downtown [City 2]</div>
-                  <p class="text-sm" style="color: var(--color-muted); line-height: 1.6;">Homes and businesses across downtown [City 2], handled on-site.</p>
-                </div>
+              <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted); line-height: 1.6;">
+                <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                A quick fix hasn't held up
               </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">The [Highway] corridor</div>
-                  <p class="text-sm" style="color: var(--color-muted); line-height: 1.6;">Quick to reach along the [Highway] — we cover the busy [City 2] corridors.</p>
-                </div>
+              <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted); line-height: 1.6;">
+                <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                You want it handled right the first time
               </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Out toward [Landmark]</div>
-                  <p class="text-sm" style="color: var(--color-muted); line-height: 1.6;">Out toward [Landmark] and the edge of town, same fast turnaround.</p>
-                </div>
+              <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted); line-height: 1.6;">
+                <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                You'd rather not put it off any longer
               </div>
             </div>
-            <!-- END CITY-SWAP: local-anchors -->
           </div>
 
-          <!-- Photo right -->
           <div class="fade-up lg:order-2">
             <div class="photo-frame">
-              <img src="https://placehold.co/1200x900" alt="Home services in [City 2] by Your Business Name" loading="lazy" />
+              <img src="https://placehold.co/1200x900" alt="Service One in [City] by Your Business Name" loading="lazy" />
             </div>
           </div>
 
@@ -824,165 +795,250 @@
       </div>
     </section>
 
-    <!-- SECTION: why-us -->
-    <!-- CITY-SWAP: why-city — replace the "why [City 2] chooses us" angle -->
-    <section id="why-us" class="dark-section atmo py-24" aria-label="Why [City 2] chooses Your Business Name">
-      <div class="max-w-4xl mx-auto px-5">
-        <div class="text-center mb-10 fade-up">
-          <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-          <h2 class="font-display text-4xl font-bold text-white mb-4" style="letter-spacing: -0.03em; line-height: 1.1;">
-            Why [City 2] Chooses Your Business Name
-          </h2>
-          <p class="text-muted text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
-            Your Business Name was built on honesty, attention to detail, and dedication. Every job gets the same care — the kind that keeps [City 2] coming back.
-          </p>
-        </div>
-        <div class="grid sm:grid-cols-2 gap-x-10 gap-y-5 max-w-3xl mx-auto fade-up">
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Service You Can Trust</div>
-                  <p class="text-sm" style="color: var(--color-muted-light); line-height: 1.6;">You deal with the same team every time — the people [City 2] homeowners count on.</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Straight Answers</div>
-                  <p class="text-sm" style="color: var(--color-muted-light); line-height: 1.6;">Our team explains what your home needs and why — no upsell, no runaround.</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Fair, Honest Pricing</div>
-                  <p class="text-sm" style="color: var(--color-muted-light); line-height: 1.6;">You get your price before any work starts — no hidden fees, no surprises.</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Quick Response</div>
-                  <p class="text-sm" style="color: var(--color-muted-light); line-height: 1.6;">Same-day service across [City 2], with a clear step-by-step from our team.</p>
-                </div>
-              </div>
+    <section class="dark-section py-24" aria-label="Straightforward Pricing, No Surprises">
+      <div class="max-w-6xl mx-auto px-5">
+        <div class="grid lg:grid-cols-2 gap-14 items-center">
+
+          <div class="fade-up lg:order-1" style="transition-delay: 0.1s;">
+            <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px;">Clear Pricing</p>
+            <h2 class="font-display text-4xl lg:text-[2.5rem] font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.12;">
+              Straightforward Pricing, No Surprises
+            </h2>
+            <p class="text-muted text-lg mb-5" style="line-height: 1.7;">You get a clear, upfront quote before we start — and that's what you pay. No hidden fees, no surprises at the end.</p>
+            <p class="text-muted text-lg mb-7" style="line-height: 1.7;">Every Service One job covers the same complete process, whether you're in [City], Pharr, McAllen, or anywhere in the [Region].</p>
+            <a href="#included" class="link-arrow mt-6">
+              See what every job includes
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+            </a>
+          </div>
+
+          <div class="fade-up lg:order-2">
+            <div class="photo-frame">
+              <img src="https://placehold.co/1200x900" alt="Service One pricing and quality in [City] by Your Business Name" loading="lazy" />
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
-    <!-- END CITY-SWAP: why-city -->
+
+    <section class="section-mid atmo wash-navy-br py-24" aria-label="Why [City] Chooses Your Business Name for Service One">
+      <div class="max-w-6xl mx-auto px-5">
+        <div class="grid lg:grid-cols-2 gap-14 items-center">
+
+          <div class="fade-up lg:order-1">
+            <div class="photo-frame">
+              <img src="https://placehold.co/1200x900" alt="Your Business Name team completing Service One in [City]" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="fade-up lg:order-2" style="transition-delay: 0.1s;">
+            <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 14px;">Why [City] Chooses Us</p>
+            <h2 class="font-display text-4xl lg:text-[2.5rem] font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.12;">
+              Why [City] Chooses Your Business Name for Service One
+            </h2>
+            <p class="text-muted text-lg mb-5" style="line-height: 1.7;">Placeholder copy for why customers pick your team for Service One. Focus on honesty, attention to detail, and dedication — the things that set the work apart.</p>
+            <p class="text-muted text-lg " style="line-height: 1.7;">We explain every step, answer every question, and stand behind the result. That's the kind of work that keeps [City] neighbors sending us their friends.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section py-24" aria-label="Mobile Service, On Your Schedule">
+      <div class="max-w-6xl mx-auto px-5">
+        <div class="grid lg:grid-cols-2 gap-14 items-center">
+
+          <div class="fade-up lg:order-1" style="transition-delay: 0.1s;">
+            <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px;">We Come To You</p>
+            <h2 class="font-display text-4xl lg:text-[2.5rem] font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.12;">
+              Mobile Service, On Your Schedule
+            </h2>
+            <p class="text-muted text-lg mb-5" style="line-height: 1.7;">You don't have to rearrange your day. Our team brings everything to your home, driveway, or workplace for Service One.</p>
+            <p class="text-muted text-lg mb-7" style="line-height: 1.7;">Mobile service is available across San Juan, Pharr, McAllen, Edinburg, and Mission — with same-day and next-day appointments when you need them.</p>
+            <a href="/#service-area" class="link-arrow mt-6">
+              See our service areas
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+            </a>
+          </div>
+
+          <div class="fade-up lg:order-2">
+            <div class="photo-frame">
+              <img src="https://placehold.co/1200x900" alt="Mobile Service One across [City] and the [Region] by Your Business Name" loading="lazy" />
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section-mid atmo wash-navy-br py-24" aria-label="Done Right, Start to Finish">
+      <div class="max-w-6xl mx-auto px-5">
+        <div class="grid lg:grid-cols-2 gap-14 items-center">
+
+          <div class="fade-up lg:order-1">
+            <div class="photo-frame">
+              <img src="https://placehold.co/1200x900" alt="Finished Service One job in [City] by Your Business Name" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="fade-up lg:order-2" style="transition-delay: 0.1s;">
+            <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 14px;">Done Right</p>
+            <h2 class="font-display text-4xl lg:text-[2.5rem] font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.12;">
+              Done Right, Start to Finish
+            </h2>
+            <p class="text-muted text-lg mb-5" style="line-height: 1.7;">No shortcuts and no missing pieces. We use quality materials matched to the job, protect your space, and clean up completely before we leave.</p>
+            <p class="text-muted text-lg " style="line-height: 1.7;">From the first call to the final walkthrough, our team keeps it clear and easy — and leaves the job better than we found it.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
 
     <div class="divider"></div>
 
-    <!-- OPTIONAL MODULE: Insurance carrier row — delete this entire block if not used by this client -->
-    <!--
-    <section id="insurance" class="dark-section py-20" aria-label="Insurance for home services in [City 2]">
+    <!-- SECTION: whats-included -->
+    <section id="included" class="section-mid atmo wash-ember-tl py-24" aria-label="What's included with every Service One">
       <div class="max-w-6xl mx-auto px-5">
-        <div class="grid lg:grid-cols-2 gap-14 items-center">
-          <div class="fade-up">
-            <div class="section-title-accent mb-3"></div>
-            <h2 class="font-display text-4xl font-bold text-white mb-6" style="letter-spacing: -0.03em; line-height: 1.1;">
-              Insurance in [City 2]
-            </h2>
-            <p class="text-muted text-lg mb-5" style="line-height: 1.7;">
-              If your project is covered by your insurance, there is a good chance much of the cost is already taken care of. Your Business Name helps [City 2] homeowners make sense of what their policy covers — and what it doesn't — before any work begins.
-            </p>
-            <p class="text-muted text-lg mb-8" style="line-height: 1.7;">
-              We work directly with your insurance carrier, so you are not stuck sorting out the paperwork alone. We tell you your out-of-pocket cost upfront, before any work starts. Not sure if you are covered? Call and we will check it together.
-            </p>
-            <a href="tel:+15550000000" class="btn-primary text-base px-7 py-4">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              Check Your Coverage — (555) 000-0000
-            </a>
+        <div class="text-center mb-12 fade-up">
+          <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
+          <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-4" style="letter-spacing: -0.03em;">
+            What's Included with Every Service One
+          </h2>
+          <p class="text-muted text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
+            No shortcuts, no missing pieces. Every Service One job covers the same complete process — whether you're in [City], Pharr, McAllen, or anywhere in the [Region].
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 fade-up" style="transition-delay: 0.06s;">
+
+          <div class="feature-card text-center">
+            <h3 class="font-display font-bold text-white text-lg mb-2">Upfront, Honest Quote</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">A clear price before any work begins — what we quote is what you pay. No hidden fees, no surprises at the end.</p>
           </div>
-          <div class="fade-up">
-            <p class="text-muted text-sm font-semibold uppercase tracking-widest mb-5">We Work Directly With These Carriers</p>
-            <div class="flex flex-wrap gap-3">
-              <span class="insurer-pill">Allstate</span>
-              <span class="insurer-pill">USAA</span>
-              <span class="insurer-pill">Geico</span>
-              <span class="insurer-pill">Nationwide</span>
-              <span class="insurer-pill">Progressive</span>
-              <span class="insurer-pill">Liberty Mutual</span>
-              <span class="insurer-pill">Farmers Insurance</span>
-              <span class="insurer-pill">Assurance</span>
-            </div>
-            <p class="text-muted text-sm mt-5" style="line-height: 1.7;">Don't see your carrier? Call <a href="tel:+15550000000" class="text-white font-semibold hover:opacity-80 transition-opacity">(555) 000-0000</a> and we'll check your coverage together.</p>
+
+          <div class="feature-card text-center">
+            <h3 class="font-display font-bold text-white text-lg mb-2">Quality Materials</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">We use materials chosen to last — matched to the job and built to hold up to everyday wear in the [Region].</p>
+          </div>
+
+          <div class="feature-card text-center">
+            <h3 class="font-display font-bold text-white text-lg mb-2">Experienced Team</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">The people who do the work know it inside out. You get a professional who explains each step and answers your questions.</p>
+          </div>
+
+          <div class="feature-card text-center">
+            <h3 class="font-display font-bold text-white text-lg mb-2">Clean Job, Start to Finish</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">No mess left behind. We protect your space, tidy up completely, and leave it better than we found it.</p>
+          </div>
+
+          <div class="feature-card text-center">
+            <h3 class="font-display font-bold text-white text-lg mb-2">On-Time Service</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">We show up when we say we will. Same-day and next-day appointments are available across [City] and the [Region].</p>
+          </div>
+
+          <div class="feature-card text-center">
+            <h3 class="font-display font-bold text-white text-lg mb-2">Straight Answers</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">From the first call to the final walkthrough, our team explains what the job needs and why — no upsell, no runaround, no surprises.</p>
           </div>
 
         </div>
       </div>
     </section>
-    -->
-    <!-- END OPTIONAL MODULE: Insurance carrier row -->
+
+    <div class="divider"></div>
 
     <!-- SECTION: faq -->
-    <!-- CITY-SWAP: faq — replace city-scoped FAQ Q&As and areaServed field -->
-    <section id="faq" class="section-mid atmo wash-navy-bl py-24" aria-label="[City 2] home services FAQ">
+    <section class="section-dark atmo wash-ember-tl py-20" aria-label="Service One FAQ">
       <div class="max-w-4xl mx-auto px-5">
         <div class="text-center mb-12 fade-up">
           <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-          <h2 class="font-display text-4xl font-bold text-white mb-4" style="letter-spacing: -0.03em; line-height: 1.1;">
-            Common Questions About Home Services in [City 2]
+          <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-4" style="letter-spacing: -0.03em;">
+            Questions About Service One
           </h2>
         </div>
 
-        <div class="space-y-4 fade-up">
+        <div class="space-y-4 fade-up" style="transition-delay: 0.06s;">
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);" open>
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              Do you come to me in [City 2]?
+              How long does Service One take?
               <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Yes. Our team runs mobile service across all of [City 2], so most jobs happen at your home, office, or wherever works for you. Prefer to reach us another way? Just call and we'll sort it out.</div>
+              <div class="pt-4">Placeholder answer. Set expectations on timing for Service One — most jobs are completed quickly, and our team will give you a clear timeframe when you book so you can plan your day.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              How fast can you get to my [City 2] job?
+              How much does Service One cost in [City]?
               <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Most [City 2] jobs are same-day. Call in the morning and we can usually take care of it by that afternoon, depending on what the job needs.</div>
+              <div class="pt-4">Placeholder answer. Every job is a little different, so we give you a free, upfront quote before any work starts — no hidden fees and no surprises. Call us with the details and we'll walk you through it.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              How much will the job cost?
+              Can you come to my home or office?
               <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Every job is quoted up front. We look at what you need, explain your options, and give you a clear price before any work begins — no surprises after the fact.</div>
+              <div class="pt-4">Yes — mobile service is one of the most popular options. Our team brings everything to your home or workplace across San Juan, Pharr, McAllen, Edinburg, and Mission. You don't have to rearrange your day.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              My problem seems small — should I wait?
+              Do you offer a guarantee on Service One?
               <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Usually not. Small problems tend to get bigger — and more expensive — the longer they wait. Most jobs are quick and quoted upfront, so it's worth calling early.</div>
+              <div class="pt-4">Placeholder answer. Our work is backed by a satisfaction guarantee — if something isn't right, we'll come back and make it right. Describe your specific guarantee or warranty terms here.</div>
+            </div>
+          </details>
+
+          <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
+            <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
+              How soon can you get to me?
+              <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
+              <div class="pt-4">Placeholder answer. Same-day and next-day appointments are often available across [City] and the [Region]. Call us and we'll find the soonest time that works for you.</div>
             </div>
           </details>
 
         </div>
       </div>
     </section>
-    <!-- END CITY-SWAP: faq -->
+    <div class="divider"></div>
 
+    <!-- SECTION: related-services — compact in-body cross-links (local-SEO internal linking) -->
+    <section class="section-mid atmo wash-navy-tr py-12" aria-label="Other services at Your Business Name">
+      <div class="max-w-4xl mx-auto px-5 text-center fade-up">
+        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 12px;">Explore More Services</p>
+        <div class="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 text-sm">
+          <a href="/services/credit-repair.html" class="font-semibold hover:underline transition-opacity" style="color: var(--color-ink);">Credit Repair</a>
+          <span aria-hidden="true" style="color: var(--color-line);">·</span>
+          <a href="/services/insurance.html" class="font-semibold hover:underline transition-opacity" style="color: var(--color-ink);">Insurance</a>
+          <span aria-hidden="true" style="color: var(--color-line);">·</span>
+          <a href="/services/notary-public.html" class="font-semibold hover:underline transition-opacity" style="color: var(--color-ink);">Certified Notary Public</a>
+          <span aria-hidden="true" style="color: var(--color-line);">·</span>
+          <span aria-hidden="true" style="color: var(--color-line);">·</span>
+        </div>
+      </div>
+    </section>
     <div class="divider"></div>
 
     <!-- SECTION: final-cta -->
-    <!-- Standard pattern: cta-background.jpg + dark overlay + gradient layers -->
-    <section class="dark-section relative py-24 overflow-hidden" aria-label="Get home services in [City 2] today">
+    <section class="dark-section relative py-24 overflow-hidden" aria-label="Get Service One today">
       <!-- OFF-LIMITS: cta-background — dedicated named file only, never a content photo -->
       <div class="absolute inset-0" style="background: url('https://placehold.co/1920x1080') center center / cover no-repeat;"></div>
       <div class="absolute inset-0" style="background: rgba(var(--color-dark-rgb), 0.62);"></div>
       <div class="dark-cta-ramp"></div>
-      <div class="absolute inset-0" style="background: radial-gradient(ellipse 70% 80% at 50% 40%, rgba(var(--color-dark-rgb), 0.44) 0%, transparent 65%);"></div>
+      <div class="absolute inset-0" style="background: radial-gradient(ellipse 70% 80% at 50% 40%, rgba(var(--color-accent-rgb), 0.44) 0%, transparent 65%);"></div>
       <div class="absolute inset-0" style="background: radial-gradient(ellipse 50% 45% at 0% 100%, rgba(var(--color-accent-deep-rgb), 0.16) 0%, transparent 55%);"></div>
       <div class="absolute inset-0" style="background: radial-gradient(ellipse 50% 45% at 100% 100%, rgba(var(--color-accent-deep-rgb), 0.12) 0%, transparent 55%);"></div>
       <div class="absolute inset-0" style="background: radial-gradient(ellipse 45% 35% at 50% 78%, rgba(var(--color-accent-rgb), 0.12) 0%, transparent 55%);"></div>
@@ -991,10 +1047,10 @@
       <div class="relative z-10 max-w-3xl mx-auto px-5 text-center fade-up">
         <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
         <h2 class="font-display text-4xl lg:text-5xl font-extrabold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.1;">
-          Need Home Services in [City 2]?<br /><span style="color: var(--color-accent-bright);">Call Your Business Name Today.</span>
+          Ready for Service One<br />in [City]?<br /><span style="color: var(--color-accent-bright);">Call Your Business Name Today.</span>
         </h2>
         <p class="text-muted text-lg mb-10 max-w-xl mx-auto" style="line-height: 1.7;">
-          Same-day service, mobile to your door, and every job handled by our own crew. Our team covers all of [City 2] and the [Region]. Call now or fill out the quote form and we'll reach out fast.
+          Same-day service, quality work, and a free estimate on every job. Our team covers all of [City] and the [Region] — call now or fill out the quote form and we'll be in touch right away.
         </p>
         <div class="flex flex-wrap gap-4 justify-center mb-10">
           <a href="tel:+15550000000" class="btn-primary text-base px-8 py-4">
@@ -1014,12 +1070,12 @@
           <span style="color: rgba(255,255,255,0.20);">·</span>
           <span class="flex items-center gap-1.5 text-muted text-sm">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Fair, honest pricing
+            Quality workmanship
           </span>
           <span style="color: rgba(255,255,255,0.20);">·</span>
           <span class="flex items-center gap-1.5 text-muted text-sm">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Mobile service
+            Mobile service across the [Region]
           </span>
           <span style="color: rgba(255,255,255,0.20);">·</span>
           <span class="flex items-center gap-1.5 text-muted text-sm">
@@ -1063,12 +1119,10 @@
         <div>
           <h2 class="font-display font-bold text-white text-sm uppercase tracking-widest mb-4">Services</h2>
           <ul class="space-y-2.5">
-            <li><a href="/services/service-one.html"       class="text-muted text-sm hover:text-white transition-colors duration-150">Service One</a></li>
-            <li><a href="/services/service-two.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Service Two</a></li>
-            <li><a href="/services/service-three.html"        class="text-muted text-sm hover:text-white transition-colors duration-150">Service Three</a></li>
-            <li><a href="/services/service-four.html"    class="text-muted text-sm hover:text-white transition-colors duration-150">Service Four</a></li>
-            <li><a href="/services/service-five.html"           class="text-muted text-sm hover:text-white transition-colors duration-150">Service Five</a></li>
-            <li><a href="/services/service-six.html"  class="text-muted text-sm hover:text-white transition-colors duration-150">Service Six</a></li>
+            <li><a href="/services/credit-repair.html"      class="text-muted text-sm hover:text-white transition-colors duration-150">Credit Repair</a></li>
+            <li><a href="/services/income-tax-preparation.html" class="text-white text-sm font-semibold" aria-current="page">Income Tax Preparation</a></li>
+            <li><a href="/services/insurance.html"  class="text-muted text-sm hover:text-white transition-colors duration-150">Insurance</a></li>
+            <li><a href="/services/notary-public.html"         class="text-muted text-sm hover:text-white transition-colors duration-150">Certified Notary Public</a></li>
           </ul>
         </div>
 
@@ -1089,12 +1143,11 @@
         <div>
           <h2 class="font-display font-bold text-white text-sm uppercase tracking-widest mb-4">Areas We Serve</h2>
           <ul class="space-y-2.5">
-            <li><a href="/areas/city-one.html" class="text-muted text-sm hover:text-white transition-colors duration-150">[City]</a></li>
-            <li><a href="/areas/city-two.html" class="text-muted text-sm hover:text-white transition-colors duration-150">[City 2]</a></li>
-            <li><a href="/areas/city-three.html" class="text-muted text-sm hover:text-white transition-colors duration-150">[City 3]</a></li>
-            <li><a href="/areas/city-four.html" class="text-muted text-sm hover:text-white transition-colors duration-150">[City 4]</a></li>
-            <li><a href="/areas/city-five.html" class="text-muted text-sm hover:text-white transition-colors duration-150">[City 5]</a></li>
-            <li><a href="/areas/city-six.html" class="text-muted text-sm hover:text-white transition-colors duration-150">[City 6]</a></li>
+            <li><a href="/areas/san-juan.html" class="text-muted text-sm hover:text-white transition-colors duration-150">[City]</a></li>
+            <li><a href="/areas/pharr.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Pharr</a></li>
+            <li><a href="/areas/mcallen.html" class="text-muted text-sm hover:text-white transition-colors duration-150">McAllen</a></li>
+            <li><a href="/areas/edinburg.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Edinburg</a></li>
+            <li><a href="/areas/mission.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Mission</a></li>
           </ul>
         </div>
 
