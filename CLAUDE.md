@@ -139,16 +139,20 @@ Nav height is **sized off the client logo**. It is driven by three tokens in `br
 
 ## Integration placeholders — FROZEN insertion points, DECIDE per client
 
-- `<!-- GHL CONTACT FORM EMBED -->` — [NEEDS INPUT — GHL form name / embed code]. Use the GHL embed; never a custom form.
-- `<!-- GHL CHAT WIDGET SCRIPT -->` — [NEEDS INPUT — embed code] (insert before `</body>`).
+- `<!-- GHL CONTACT FORM EMBED -->` — **CONFIRMED.** Form name `Website Form (Trial)`,
+  form id `YkTKSP93jcE4TaWoYM3P`. Code below. Use the GHL embed; never a custom form.
+- `<!-- GHL CHAT WIDGET SCRIPT -->` — **CONFIRMED.** Widget id `6a6a030d4f917f065623bf84`.
+  Code below (insert before `</body>`).
   Default greeting confirmed: *"Hello, Thank you for your interest in our services. We
   offer Insurance, Credit Repair, IncomeTax, and Certified Notary Public services. How
   can we help you today?"*
-- `<!-- GHL EXTERNAL TRACKING SCRIPT -->` — [NEEDS INPUT] (insert in `<head>`).
+- `<!-- GHL EXTERNAL TRACKING SCRIPT -->` — [NEEDS INPUT] (insert in `<head>`). Still the
+  one outstanding GHL item.
 - `<!-- GHL REVIEW WIDGET EMBED -->` — **SKIP for now.** Build without it. No stars, no
   counts, no `aggregateRating` in schema. Add in a future pass when GHL widget is ready.
-- `<!-- GOOGLE MAPS EMBED -->` — **WIRE.** Physical address confirmed:
-  200 W Expressway 83, Suite D, San Juan, TX 78589.
+- `<!-- GOOGLE MAPS EMBED -->` — **CONFIRMED.** Physical address confirmed:
+  200 W Expressway 83, Suite D, San Juan, TX 78589. Place id
+  `0x6781a5b436430f1:0xfb7a3cf3c7b20e84` ("Loyalty Pro Services LLC"). Code below.
 - `<!-- INSURANCE CARRIER LOGO ROW -->` — **DELETE.** No confirmed carrier partnerships.
   DO NOT wire. Cover insurance in copy only — no logo wall. Shipping a logo row means
   fabricating logos (burned prior builds).
@@ -160,6 +164,51 @@ Nav height is **sized off the client logo**. It is driven by three tokens in `br
   toggle for the homepage. Not in this build — add in a future pass. Do not build
   translated pages; a button is a lightweight toggle on one page only.
 - Social share image: `brand_assets/og-image.jpg` (1200×630) — [NEEDS INPUT — create before launch].
+
+### Confirmed embed codes — LOCKED, paste verbatim
+
+These are the client's real embeds. Do not retype, reformat, or "clean up" the ids.
+
+**GHL CONTACT FORM EMBED — confirmed:**
+
+```html
+<iframe src="https://api.leadconnectorhq.com/widget/form/YkTKSP93jcE4TaWoYM3P"
+  style="width:100%;height:100%;border:none;border-radius:10px"
+  id="inline-YkTKSP93jcE4TaWoYM3P"
+  data-layout="{'id':'INLINE'}"
+  data-trigger-type="alwaysShow"
+  data-trigger-value=""
+  data-activation-type="alwaysActivated"
+  data-activation-value=""
+  data-deactivation-type="neverDeactivate"
+  data-deactivation-value=""
+  data-form-name="Website Form (Trial)"
+  data-height="697"
+  data-layout-iframe-id="inline-YkTKSP93jcE4TaWoYM3P"
+  data-form-id="YkTKSP93jcE4TaWoYM3P"
+  title="Website Form (Trial)">
+</iframe>
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
+```
+
+> ⚠️ The form is named **"Website Form (Trial)"**. Confirm with Luciano whether a
+> non-trial form replaces it before launch — if the id changes, the embed changes.
+
+**GHL CHAT WIDGET SCRIPT — confirmed (insert before `</body>`):**
+
+```html
+<script src="https://widgets.leadconnectorhq.com/loader.js"
+  data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+  data-widget-id="6a6a030d4f917f065623bf84"></script>
+```
+
+**GOOGLE MAPS EMBED — confirmed:**
+
+```html
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114589.4476279314!2d-98.2352344579699!3d26.166726998370063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6781a5b436430f1%3A0xfb7a3cf3c7b20e84!2sLoyalty%20Pro%20Services%20LLC!5e0!3m2!1sen!2sus!4v1785439672231!5m2!1sen!2sus"
+  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+```
 
 ---
 
