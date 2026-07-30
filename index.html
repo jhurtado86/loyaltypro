@@ -145,8 +145,38 @@
     /* Nav bar + logo sizing — driven by --nav-height / --nav-logo-height /
        --footer-logo-height in brand.css (size the nav off the client logo). */
     #navbar .nav-row { height: var(--nav-height); }
-    .nav-logo    { height: var(--nav-logo-height); width: auto; display: block; }
-    .footer-logo { height: var(--footer-logo-height); width: auto; display: block; }
+    /* LOGO TEMP — see the LOGO TEMP comments on the two <img> tags.
+       Two things are being corrected in CSS until the reversed file arrives:
+
+       1. CROP. logo.png is a 1024x1024 canvas whose artwork occupies only
+          x 89-957, y 346-655 — 2.80:1, about 30% of the canvas height. At
+          width:auto the <img> would be a 36px square and the wordmark would
+          render ~11px tall. Sizing the box to the artwork ratio and using
+          object-fit: cover + object-position at the artwork's vertical centre
+          (500.5/1024 = 48.9%) crops the dead space and fills the height token.
+       2. COLOUR. The ink is 76.4% pure black, which is invisible on the dark
+          nav (1.51:1). brightness(0) invert(1) drives it to white. The scrolled
+          nav is rgba(255,255,255,0.72) — light — so white would then be
+          invisible there; the scrolled rule flips it back to black, mirroring
+          how .nav-wordmark switches to --color-ink. The footer is always dark,
+          so it stays white. Amber on "PRO"/"LLC" is flattened in both states —
+          accepted as temporary. */
+    .nav-logo {
+      height: var(--nav-logo-height);
+      width: calc(var(--nav-logo-height) * 2.80);
+      object-fit: cover; object-position: center 48.9%;
+      display: block;
+      filter: brightness(0) invert(1);
+      transition: filter 0.25s cubic-bezier(0.4,0,0.2,1);
+    }
+    #navbar.scrolled .nav-logo { filter: brightness(0); }
+    .footer-logo {
+      height: var(--footer-logo-height);
+      width: calc(var(--footer-logo-height) * 2.80);
+      object-fit: cover; object-position: center 48.9%;
+      display: block;
+      filter: brightness(0) invert(1);
+    }
 
     .footer-wordmark {
       font-family: 'Barlow', sans-serif;
@@ -503,17 +533,9 @@
   <nav id="navbar">
     <div class="nav-row max-w-6xl mx-auto px-5 flex items-center justify-between">
 
-      <!-- LOGO PENDING — text lockup in use. brand_assets/logo.png is NOT wireable as-is:
-           (a) its wordmark is BLACK, which is invisible on this transparent-over-dark-hero
-               nav and on the dark footer — a light/white-on-dark variant is required;
-           (b) the artwork is 2.81:1 but fills only 30.1% of a 1024x1024 canvas, so it needs
-               a tight crop to its content bbox (x 89-955, y 348-655) before it can sit at
-               --nav-logo-height.
-           Once a cropped light variant exists, swap the <span> for
-           <img class="nav-logo" src="/brand_assets/logo-light.png" alt="Loyalty Pro Services">
-           — height comes from --nav-logo-height in brand.css, no per-page edit. -->
+      <!-- LOGO TEMP: CSS filter applied — swap for white-reversed variant from Luciano when received -->
       <a href="/" class="flex items-center group" aria-label="Loyalty Pro Services home">
-        <span class="nav-wordmark">Loyalty <span class="nav-wordmark-accent">Pro</span></span>
+        <img class="nav-logo" src="/brand_assets/logo.png" alt="Loyalty Pro Services" />
       </a>
 
       <!-- Desktop Nav -->
@@ -1229,11 +1251,9 @@
 
         <!-- Brand -->
         <div class="col-span-2 md:col-span-1">
-          <!-- LOGO PENDING — see the nav LOGO PENDING note. Needs the same cropped
-               light-on-dark variant; then swap the <span> for
-               <img class="footer-logo" src="/brand_assets/logo-light.png" alt="Loyalty Pro Services">. -->
+          <!-- LOGO TEMP: CSS filter applied — swap for white-reversed variant from Luciano when received -->
           <a href="/" class="flex items-center mb-2" aria-label="Loyalty Pro Services home">
-            <span class="footer-wordmark">Loyalty <span class="footer-wordmark-accent">Pro</span></span>
+            <img class="footer-logo" src="/brand_assets/logo.png" alt="Loyalty Pro Services" />
           </a>
           <p style="font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px; opacity: 0.85;">Giving a hand to help YOU move forward!</p>
           <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Income tax preparation, credit repair, insurance, and certified notary services — serving San Juan and the Rio Grande Valley.</p>

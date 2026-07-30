@@ -84,7 +84,7 @@ Derived from: `brand_assets/logo.png` — black near-wordmark + amber gold "PRO"
 divider line / dot. Hexes above are the contrast-tested values live in `brand.css` —
 they are the source of truth.
 
-**Logo file note:** The website logo (`brand_assets/logo.png`) has a white background.
+**Logo file note:** Logo is transparent background, black + amber ink. Requires white-reversed variant for dark nav/footer. Temporary CSS filter applied — see index.html logo comments.
 Export / treat as a transparent PNG for nav use on dark backgrounds. A white-reversed
 version (white wordmark, gold "PRO" + "LLC", white handshake icon) is needed for the
 dark nav and footer. Flag if client does not supply it — do not generate from memory.
