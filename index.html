@@ -1158,12 +1158,28 @@
 
           <!-- GHL Form -->
           <div class="area-card" style="background: rgba(var(--color-dark-rgb), 0.04); min-height: 720px; padding: 0; overflow: hidden; display: flex; align-items: center; justify-content: center;">
-            <!-- GHL CONTACT FORM EMBED GOES HERE -->
-            <div style="text-align: center; padding: 48px 32px; color: var(--color-muted);">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 16px; opacity: 0.9;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="13" y2="17"/></svg>
-              <p class="font-display font-bold" style="color: var(--color-ink); font-size: 1rem; margin-bottom: 6px;">Contact form goes here</p>
-              <p class="text-sm" style="color: var(--color-muted);">Paste the GHL contact form embed to activate this form.</p>
-            </div>
+            <!-- GHL CONTACT FORM EMBED — form id YkTKSP93jcE4TaWoYM3P ("Website Form (Trial)").
+                 Only deviation from the supplied snippet: height is the spec's 697px rather
+                 than 100%. The wrapper is a flex container with min-height (not a definite
+                 height), so a percentage height would resolve to auto and collapse the
+                 iframe to its 150px default. -->
+            <iframe src="https://api.leadconnectorhq.com/widget/form/YkTKSP93jcE4TaWoYM3P"
+              style="width:100%;height:697px;border:none;border-radius:10px"
+              id="inline-YkTKSP93jcE4TaWoYM3P"
+              data-layout="{'id':'INLINE'}"
+              data-trigger-type="alwaysShow"
+              data-trigger-value=""
+              data-activation-type="alwaysActivated"
+              data-activation-value=""
+              data-deactivation-type="neverDeactivate"
+              data-deactivation-value=""
+              data-form-name="Website Form (Trial)"
+              data-height="697"
+              data-layout-iframe-id="inline-YkTKSP93jcE4TaWoYM3P"
+              data-form-id="YkTKSP93jcE4TaWoYM3P"
+              title="Website Form (Trial)">
+            </iframe>
+            <script src="https://link.msgsndr.com/js/form_embed.js"></script>
           </div>
 
         </div>
@@ -1171,12 +1187,13 @@
         <!-- Map -->
         <div class="fade-up mt-12" style="transition-delay: 0.12s;">
           <div style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(var(--color-dark-rgb), 0.14); box-shadow: 0 24px 60px -24px rgba(var(--color-dark-rgb), 0.45); background: rgba(var(--color-dark-rgb), 0.04); height: 450px; display: flex; align-items: center; justify-content: center;">
-            <!-- GOOGLE MAPS EMBED GOES HERE -->
-            <div style="text-align: center; padding: 40px; color: var(--color-muted);">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 16px; opacity: 0.9;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <p class="font-display font-bold" style="color: var(--color-ink); font-size: 1rem; margin-bottom: 6px;">Google Map goes here</p>
-              <p class="text-sm" style="color: var(--color-muted);">Address is confirmed — paste the Maps embed for<br />200 W Expressway 83, Suite D, San Juan, TX 78589.</p>
-            </div>
+            <!-- GOOGLE MAPS EMBED — Loyalty Pro Services LLC, 200 W Expressway 83, Suite D.
+                 Fills the existing 450px card; the wrapper already supplies the border,
+                 shadow, 16px radius and overflow:hidden, so no new wrapper styling here. -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114589.4476279314!2d-98.2352344579699!3d26.166726998370063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6781a5b436430f1%3A0xfb7a3cf3c7b20e84!2sLoyalty%20Pro%20Services%20LLC!5e0!3m2!1sen!2sus!4v1785439672231!5m2!1sen!2sus"
+              width="600" height="450" style="width:100%;height:450px;border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              title="Loyalty Pro Services LLC on Google Maps — 200 W Expressway 83, Suite D, San Juan, TX 78589"></iframe>
           </div>
         </div>
       </div>
@@ -1370,11 +1387,15 @@
     document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
   </script>
 
-  <!-- GHL CHAT WIDGET SCRIPT GOES HERE -->
+  <!-- GHL CHAT WIDGET SCRIPT — widget id 6a6a030d4f917f065623bf84 -->
+  <script src="https://widgets.leadconnectorhq.com/loader.js"
+    data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+    data-widget-id="6a6a030d4f917f065623bf84"></script>
 
-  <!-- GHL EXTERNAL TRACKING SCRIPT GOES HERE -->
+  <!-- GHL EXTERNAL TRACKING SCRIPT GOES HERE — still [NEEDS INPUT], the last outstanding GHL item -->
 
-  <!-- GHL FORM EMBED SCRIPT GOES HERE -->
+  <!-- GHL FORM EMBED SCRIPT — already loaded inline beside the contact-form iframe
+       (link.msgsndr.com/js/form_embed.js). Do not add it a second time here. -->
 
 </body>
 </html>
