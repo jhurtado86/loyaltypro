@@ -1,37 +1,19 @@
-# CLAUDE-SKELETON.md — Nexor AI blank CLAUDE.md
-
-This is the **starting point for every client's `CLAUDE.md`**. Copy it to the new client
-repo, rename it `CLAUDE.md`, and fill it in from the onboarding form.
-
-## How to use this skeleton
-
-Two layers, marked throughout:
-
-- **FROZEN** — identical on every build. The proven Nexor conventions. Do NOT rewrite
-  these per client. If you improve one, improve it *here* and roll it to all future
-  builds — never fork it silently in one client's file.
-- **`[NEEDS INPUT — …]`** — a client fact to fill from the onboarding form. If the form
-  didn't provide it, leave the flag; do NOT invent it. `[DECIDE — …]` marks a judgment
-  call to resolve at strategy lock. `[DERIVE — …]` marks something computed from an asset
-  (e.g. palette from logo).
-
-Fill every `[NEEDS INPUT]` you can, flag the rest, resolve every `[DECIDE]` at the
-strategy-lock gate. When every flag is either filled or consciously deferred to backfill,
-`CLAUDE.md` is locked and the build (BUILD-PROMPTS.md, Code-only) begins.
+# CLAUDE.md — Loyalty Pro Services LLC
 
 ---
 
 ## What This Is — FILL PER CLIENT (boilerplate frozen)
 
-This is the **[NEEDS INPUT — Business Name]** website, built on the Nexor AI template.
+This is the **Loyalty Pro Services LLC** website, built on the Nexor AI template.
 The generic template placeholders are resolved to this client's real identity below;
 anything not yet confirmed is left `[NEEDS INPUT]` and must NOT be invented. Keep the
 template's structure, section rhythm, nav pattern, dark sections, footer layout, and
 design system intact — only content, brand, service area, colors, logo, photos, and copy
 are client-specific.
 
-Trade: **[NEEDS INPUT — industry/trade]**. Several template modules are home-services
-artifacts that may not apply to this trade — see "Template Sections to DELETE."
+Trade: **Financial Services** (Income Tax Preparation, Credit Repair, Insurance,
+Certified Notary Public). This is NOT a home-services business — all home-services
+template modules are deleted. See "Template Sections to DELETE."
 
 Treat any remaining `[NEEDS INPUT]` field as fill-in-the-blank. Do not invent client
 facts; confirm with the client / Juan before filling.
@@ -42,21 +24,37 @@ facts; confirm with the client / Juan before filling.
 
 | Token | Resolved value |
 |---|---|
-| Business name | [NEEDS INPUT] (short brand: [NEEDS INPUT]) |
-| Service One … Service Six | [NEEDS INPUT — the six locked service names] |
-| service slugs | [NEEDS INPUT — one slug per service] |
-| Primary city | [NEEDS INPUT — physical-location city; anchors NAP + homepage] |
-| City 2 … City 6 | [NEEDS INPUT — priority order below] |
-| city slugs | [NEEDS INPUT] |
-| Region | [NEEDS INPUT] |
-| State (full) | [NEEDS INPUT — e.g. Texas] |
-| State abbreviation | [NEEDS INPUT — e.g. TX] |
-| Phone (site) | [NEEDS INPUT — GHL tracking number ONLY; owner's personal line is never published] |
-| Email | [NEEDS INPUT] |
-| Domain | [NEEDS INPUT] — canonical host [NEEDS INPUT — www vs non-www, set as Vercel Primary day one] |
+| Business name (legal / schema / GBP) | Loyalty Pro Services LLC |
+| Business name (display — nav, hero, copy) | Loyalty Pro Services |
+| Short reference in copy | Loyalty Pro |
+| Legal entity name (footer fine print only) | Loyalty Insurance, Credit Repair, Income Tax & Notary Public Services LLC |
+| Service One | Income Tax Preparation |
+| Service Two | Credit Repair |
+| Service Three | Insurance |
+| Service Four | Certified Notary Public |
+| Service slugs | income-tax-preparation, credit-repair, insurance, notary-public |
+| Primary city | San Juan, TX |
+| City 2 | Pharr, TX |
+| City 3 | McAllen, TX |
+| City 4 | Edinburg, TX |
+| City 5 | Mission, TX |
+| City 6 | [NEEDS INPUT — leave blank for now; Alamo, TX is next candidate] |
+| City slugs | san-juan, pharr, mcallen, edinburg, mission, [NEEDS INPUT] |
+| Region | Rio Grande Valley (RGV), TX |
+| Phone (site / GHL) | (956) 377-2061 — confirmed GHL tracking number |
+| WhatsApp | (956) 377-9097 — Luciano's published number; separate from GHL; confirm before wiring |
+| Email | loyaltycreditrepair@aol.com |
+| Domain | www.loyaltyproservices.com — canonical host: www — set as Vercel Primary day one |
 
-> ⚠️ **Email domain may differ from website domain.** If so, both can be correct — do NOT
-> "fix" one to match the other, and never build a URL off the email domain. Confirm.
+> ⚠️ **Phone numbers — do NOT confuse these two:**
+> - **Site / GHL tracking number (publish this):** (956) 377-2061
+> - **Luciano's personal / WhatsApp number (never publish as site number):** (956) 377-9097
+> - **Other number seen in flyer (never publish):** (956) 337-9097
+> Run grep before deploy — zero hits for both personal numbers.
+
+> ⚠️ **Email domain may differ from website domain.** loyaltycreditrepair@aol.com is the
+> confirmed contact email — do NOT "fix" it to match the website domain, and never build
+> a URL off the email domain. Confirm.
 
 ---
 
@@ -69,53 +67,65 @@ page.
 
 | Token | Hex | Role |
 |---|---|---|
-| `--color-primary` | [DERIVE from logo] | Primary brand — dark hero/sections, footer, nav, primary buttons |
-| `--color-primary-mid` | [DERIVE] | Mid-tone — hover, secondary buttons, borders/dividers on dark |
-| `--color-accent` | [DERIVE] | Accent — icons, link accents, eyebrows, highlights on light |
-| `--color-accent-deep` | [DERIVE] | On-light fallback for the accent (see rule below) |
-| `--color-accent-bright` | [DERIVE] | On-dark counterpart of the accent (see rule below) |
-| `--color-silver` / neutral | [DERIVE] | Muted borders, secondary text on dark, chrome |
-| `--color-dark` (canonical) | [= primary] | THE single dark-section background token |
-| `--color-ink` | [DERIVE] | Near-black headings/body |
+| `--color-primary` | `#111318` | Primary brand — dark hero/sections, footer, nav, primary buttons |
+| `--color-primary-mid` | `#1C1F26` | Mid-tone — hover, secondary buttons, borders/dividers on dark |
+| `--color-accent` | `#FFAC00` | THE logo amber — fill / on-LIGHT-section use only (1.88:1 on white, never small text on white) |
+| `--color-accent-deep` | `#9A6600` | On-light fallback: small accent text/dividers on white (4.91:1) |
+| `--color-accent-bright` | `#FFB929` | On-dark counterpart of the accent (10.82:1 on `--color-dark`) |
+| `--color-silver` | `#9B9B9B` | Muted borders, secondary text on dark, chrome |
+| `--color-dark` (canonical) | `#111318` | THE single dark-section background token (= primary) |
+| `--color-dark-3` | `#252932` | Deepest dark-elevation surface |
+| `--color-ink` | `#14161B` | Near-black headings/body (18.10:1 on bg) |
 | `--color-bg` | `#FFFFFF` | Body/content backgrounds |
-| `--color-muted` | [DERIVE] | Muted/secondary text |
+| `--color-muted` | `#5F6672` | Muted/secondary text (5.31:1 vs bg-2, 5.78:1 vs bg) |
+| `--color-muted-light` | `#9CA3AF` | Lighter muted text — on dark only (7.32:1 vs dark) |
+
+Derived from: `brand_assets/logo.png` — black near-wordmark + amber gold "PRO" / "LLC" /
+divider line / dot. Hexes above are the contrast-tested values live in `brand.css` —
+they are the source of truth.
+
+**Logo file note:** The website logo (`brand_assets/logo.png`) has a white background.
+Export / treat as a transparent PNG for nav use on dark backgrounds. A white-reversed
+version (white wordmark, gold "PRO" + "LLC", white handshake icon) is needed for the
+dark nav and footer. Flag if client does not supply it — do not generate from memory.
 
 **FROZEN rules:**
+- **Accent-on-dark (NEVER correct this away):** Every accent use on a dark section must
+  use `--color-accent-bright`. Raw `--color-accent` is for light sections only. This
+  covers colored heading spans, dark-section eyebrows, step numbers, the footer tagline,
+  and check strokes. `--color-accent-bright` holds 10.82:1 against `--color-dark`.
+  Documented cross-build lesson — never ship raw `--color-accent` on a dark section.
 - **Accent-on-light fallback:** a bright accent is fine as fill / text-on-dark; as small
   text or dividers on white it goes low-contrast — fall back to `--color-accent-deep`.
-- **Accent-on-dark fallback:** the same failure runs in reverse on dark sections — a deep
-  or mid-tone accent goes low-contrast on `--color-dark`. Every accent use on a dark
-  background (colored heading spans, dark-section eyebrows, step numbers, the footer
-  tagline, check strokes) uses `--color-accent-bright`, holding ≥4.5:1 against
-  `--color-dark` (≥3:1 covers large text/graphics, but the same token also sets small
-  text, so hold 4.5). Documented cross-build lesson — never ship raw `--color-accent` on
-  a dark section.
-- **Recolor contrast check (every build):** after deriving the palette and before any page
-  work, verify: `--color-accent-deep` vs `--color-bg` ≥4.5:1 · `--color-accent-bright` vs
-  `--color-dark` ≥4.5:1 · `--color-muted` vs `--color-bg-2` ≥4.5:1. Fix the token, never
-  the page.
+- **Recolor contrast check (every build):** verify `--color-accent-deep` vs `--color-bg`
+  ≥4.5:1 · `--color-accent-bright` vs `--color-dark` ≥4.5:1 · `--color-muted` vs
+  `--color-bg-2` ≥4.5:1. Fix the token, never the page.
 - **One canonical dark token:** `--color-dark` is the only dark-section background. Never
   let a second near-identical dark hex drift in.
 - **Strip the template's red.** The template ships red as de-facto primary — remove it.
   Red is semantic (emergency/urgency) only, and only if the brand actually uses it.
-  `[DECIDE — does this brand's palette include red at all? Default: no.]`
+  `[DECIDE — does this brand's palette include red at all? Default: no.]` → **RESOLVED:
+  No. This brand's palette is black + amber gold only. Red is stripped entirely.**
 - **Never use default Tailwind blue/indigo/sky/cyan.** Drive every color from the brand
   tokens and derive shades from them.
+
+**OPTIONAL MODULE accent sweep:** the commented-out OPTIONAL MODULE blocks (insurance
+carrier row, review widget) sit on dark sections and use raw `--color-accent` internally
+on their dark-card labels — any build that enables one must sweep those labels to
+`--color-accent-bright` per the accent-on-dark rule.
 
 ---
 
 ## Nav & logo sizing — FROZEN methodology, FILL the values
 
-Nav height is **sized off the client logo** — a documented cross-build issue: past builds
-needed a 96–104px nav to fit 76px+ logos, and the template never inherited it. It is now
-driven by three tokens in `brand.css` (the defaults are a **starting point, not a fixed
-value** — resize per client from the logo):
+Nav height is **sized off the client logo**. It is driven by three tokens in `brand.css`
+(defaults are a starting point, not a fixed value — resize per client from the logo):
 
-| Token | Default | Role |
+| Token | Value | Role |
 |---|---|---|
-| `--nav-height` | `96px` | Nav bar height. |
-| `--nav-logo-height` | `72px` | Client logo `<img>` height in the nav (swap the `<span>` wordmark for `<img class="nav-logo">`). |
-| `--footer-logo-height` | `116px` | Client logo `<img>` height in the footer (`<img class="footer-logo">`). |
+| `--nav-height` | `88px` | Nav bar height — clears the lockup with breathing room. |
+| `--nav-logo-height` | `36px` | Logo height in the nav (cropped 2.81:1 wordmark ⇒ ~101px wide). |
+| `--footer-logo-height` | `56px` | Logo height in the footer (cropped 2.81:1 wordmark ⇒ ~157px wide). |
 
 **FROZEN rules:**
 - These tokens are the ONLY place nav/logo heights are set. Every page consumes them —
@@ -129,29 +139,43 @@ value** — resize per client from the logo):
 
 ## Integration placeholders — FROZEN insertion points, DECIDE per client
 
-- `<!-- GHL CONTACT FORM EMBED -->` — [NEEDS INPUT — form name]. Use the GHL embed; never a custom form.
-- `<!-- GHL CHAT WIDGET SCRIPT -->` — [NEEDS INPUT] (insert before `</body>`).
+- `<!-- GHL CONTACT FORM EMBED -->` — [NEEDS INPUT — GHL form name / embed code]. Use the GHL embed; never a custom form.
+- `<!-- GHL CHAT WIDGET SCRIPT -->` — [NEEDS INPUT — embed code] (insert before `</body>`).
+  Default greeting confirmed: *"Hello, Thank you for your interest in our services. We
+  offer Insurance, Credit Repair, IncomeTax, and Certified Notary Public services. How
+  can we help you today?"*
 - `<!-- GHL EXTERNAL TRACKING SCRIPT -->` — [NEEDS INPUT] (insert in `<head>`).
-- `<!-- GHL REVIEW WIDGET EMBED -->` — [DECIDE]. Wire ONLY if review count/rating is
-  confirmed AND displayed. Until then: no widget, no stars, no counts, no `aggregateRating`.
-- `<!-- GOOGLE MAPS EMBED -->` — [DECIDE — wire only if the client has a public address].
-- `<!-- INSURANCE CARRIER LOGO ROW -->` — [DECIDE]. DO NOT wire unless specific carrier
-  partnerships are confirmed. Shipping a logo row means fabricating logos (burned prior
-  builds). Cover insurance in copy, not a logo wall.
-- `<!-- FINANCING SECTION -->` — [DECIDE — delete unless financing is actually offered].
+- `<!-- GHL REVIEW WIDGET EMBED -->` — **SKIP for now.** Build without it. No stars, no
+  counts, no `aggregateRating` in schema. Add in a future pass when GHL widget is ready.
+- `<!-- GOOGLE MAPS EMBED -->` — **WIRE.** Physical address confirmed:
+  200 W Expressway 83, Suite D, San Juan, TX 78589.
+- `<!-- INSURANCE CARRIER LOGO ROW -->` — **DELETE.** No confirmed carrier partnerships.
+  DO NOT wire. Cover insurance in copy only — no logo wall. Shipping a logo row means
+  fabricating logos (burned prior builds).
+- `<!-- FINANCING SECTION -->` — **DELETE.** Tax Refund Advance is a service product
+  covered in copy on the Income Tax page — not a site financing option.
+- `<!-- WHATSAPP CTA -->` — **WIRE.** WhatsApp confirmed: (956) 377-9097. Add as a
+  secondary CTA button sitewide alongside (956) 377-2061.
+- `<!-- TRANSLATION BUTTON -->` — **BACKFILL — homepage only.** Spanish translation
+  toggle for the homepage. Not in this build — add in a future pass. Do not build
+  translated pages; a button is a lightweight toggle on one page only.
 - Social share image: `brand_assets/og-image.jpg` (1200×630) — [NEEDS INPUT — create before launch].
 
 ---
 
 ## Template Sections to DELETE for this client — FROZEN candidates, FILL the list
 
-Standard removable modules (delete any this trade doesn't offer):
-- Financing block / CTA — [DECIDE]
-- Insurance carrier-logo row — [DECIDE]
-- Review widget / star rating / review-count blocks — [DECIDE, default delete until confirmed]
-- Inventory / gallery page — [DECIDE — see gallery rules below]
-- Trust-badge pill row in the hero — delete by default (redundant with the eyebrow)
-- [NEEDS INPUT — any other home-services artifact irrelevant to this trade]
+This is a financial services business, NOT a home-services trade. Delete ALL
+home-services template artifacts:
+
+- All home-services-specific modules, copy, and framing — **DELETE**
+- Emergency / 24-7 / same-day service language — **DELETE** (not applicable)
+- Financing block / CTA — **DELETE** (Tax Advance is a service; handled in Income Tax page copy)
+- Insurance carrier-logo row — **DELETE** (no confirmed partnerships)
+- Review widget / star rating / review-count blocks — **[DECIDE — item 4; default delete until GHL widget confirmed]**
+- Inventory / gallery page — **DELETE** (not applicable to this trade)
+- Trust-badge pill row in the hero — **DELETE** by default (redundant with the eyebrow)
+- Any vehicle / equipment / job-site photo modules — **DELETE**
 
 ---
 
@@ -159,43 +183,70 @@ Standard removable modules (delete any this trade doesn't offer):
 
 Every field is confirmed from onboarding or flagged `[NEEDS INPUT]`. Nothing inferred.
 
-- Business name / short brand: [NEEDS INPUT]
-- Industry / trade: [NEEDS INPUT]
-- Owner: [NEEDS INPUT]. **FROZEN rule:** owner name is referenced only in a dedicated
-  "About the Owner" section or where genuinely required — never threaded through general
-  body copy, headings, meta/OG, or CTAs.
-- Staff / team: [NEEDS INPUT — names + roles]. **Never infer staff or roles from social
-  posts. Confirm directly with the client.**
-- Relationship claims: **FROZEN** — no "family owned," "husband and wife," "couple," or
-  any relationship structure without explicit written confirmation. "Family-run" is a
+- **Business name / short brand:** Loyalty Pro Services LLC (display: Loyalty Pro Services)
+- **Industry / trade:** Financial Services — Income Tax Preparation, Credit Repair,
+  Insurance, Certified Notary Public
+- **Owner:** Luciano Bocanegra. **FROZEN rule:** owner name is referenced only in a
+  dedicated "About the Owner" section or where genuinely required — never threaded through
+  general body copy, headings, meta/OG, or CTAs.
+- **Staff / team:** [NEEDS INPUT — names + roles beyond owner]. **Never infer staff or
+  roles from social posts. Confirm directly with the client.**
+- **Relationship claims:** **FROZEN** — no "family owned," "husband and wife," "couple,"
+  or any relationship structure without explicit written confirmation. "Family-run" is a
   tone signal (safe); a relationship *claim* is a fact (needs confirmation). [NEEDS INPUT]
-- Differentiator / ownership signal (e.g. veteran-owned): [NEEDS INPUT — confirmed only]
-- Owner background (for About page): [NEEDS INPUT]
+- **Differentiator / ownership signal (e.g. veteran-owned):** [NEEDS INPUT — confirmed only]
+- **Owner background (for About page):** [NEEDS INPUT — Luciano Bocanegra; years in the
+  industry, professional background, community ties. Do not infer from social posts.]
 - **FROZEN framing rule:** an experience figure is a PERSONAL claim, not a business-age
-  claim. Write "[N] years in the [trade]" — never "[N] years serving [City]" (implies
-  business age). Founding year is separate and [NEEDS INPUT] until confirmed.
-- Supplier / franchise / dealer relationship: [NEEDS INPUT]
-- Physical address: [NEEDS INPUT — or "service-area only, no public address"]
-  → this sets the schema variant (PostalAddress included vs omitted; see SEO section).
-- Phone (site): [NEEDS INPUT — GHL tracking number]
-- Phone (owner personal — NOT FOR PUBLICATION): [NEEDS INPUT — recorded only so it's never
-  mistaken for the site number; must return zero grep hits before deploy]
-- Email: [NEEDS INPUT]
-- Domain + canonical host: [NEEDS INPUT]
-- Founded year: [NEEDS INPUT — do not state or compute until confirmed]
-- Licenses / certifications: [NEEDS INPUT — publish none until confirmed]
-- Official tagline: [NEEDS INPUT]
-- Review / reputation status: [NEEDS INPUT — until confirmed: no widget, no stars, no
-  counts, no `aggregateRating`, no testimonials. Unattributed testimonials are never published.]
-- Price range: [NEEDS INPUT — for JSON-LD `priceRange`]
+  claim. Write "[N] years in the financial services industry" — never "[N] years serving
+  [City]" (implies business age). Founding year is separate and [NEEDS INPUT] until confirmed.
+- **Supplier / franchise / dealer relationship:** [NEEDS INPUT]
+- **Physical address:** 200 W Expressway 83, Suite D, San Juan, TX 78589
+  → **PostalAddress INCLUDED in schema.** Confirmed brick-and-mortar, walk-in traffic.
+  This is the ONE canonical address. The alternate "1201 N. Raul Longoria Rd, Suite P-B"
+  variant is disregarded — never published on this site.
+- **Phone (site / GHL tracking number):** (956) 377-2061 — ONLY number published on site and in schema
+- **Phone (personal — NOT FOR PUBLICATION):** (956) 377-9097 and (956) 337-9097 — personal/other numbers; must return zero grep hits before deploy
+- **WhatsApp:** (956) 377-9097 — wire as secondary CTA button sitewide; separate from GHL number
+- **Email:** loyaltycreditrepair@aol.com
+- **Facebook:** https://www.facebook.com/profile.php?id=100063535204012
+- **Other social:** [NEEDS INPUT]
+- **Domain + canonical host:** www.loyaltyproservices.com — www is canonical; set as Vercel Primary day one
+- **Founded year:** [NEEDS INPUT — do not state or compute until confirmed]
+- **Licenses / certifications:** Certified Notary Public — confirmed. All others
+  [NEEDS INPUT — publish none until confirmed].
+- **Official tagline:** "Giving a hand to help YOU move forward!"
+- **Review / reputation status:** 33 Facebook reviews at 100% recommend — confirmed and
+  public. No verbatim testimonials published without attribution to a real named reviewer.
+  Unattributed testimonials are never published. `aggregateRating` + on-site widget:
+  [DECIDE — item 4].
+- **Price range:** Credit Repair starting at $99 (client-published). Tax Refund Advance
+  up to $7,000 (client-published). Full JSON-LD `priceRange` [NEEDS INPUT — confirm with
+  Luciano].
 
-### Key operational facts — [NEEDS INPUT] (must be accurate everywhere once filled)
-- Service model (in-shop / mobile / both): [NEEDS INPUT]
-- Service-area / free-travel radius: [NEEDS INPUT]
-- Intake method / primary CTA framing: [NEEDS INPUT]
-- Any confirmed differentiators: [NEEDS INPUT]
+### Key operational facts — (must be accurate everywhere once filled)
+- **Service model:** Walk-in + appointment + phone/remote — all three confirmed
+- **Service-area / radius:** San Juan, TX based; serves broader RGV region — full city
+  list in Site Architecture below
+- **Intake method / primary CTA framing:** "Schedule your appointment" / "Book today" —
+  walk-ins also welcome per client's own marketing
+- **WhatsApp as CTA:** Confirmed primary contact channel for the RGV market. Include
+  WhatsApp button as a secondary CTA sitewide alongside the primary phone/form CTA.
+- **Bilingual market note:** RGV is heavily Spanish-speaking. [DECIDE — item 9]
+- **Tax Refund Advance:** Up to $7,000, approved in minutes, in-person. Fold into the
+  Income Tax Preparation page as a section — not a standalone page. No APR, fees, or
+  approval criteria published until confirmed.
+- **Credit Repair results claim:** "Results as little as 30–45 days" — client's own
+  published claim. Safe to reference; always frame as "results as little as 30–45 days"
+  and append "results may vary." Never write "guaranteed."
+- **Confirmed differentiators:** Results in 30–45 days; starting at $99 for credit
+  repair; walk-in + remote + WhatsApp access; Tax Refund Advance up to $7,000; e-file
+  system for maximum refund; Certified Notary Public on staff
 
-### Hours — [NEEDS INPUT] (for `openingHoursSpecification`)
+### Hours — (for `openingHoursSpecification`)
+- Monday–Saturday: 9:00 AM – 5:00 PM
+- Sunday: Closed
+- JSON-LD spec: `Mo,Tu,We,Th,Fr,Sa 09:00-17:00`
 
 ---
 
@@ -206,10 +257,38 @@ categories over narrow component terms). Minor/related services fold in as on-pa
 sections or FAQ, not their own pages. Default is six pages; flex only if the client
 genuinely needs more/fewer.
 
-- Flagship (highest volume + call volume): [NEEDS INPUT]
-- Secondary push (differentiator / highest ticket): [NEEDS INPUT]
-- Standard ×4: [NEEDS INPUT]
-- Folded-in sub-services (sections/FAQ, not pages): [NEEDS INPUT]
+**This client has 4 distinct service categories. Flexing to 4 service pages per FROZEN
+rule. No cannibalization risk between these four — each targets a different search intent.**
+
+- **Flagship (highest volume + call volume):** Income Tax Preparation
+  - Personal & business income tax prep via e-file system, maximum refund focus
+  - Tax Refund Advance (up to $7,000, in-person, approved in minutes) — section within page
+  - Taxpayer Document Checklist — section or FAQ within page
+  - Slug: `income-tax-preparation`
+
+- **Secondary push (differentiator / strongest market presence):** Credit Repair
+  - Removes: Student Loans, Late Payments, Medical Bills, Repossessions, Evictions,
+    Foreclosures, Child Support, Charge-Offs, Hard Inquiries, Bankruptcy, Collections
+  - Positive credit building guidance included
+  - Results as little as 30–45 days (client-published claim; always add "results may vary")
+  - Starting at $99 (client-published price)
+  - Slug: `credit-repair`
+
+- **Standard:** Insurance
+  - [NEEDS INPUT — type(s) of insurance, what's offered, any carrier relationships.
+    DO NOT write coverage claims, carrier names, or outcome promises until confirmed.]
+  - Slug: `insurance`
+
+- **Standard:** Certified Notary Public
+  - Affidavits, jurats, oaths of affirmation, bill of sale, custody & guardianship
+    agreements, wills, trusts, court documents, and more
+  - Slug: `notary-public`
+
+- **Folded-in sub-services (sections/FAQ, not their own pages):**
+  - Tax Refund Advance → Income Tax Preparation page
+  - Business Income Tax → Income Tax Preparation page (section)
+  - Credit score building guidance → Credit Repair page (section)
+  - Document checklist → Income Tax Preparation page (section)
 
 > ⚠️ **FROZEN anti-cannibalization:** keep distinct search intents on distinct pages
 > (e.g. repair vs replacement). Never introduce a broad umbrella page that cannibalizes
@@ -227,15 +306,35 @@ genuinely needs more/fewer.
 - Homepage `index.html`
 - About `about.html`
 - Contact / Thank-You `thank-you.html` (noindex, nofollow)
-- 6 service pages under `/services/`: [NEEDS INPUT — slugs]
-- 6 city pages under `/areas/`: [NEEDS INPUT — slugs]
-- Inventory/gallery page: [DECIDE — include only if applicable; see gallery rules]
+- 4 service pages under `/services/`:
+  - `/services/income-tax-preparation.html`
+  - `/services/credit-repair.html`
+  - `/services/insurance.html`
+  - `/services/notary-public.html`
+- 6 city pages under `/areas/`:
+  - `/areas/san-juan.html`
+  - `/areas/pharr.html`
+  - `/areas/mcallen.html`
+  - `/areas/edinburg.html`
+  - `/areas/mission.html`
+  - `/areas/[NEEDS INPUT].html` (City 6 — leave blank for now; Alamo, TX is next candidate)
+- Inventory/gallery page: **DELETE** — not applicable to this trade
 
 ### City priority — FROZEN methodology, FILL the order
 Home city anchors the homepage + NAP. Deepest city page = highest-volume target and
 becomes the CITY-PAGE TEMPLATE. Order drives GSC indexing sequence.
-- [NEEDS INPUT — primary → secondary → … with a one-line rationale each]
-- [DECIDE — any cities pending real search-volume data]
+
+1. **San Juan, TX** — primary city; anchors homepage, NAP, all schema. Physical location
+   at 200 W Expressway 83.
+2. **Pharr, TX** — ~1 mile from the business; immediate service radius; strong local
+   spillover volume.
+3. **McAllen, TX** — largest RGV metro; highest regional search volume; builds the
+   CITY-PAGE TEMPLATE as the "deepest city."
+4. **Edinburg, TX** — ~8 miles north; major RGV city; strong population and search volume
+   for tax and credit services.
+5. **Mission, TX** — ~12 miles west; solid RGV market; rounds out westward coverage.
+6. **[NEEDS INPUT — leave blank for now]** — Alamo, TX is the next closest candidate
+   (~5 miles east of San Juan); confirm before building.
 
 ---
 
@@ -248,6 +347,35 @@ For all page copy, read and follow `SEO-CONTENT-PROMPT.md` in full as the PRIMAR
 methodology before writing any content. If wording ever conflicts with the technical rules
 below, `SEO-CONTENT-PROMPT.md` wins on wording; the rules below govern technical
 implementation.
+
+**GBP variables for SEO-CONTENT-PROMPT.md — fill before each page:**
+- GBP primary category: Tax Preparation Service [NEEDS INPUT — confirm this matches what is currently set in GBP dashboard]
+- GBP secondary categories (recommended; confirm what is currently set and add any missing):
+  - Credit Counseling Service
+  - Notary Public
+  - Insurance Agency
+  - [NEEDS INPUT — confirm all categories actually set in GBP; add recommended ones if missing]
+- GBP services — CONFIRMED (currently set in GBP):
+  - Business Tax Services
+  - Income Tax Return Filing
+  - Income Tax Return Preparation
+  - IRS Audit Representation
+  - Local Tax Return Preparation
+- GBP services — RECOMMENDED TO ADD (not yet confirmed in GBP; add before launch for SEO coverage):
+  - Personal Tax Preparation
+  - Tax Refund Advance
+  - E-File Tax Services
+  - Credit Repair
+  - Credit Restoration
+  - Credit Building
+  - Insurance Services
+  - Certified Notary Public
+  - Affidavits
+  - Wills & Trusts Notarization
+  - Court Document Notarization
+  - Custody & Guardianship Agreements
+  - Bill of Sale Notarization
+- [NEEDS INPUT — confirm which recommended services Luciano adds to GBP before writing copy for those pages]
 
 ---
 
@@ -262,24 +390,28 @@ implementation.
 twitter summary_large_image + title/description/image; images → 1200×630 (flag if not created).
 
 **Structured Data (JSON-LD) — FROZEN patterns:**
-- Homepage: the correct `@type` for the trade `[NEEDS INPUT — e.g. AutoRepair / HVACBusiness / LocalBusiness]`
-  (never a mismatched type, never bare LocalBusiness if a specific subtype fits). Include
-  name, telephone (GHL), email, priceRange (pending), `openingHoursSpecification`,
-  `areaServed` (full city list), `hasOfferCatalog` (the six services).
-- **PostalAddress:** INCLUDE only if the client has a public address; OMIT entirely for
-  service-area businesses. `[DECIDE per address field above]`
+- Homepage: `@type: "FinancialService"` — locked. Include: name (`Loyalty Pro
+  Services LLC`), telephone (`(956) 377-2061`), email
+  (`loyaltycreditrepair@aol.com`), priceRange ([NEEDS INPUT]), `openingHoursSpecification`
+  (Mo-Sa 09:00–17:00), `areaServed` (full city list), `hasOfferCatalog` (all 4 services).
+- **PostalAddress:** **INCLUDE** — confirmed public physical address:
+  200 W Expressway 83, Suite D, San Juan, TX 78589.
 - **`aggregateRating`:** include ONLY when real reviews are confirmed AND displayed.
-- License numbers → `additionalProperty`.
+  [DECIDE — item 4; 33 Facebook reviews at 100% recommend are confirmed, but widget must
+  be wired first]
+- License numbers → `additionalProperty`. [NEEDS INPUT — no license numbers published
+  until confirmed]
 - **Service pages:** 3 blocks — `Service` + `FAQPage` (min 6 Q&As) + `BreadcrumbList`.
 - **City pages:** 3 blocks — `LocalBusiness` ref (same `@id` as homepage, not a
   re-declaration) + `FAQPage` (min 4 city-scoped Q&As) + `BreadcrumbList`.
   `areaServed` = that city only, never the full list.
-- **Inventory/gallery pages:** `ImageGallery` or `CollectionPage` only — never `Service`.
+- **Inventory/gallery pages:** N/A — deleted for this client.
 - **Thank-you trio (one atomic unit):** noindex/nofollow meta + excluded from `sitemap.xml`
   + Disallow in `robots.txt`.
-- **Per-page title collision:** the flagship service title must lead with a different
-  phrase than the homepage title even when they share a keyword.
-- **Offer-catalog count == live service-page count.**
+- **Per-page title collision:** the Income Tax Preparation page title must lead with a
+  different phrase than the homepage title even when they share a keyword.
+- **Offer-catalog count == live service-page count.** This build has 4 service pages =
+  4 offers in the catalog.
 - Validate at `search.google.com/test/rich-results` before launch.
 
 **Visible on-page SEO — FROZEN:** exactly one `<h1>`/page; H2/H3 hierarchy, no skipped
@@ -291,13 +423,29 @@ just swap the city name (doorway-page penalty); reference real, VERIFIED local a
 (highways/neighborhoods/landmarks/districts) — flag `[VERIFY]` rather than invent; unique
 intro + unique "why [City] chooses us" per page.
 
+**RGV-specific local anchors confirmed for copy:**
+- San Juan: Expressway 83 / US-83 / I-2 (same road — use "Expressway 83" per address);
+  borders Pharr to the west, Alamo to the east
+- Pharr: [NEEDS INPUT — verify landmarks before writing; e.g. Pharr-McAllen bridge area `[VERIFY]`]
+- McAllen: [NEEDS INPUT — verify landmarks before writing; e.g. La Plaza Mall area `[VERIFY]`]
+- Edinburg: [NEEDS INPUT — verify landmarks; e.g. UTRGV campus area `[VERIFY]`]
+- Mission: [NEEDS INPUT — verify landmarks before writing]
+- City 6 / Alamo: [NEEDS INPUT — verify if confirmed]
+- Flag every landmark as `[VERIFY]` until ground-truthed. Never invent local anchors.
+
 **Technical SEO files — FROZEN:** `sitemap.xml` (all indexable pages; exclude thank-you);
 `robots.txt` (allow crawl, disallow thank-you, point to sitemap).
 
 **Title/description patterns — FILL:**
-- Homepage: [NEEDS INPUT]
-- Service page: [NEEDS INPUT]
-- City page: [NEEDS INPUT]
+- Homepage: `Income Tax, Credit Repair & Notary in San Juan TX | Loyalty Pro Services`
+  (58 chars) / `Loyalty Pro Services in San Juan, TX offers income tax preparation, credit
+  repair, insurance, and certified notary public services. Walk-ins welcome. Call today.`
+- Service page: `[Service Name] in San Juan, TX | Loyalty Pro Services` /
+  `Need [service] in San Juan, TX? Loyalty Pro Services helps RGV residents get results.
+  Walk-ins welcome. Call or WhatsApp to schedule.`
+- City page: `Income Tax & Credit Repair in [City] TX | Loyalty Pro Services` /
+  `Loyalty Pro Services helps [City] residents with income tax prep, credit repair,
+  insurance, and notary services. Serving the RGV. Walk-ins welcome.`
 
 ---
 
@@ -338,8 +486,7 @@ a text column and **one** uniform `.photo-frame` photo — stacking text-first o
 The photo side alternates down the page (right, left, right…) and section backgrounds
 alternate light/dark. **One photo per split; never a photo grid inside a split.** Text
 column = optional eyebrow → H2 → 1–2 short paragraphs → optional 2×2 checklist → optional
-inline `link-arrow`. The photo *tier* (below) sets how many splits a page gets — one split
-per photo slot (flagship service = 5 splits, standard = 2, city = 1 coverage split).
+inline `link-arrow`.
 
 ### Cards — icon-free, centered — FROZEN
 Service / feature / value cards ship **without icons or emblems** (no icon squares, no
@@ -348,39 +495,35 @@ unchanged. **Numbered step cards keep their 01–04 numbers** — those aren't i
 a dark section take a translucent dark-card treatment so text stays legible. The contact
 block keeps its functional call/email/address icons (contact affordances, not card emblems).
 
-**OPTIONAL MODULE accent sweep:** the commented-out OPTIONAL MODULE blocks (insurance carrier row, review widget) sit on dark sections and use raw `--color-accent` internally on their dark-card labels — any build that enables one must sweep those labels to `--color-accent-bright` per the accent-on-dark rule.
-
-### Homepage FAQ + gallery — FROZEN
-The homepage ships an **active** FAQ accordion (5–6 token Q&As, same `<details>` styling as
-service/city pages) and an **active** uniform gallery grid (8 `.photo-frame` tiles at 1-
-and 2-column breakpoints so the last row always fills). These are page sections, distinct
-from the optional inventory/gallery *page* below.
-
 ### Gallery / inventory section — uniform grid, no dead space
-If the client has a dedicated gallery or inventory section:
-- **Uniform grid:** equal cells, consistent gutters, every image the same size.
-- **No dead space and no ragged last row** — size the grid so the final row fills or is
-  balanced; never leave an orphaned single image floating in an empty row.
-- Inventory/gallery page is **blocked until real photos exist** — do not ship it against
-  placeholders.
-- Excluded photo types apply here too (see below).
+**DELETE — not applicable to this client.**
 
 ### Photo Tier Allocation — FROZEN default (override per client at strategy lock)
 | Page type | Body photos | Hero |
 |---|---|---|
-| Flagship service | 5 | ✓ |
-| Secondary push service | 3 | ✓ |
-| Standard service | 2 | ✓ |
+| Flagship service (Income Tax Preparation) | 5 | ✓ |
+| Secondary push service (Credit Repair) | 3 | ✓ |
+| Standard service (Insurance) | 2 | ✓ |
+| Standard service (Certified Notary Public) | 2 | ✓ |
 | City page | 1 | ✓ |
-| About | 2 (2 splits) | ✓ |
-| Inventory / gallery | No limit (reuse accepted) | ✓ |
+| About | 2 | ✓ |
 
 **FROZEN rules:** one-photo-one-slot on all non-inventory pages (no photo twice on a
-page); cross-page reuse minimized except on inventory; excluded types everywhere —
-readable license plates, strong tilt/rotation, stained/damaged subjects, anything
-privacy-sensitive; owner/people slots use `aspect-[3/4]` + `object-position: center top`
-(portrait is the norm for headshots); document EXACT asset filenames confirmed by
-`ls brand_assets/` — never assume naming.
+page); cross-page reuse minimized; excluded types everywhere — readable license plates,
+strong tilt/rotation, stained/damaged subjects, anything privacy-sensitive; owner/people
+slots use `aspect-[3/4]` + `object-position: center top` (portrait is the norm for
+headshots); document EXACT asset filenames confirmed by `ls brand_assets/` — never assume
+naming.
+
+**Client photos currently available (confirm higher-res versions before placing):**
+- Owner photo — Luciano Bocanegra in suit, from marketing flyer. Confirm if a higher-res
+  standalone version exists for the About page. Use `aspect-[3/4]` + `object-position: center top`.
+- Exterior / storefront night shot — visible in Facebook photos. Confirm if higher-res exists.
+- Credit score result screenshots — [NEEDS INPUT — not available yet; backfillable]. When
+  received: use as supporting visuals on Credit Repair page ONLY with "Results may vary —
+  individual results not guaranteed" caption. Never use specific point-gain numbers as
+  headline claims. No specific scores in copy or schema.
+- All other content photos: [NEEDS INPUT]
 
 ### City-page clone zones — FROZEN
 Four unique zones per city, everything else shared:
@@ -397,8 +540,9 @@ never modify it during a city clone pass:
 Code MUST save real PNG files to `./temporary screenshots/` and report the exact path — a
 prose description is never a substitute. **Number of rounds is tiered by page type:**
 
-- **Gated template pages — homepage, flagship service, deepest city: 2 comparison rounds.**
-  These set the pattern everything inherits; iterate until right.
+- **Gated template pages — homepage, flagship service (Income Tax Preparation), deepest
+  city (McAllen): 2 comparison rounds.** These set the pattern everything inherits;
+  iterate until right.
 - **Clones and structural pages — remaining services/cities, about, thank-you: 1 round +
   a click-through.** They inherit an approved parent, so verify, don't re-iterate.
 - More rounds only if the 1-round check surfaces a real problem.
@@ -435,28 +579,43 @@ layer. Intentional spacing tokens. A base→elevated→floating depth system.
 
 ## Locked Language — FROZEN framework, FILL per client
 Freeze anything that must never drift:
-- Insurance framing: [NEEDS INPUT — e.g. "works with all carriers"; never name a carrier
-  or promise coverage outcomes / $0 deductible; route to "we'll help you file the claim"]
-- Warranty: [NEEDS INPUT — publish no warranty scope until confirmed in writing]
-- Certification/quality claims: [NEEDS INPUT — no cert claim until confirmed]
-- Ownership signal: [NEEDS INPUT — confirmed only]
-- Experience framing: [NEEDS INPUT — personal-experience wording, not business-age]
-- Testimonials/reviews: [NEEDS INPUT — none publishable until reputation confirmed]
-- **Guarantee / warranty scope, licensing & insurance status, and insurance-coverage
-  outcomes are `[NEEDS INPUT]` per client and must NEVER be asserted in base template
-  copy** — not in body, headings, cards, trust badges/pills, meta, or JSON-LD. Ship them
-  as claim-free or self-flagged placeholders (see the service-page guarantee-FAQ answer
-  for the pattern); the client confirms scope in writing before any such claim goes live.
-  Covers "satisfaction guarantee," "Licensed & Insured," and "we bill your carrier / most
-  claims cost little or nothing."
+- **Insurance framing:** [NEEDS INPUT — pending insurance service details. FROZEN: never
+  name a specific carrier, never promise coverage outcomes, never "$0 deductible." Route
+  insurance inquiries to "let us help you find the right coverage" + CTA.]
+- **Warranty / guarantee:** No warranty language until confirmed in writing. Credit repair
+  results must always be framed as "results as little as 30–45 days" + "results may vary."
+  Never write "guaranteed results" or "guaranteed removal."
+- **Certification/quality claims:** "Certified Notary Public" — confirmed, use freely.
+  All other certifications and license claims [NEEDS INPUT — publish none until confirmed].
+- **Ownership signal:** [NEEDS INPUT — confirmed only. No veteran-owned, minority-owned,
+  or other ownership designation without explicit written confirmation from Luciano.]
+- **Experience framing:** "[N] years in the financial services industry" —
+  [NEEDS INPUT — N is not confirmed]. Never write "[N] years serving [City]." Founding
+  year [NEEDS INPUT] — do not state or compute until confirmed.
+- **Testimonials/reviews:** 33 Facebook reviews at 100% recommend are confirmed and
+  public. Reference the count and rating only if the GHL widget is wired. No verbatim
+  quotes without attribution. No made-up testimonials ever.
+- **Tax Refund Advance framing:** "Tax Refund Advance up to $7,000 — get approved in
+  minutes" — client-published, safe to use. No APR, fees, or approval conditions until
+  confirmed.
+- **Credit repair pricing:** "Starting at $99" — client-published, safe to use. No other
+  pricing until confirmed.
+- **Credit repair results:** Always "results as little as 30–45 days" + "results may
+  vary." Never "guaranteed."
+- **Bilingual / WhatsApp framing:** [DECIDE — item 9. At minimum, CTA copy should feel
+  accessible to Spanish speakers: "Call or WhatsApp" as a paired CTA is recommended.]
+
+---
 
 ## Hard Rules — FROZEN
 - No invented facts; confirm before filling any `[NEEDS INPUT]`.
 - No price / range / "starting at" unless explicitly confirmed here — route pricing intent
-  to the quote CTA (applies to copy, FAQ, AND JSON-LD Offer blocks).
+  to the quote CTA (applies to copy, FAQ, AND JSON-LD Offer blocks). **Exception:**
+  "$99 credit repair starting price" and "Tax Refund Advance up to $7,000" are both
+  client-published and may be used with the locked framing above.
 - No insurance coverage-outcome claims.
 - No relationship claim without written confirmation.
-- No review widgets/stars/counts/`aggregateRating` until reputation is confirmed.
+- No review widgets/stars/counts/`aggregateRating` until GHL widget is confirmed and wired.
 - Never infer ownership/roles/relationships from social posts.
 - Never publish the owner's personal number — GHL tracking number only; grep returns zero
   hits for the personal number before deploy.
@@ -464,8 +623,15 @@ Freeze anything that must never drift:
 - No readable license plates or privacy-sensitive photos.
 - Strip the template's red; no default Tailwind blue/indigo as primary.
 - No `transition-all`.
+- Never publish credit repair score screenshots with specific point numbers without a
+  "results may vary" disclaimer and resolution of item 8 (DECISIONS FOR JUAN).
+- Never publish insurance carrier names, coverage details, or outcome promises until
+  confirmed in writing by Luciano.
+- Never use "guaranteed" in any context (results, refunds, approvals).
 - Follow the tiered screenshot rule above — don't stop after one pass on a *gated template
   page*; a single round + click-through is correct for clones.
+
+---
 
 ## Git Discipline — FROZEN
 - Commit/push only when asked; branch first if on the default branch.
@@ -483,12 +649,63 @@ Freeze anything that must never drift:
 
 ---
 
-## Active Blockers — [NEEDS INPUT] summary (fill per client)
+## Active Blockers — summary
 
-**Launch-blocking:** [NEEDS INPUT — e.g. GHL tracking number, GHL form embed, chat/tracking scripts, og-image]
+**Launch-blocking (must resolve before deploy):**
+- GHL contact form embed code [NEEDS INPUT]
+- GHL chat widget script [NEEDS INPUT]
+- GHL external tracking script [NEEDS INPUT]
+- og-image 1200×630 (`brand_assets/og-image.jpg`) — create before launch
+- Pre-deploy grep check: zero hits for (956) 377-9097 and (956) 337-9097 in published code
 
-**Backfillable (build against placeholders, swap in one pass):** [NEEDS INPUT — e.g.
-photos, review status, certifications, founding year, social links, priceRange, warranty terms]
+**Backfillable (build against placeholders, swap in one pass):**
+- Hero background image (`brand_assets/hero-background.*`)
+- CTA background image (`brand_assets/cta-background.*`)
+- White/reversed logo version for dark nav/footer
+- Client content photos (walk-in office, team, service context images)
+- Luciano's high-res standalone photo for About page
+- Credit score result screenshots (for Credit Repair page; see locked framing above)
+- Review widget (GHL setup pending)
+- City 6 page (leave blank until Alamo or another city is confirmed)
+- Founding year
+- Owner background / bio copy for About page
+- GBP primary category + secondary categories confirmation + recommended services added to GBP
+- Insurance service details (type, scope, framing)
+- Staff names and roles beyond owner
+- Social media links beyond Facebook
+- Certifications and license numbers beyond Certified Notary Public
+- JSON-LD `priceRange`
+- Ownership signal / differentiator (if any)
 
-**Open decisions for Juan (resolve at strategy lock):** [DECIDE — e.g. cities pending
-volume data, any framing calls, gallery/inventory page yes/no]
+**Open decisions for Juan (resolve at strategy lock):**
+- See DECISIONS FOR JUAN below
+
+---
+
+---
+
+# OPEN ITEMS — backfill before launch
+
+**Three things still needed from Luciano (all backfillable — build now, swap in later):**
+
+1. **GHL scripts** — form embed code, chat widget script, external tracking script.
+   Drop these in as the final step before go-live. Everything else builds around their
+   placeholder comments.
+
+2. **Insurance scope** — what type(s) of insurance Luciano offers. The Insurance page
+   shell builds now; copy fills when confirmed. Do not write coverage claims or carrier
+   names until Luciano confirms in writing.
+
+3. **About page details** — Luciano's years in the industry, founding year, personal
+   background. Build the About page structure now; drop in the real bio when received.
+   Do not invent or compute founding year.
+
+**One future-pass item (not now):**
+- Reversed/white logo for dark nav/footer (white wordmark + gold accents). Build with
+  CSS treatment as a placeholder; swap in the real file when Luciano provides it.
+- Translation toggle on homepage only — add after launch in a single future pass.
+- Review widget + `aggregateRating` — add in a future pass when GHL widget is configured.
+- City 6 page — Alamo, TX is the next candidate; build when confirmed.
+- GBP: Luciano should add recommended secondary categories (Credit Counseling Service,
+  Notary Public, Insurance Agency) and additional services to GBP dashboard before launch.
+  This is Luciano's task, not a build blocker.
