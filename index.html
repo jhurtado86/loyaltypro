@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>[Primary Service] in [City] | Loyalty Pro Services</title>
-  <meta name="description" content="[Primary Service] in [City], [ST] and across the [Region]. Same-day appointments, free estimates, and clear, upfront pricing. Call (555) 000-0000." />
-  <meta name="keywords" content="[Primary Service] [City] [ST], [Primary Service] [City], local [Primary Service] [Region], [Primary Service] near me [City], Pharr [Primary Service], professional [Primary Service] [Region], Loyalty Pro Services [City]" />
+  <title>Income Tax Preparation in San Juan, TX | Loyalty Pro</title>
+  <meta name="description" content="Income tax preparation, credit repair, insurance, and certified notary services in San Juan, TX. Walk-ins welcome Mon–Sat. Call or WhatsApp today." />
+  <meta name="keywords" content="income tax preparation San Juan TX, tax preparer San Juan TX, credit repair San Juan TX, notary public San Juan TX, insurance San Juan TX, tax preparation Rio Grande Valley, income tax near me San Juan, credit repair Pharr McAllen, Loyalty Pro Services San Juan" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <link rel="canonical" href="https://yourbusiness.com/" />
+  <link rel="canonical" href="https://www.loyaltyproservices.com/" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="[Primary Service] in [City] | Loyalty Pro Services" />
-  <meta property="og:description" content="[Primary Service] across [City] &amp; the [Region]. Same-day appointments, free estimates, and mobile service to your door. Call (555) 000-0000." />
-  <meta property="og:url" content="https://yourbusiness.com/" />
+  <meta property="og:title" content="Income Tax Preparation in San Juan, TX | Loyalty Pro" />
+  <meta property="og:description" content="Income tax preparation, credit repair, insurance, and certified notary services in San Juan, TX. Walk-ins welcome Mon–Sat. Call or WhatsApp today." />
+  <meta property="og:url" content="https://www.loyaltyproservices.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://placehold.co/1200x630" /><!-- PLACEHOLDER: brand_assets/og-image.jpg does not exist yet — create 1200×630 social share image before launch -->
   <meta property="og:image:width" content="1200" />
@@ -22,8 +22,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="[Primary Service] in [City] | Loyalty Pro Services" />
-  <meta name="twitter:description" content="[Primary Service] across [City] &amp; the [Region]. Same-day appointments, free estimates, and clear, upfront pricing. Call (555) 000-0000." />
+  <meta name="twitter:title" content="Income Tax Preparation in San Juan, TX | Loyalty Pro" />
+  <meta name="twitter:description" content="Income tax preparation, credit repair, insurance, and certified notary services in San Juan, TX. Walk-ins welcome Mon–Sat. Call or WhatsApp today." />
   <meta name="twitter:image" content="https://placehold.co/1200x630" /><!-- PLACEHOLDER: same 1200×630 image -->
 
   <script src="https://cdn.tailwindcss.com"></script>
@@ -274,8 +274,12 @@
     .hero-bg .btn-outline:hover { border-color: rgba(var(--color-accent-rgb), 0.50); background: rgba(var(--color-dark-rgb), 0.14); transform: translateY(-2px); }
     @media (max-width: 767px) { .hero-text-block h1 { font-size: 2.15rem !important; } }
 
+    /* Label is --color-ink, NOT white: white on the amber fill measures 1.88:1 and fails
+       WCAG AA. Ink on --color-accent is 9.45:1, and on the --color-accent-bright hover
+       state 10.35:1, so both states stay readable. Hover lightens (accent -> accent-bright)
+       rather than darkening to accent-deep, which would drop ink to 3.78:1. */
     .btn-primary {
-      background: var(--color-accent); color: var(--color-bg);
+      background: var(--color-accent); color: var(--color-ink);
       font-weight: 700; border-radius: 8px; padding: 14px 28px; font-size: 15px;
       letter-spacing: 0.01em;
       box-shadow: 0 4px 18px rgba(var(--color-accent-rgb), 0.30);
@@ -284,7 +288,7 @@
                   background 0.18s cubic-bezier(0.4,0,0.2,1);
       display: inline-flex; align-items: center; gap: 8px;
     }
-    .btn-primary:hover  { background: var(--color-accent-deep); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(var(--color-accent-rgb), 0.38); }
+    .btn-primary:hover  { background: var(--color-accent-bright); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(var(--color-accent-rgb), 0.38); }
     .btn-primary:active { transform: translateY(0); box-shadow: 0 2px 10px rgba(var(--color-accent-rgb), 0.22); }
     .btn-primary:focus-visible { outline: 2px solid var(--color-accent-deep); outline-offset: 3px; }
 
@@ -427,57 +431,54 @@
 
   <!-- Homepage business schema.
        BLOCKER — "@type" is still [BUSINESS @TYPE]. The trade for Loyalty Pro Services LLC is
-       NOT confirmed: the logo ("Loyalty Pro Services LLC" + a handshake mark) identifies the
-       business but not its industry, so the schema.org subtype cannot be derived. Set it to the
-       trade's real type (e.g. AutoRepair, HVACBusiness, PlumbingBusiness, RoofingContractor,
-       Electrician, CleaningService); fall back to LocalBusiness only if no subtype fits.
-       Do NOT guess — a mismatched @type is worse than none.
-       PostalAddress: kept below per the build request, values still tokens. CLAUDE.md makes this
-       conditional — DELETE the whole "address" property if Loyalty Pro is service-area only with
-       no public address. Resolve at strategy lock.
-       No "aggregateRating" and no "priceRange" are present by design (reviews unconfirmed; no
-       price claim until confirmed in writing).
-       FLAG — "openingHoursSpecification" below is inherited TEMPLATE SCAFFOLD (Mon-Fri 8-6,
-       Sat 9-4), not confirmed Loyalty Pro hours. Replace with the client's real hours or delete
-       the property before launch; Google surfaces these. -->
+       RESOLVED at strategy lock (CLAUDE.md):
+       - @type is FinancialService (locked — tax prep, credit repair, insurance, notary).
+       - PostalAddress INCLUDED: confirmed public brick-and-mortar with walk-in traffic at
+         200 W Expressway 83, Suite D, San Juan, TX 78589. This is the ONE canonical address.
+       - openingHoursSpecification is the client's confirmed Mo-Sa 09:00-17:00 (Sunday closed).
+       - "aggregateRating" is OMITTED by design: 33 Facebook reviews at 100% recommend are
+         confirmed but the GHL review widget is not wired, and CLAUDE.md forbids a rating that
+         is not also displayed on the page.
+       - "priceRange" is OMITTED: still [NEEDS INPUT], pending confirmation from the client.
+       - telephone is the GHL tracking number ONLY. The personal/WhatsApp line never appears
+         as the business telephone. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "[BUSINESS @TYPE]",
-    "@id": "https://yourbusiness.com/#business",
+    "@type": "FinancialService",
+    "@id": "https://www.loyaltyproservices.com/#business",
     "name": "Loyalty Pro Services LLC",
-    "description": "[Primary Service] in [City], [ST] and across the [Region]. Serving homes and businesses with same-day appointments, free estimates, and mobile service.",
-    "url": "https://yourbusiness.com/",
-    "telephone": "+15550000000",
-    "email": "hello@yourbusiness.com",
+    "legalName": "Loyalty Insurance, Credit Repair, Income Tax & Notary Public Services LLC",
+    "slogan": "Giving a hand to help YOU move forward!",
+    "description": "Income tax preparation, credit repair, insurance, and certified notary public services in San Juan, TX and across the Rio Grande Valley. Walk-ins, appointments, and remote service.",
+    "url": "https://www.loyaltyproservices.com/",
+    "telephone": "+19563772061",
+    "email": "loyaltycreditrepair@aol.com",
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=100063535204012"
+    ],
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "[Street Address]",
-      "addressLocality": "[City]",
-      "addressRegion": "[ST]",
-      "postalCode": "[ZIP]",
+      "streetAddress": "200 W Expressway 83, Suite D",
+      "addressLocality": "San Juan",
+      "addressRegion": "TX",
+      "postalCode": "78589",
       "addressCountry": "US"
     },
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-        "opens": "08:00",
-        "closes": "18:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Saturday",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
         "opens": "09:00",
-        "closes": "16:00"
+        "closes": "17:00"
       }
     ],
     "areaServed": [
-      { "@type": "City", "name": "[City]",   "containedInPlace": { "@type": "State", "name": "[State]" } },
-      { "@type": "City", "name": "Pharr",  "containedInPlace": { "@type": "State", "name": "[State]" } },
-      { "@type": "City", "name": "McAllen",   "containedInPlace": { "@type": "State", "name": "[State]" } },
-      { "@type": "City", "name": "Edinburg",     "containedInPlace": { "@type": "State", "name": "[State]" } },
-      { "@type": "City", "name": "Mission",  "containedInPlace": { "@type": "State", "name": "[State]" } }
+      { "@type": "City", "name": "San Juan", "containedInPlace": { "@type": "State", "name": "Texas" } },
+      { "@type": "City", "name": "Pharr",    "containedInPlace": { "@type": "State", "name": "Texas" } },
+      { "@type": "City", "name": "McAllen",  "containedInPlace": { "@type": "State", "name": "Texas" } },
+      { "@type": "City", "name": "Edinburg", "containedInPlace": { "@type": "State", "name": "Texas" } },
+      { "@type": "City", "name": "Mission",  "containedInPlace": { "@type": "State", "name": "Texas" } }
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -537,7 +538,7 @@
             <svg class="nav-chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown-menu" aria-label="Areas We Serve">
-            <a href="/areas/san-juan.html">[City]</a>
+            <a href="/areas/san-juan.html">San Juan</a>
             <a href="/areas/pharr.html">Pharr</a>
             <a href="/areas/mcallen.html">McAllen</a>
             <a href="/areas/edinburg.html">Edinburg</a>
@@ -547,9 +548,9 @@
         <!-- END SHARED ZONE: Areas We Serve dropdown -->
         <a href="/about.html" class="nav-link text-sm font-medium text-muted hover:text-white transition-colors duration-150">About</a>
         <a href="/#contact"     class="nav-link text-sm font-medium text-muted hover:text-white transition-colors duration-150">Contact</a>
-        <a href="tel:+15550000000" class="btn-primary text-sm py-2.5 px-5 phone-pulse ml-4">
+        <a href="tel:+19563772061" class="btn-primary text-sm py-2.5 px-5 phone-pulse ml-4">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          (555) 000-0000
+          (956) 377-2061
         </a>
       </div>
 
@@ -583,7 +584,7 @@
           <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
         <div id="mobile-areas-submenu" class="mobile-services-submenu">
-          <a href="/areas/san-juan.html">[City]</a>
+          <a href="/areas/san-juan.html">San Juan</a>
           <a href="/areas/pharr.html">Pharr</a>
           <a href="/areas/mcallen.html">McAllen</a>
           <a href="/areas/edinburg.html">Edinburg</a>
@@ -592,9 +593,9 @@
         <!-- END SHARED ZONE: Areas We Serve dropdown -->
         <a href="/about.html" class="mobile-nav-link py-3 px-3 rounded-lg font-medium">About</a>
         <a href="/#contact"   class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Contact</a>
-        <a href="tel:+15550000000" class="btn-primary mt-3 justify-center">
+        <a href="tel:+19563772061" class="btn-primary mt-3 justify-center">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          Call (555) 000-0000
+          Call (956) 377-2061
         </a>
       </div>
     </div>
@@ -603,12 +604,12 @@
   <!-- ============================================================
        HERO
   ============================================================ -->
-  <section class="hero-bg relative min-h-screen flex items-center overflow-hidden" style="padding-top: clamp(88px, 14vw, 128px); padding-bottom: clamp(56px, 8vw, 96px);" aria-label="Loyalty Pro Services [Primary Service] in [City] [ST]">
+  <section class="hero-bg relative min-h-screen flex items-center overflow-hidden" style="padding-top: clamp(88px, 14vw, 128px); padding-bottom: clamp(56px, 8vw, 96px);" aria-label="Loyalty Pro Services income tax preparation in San Juan TX">
 
     <!-- OFF-LIMITS: hero-background — dedicated named file only, never a content photo -->
     <img
       src="https://placehold.co/1920x1080"
-      alt="[Primary Service] in [City] and across the [Region] — Loyalty Pro Services"
+      alt="Income tax preparation and credit repair office in San Juan, Texas — Loyalty Pro Services"
       fetchpriority="high"
       style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; z-index: 0;"
     />
@@ -631,46 +632,50 @@
 
 
         <!-- Eyebrow -->
-        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-line); margin-bottom: 20px; text-shadow: 0 1px 8px rgba(0,0,0,0.45);">Trusted Local [Primary Service]</p>
+        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-line); margin-bottom: 20px; text-shadow: 0 1px 8px rgba(0,0,0,0.45);">San Juan &amp; the Rio Grande Valley</p>
 
         <h1 class="font-display text-white mb-5" style="font-size: clamp(2.4rem, 6vw, 3.8rem); letter-spacing: -0.03em; line-height: 1.06; font-weight: 800; text-shadow: 0 2px 24px rgba(0,0,0,0.45);">
-          Professional<br />[Primary Service]<br />
-          <span style="color: var(--color-accent-bright);">in [City], [ST].</span>
+          Income Tax Preparation<br />in San Juan, TX<br />
+          <span style="color: var(--color-accent-bright);">Without the Guesswork.</span>
         </h1>
 
         <p class="mb-8 max-w-xl" style="color: rgba(255,255,255,0.88); font-size: clamp(1rem, 2.2vw, 1.125rem); line-height: 1.72; text-shadow: 0 1px 8px rgba(0,0,0,0.35);">
-          When you need a job done right in [City], the last thing you want is the runaround. Our team comes to you, explains every step, and stands behind clean, careful work. Every job we take on is <strong style="color: var(--color-bg);">handled start to finish by our own crew</strong>.
+          Tax season shouldn't feel like a guessing game. We file your return through our e-file system so you keep every dollar you have coming. We also handle credit repair, insurance, and certified notary work — <strong style="color: var(--color-bg);">all from one office on Expressway 83</strong>. Walk in Monday through Saturday, or send us a message on WhatsApp.
         </p>
 
-        <!-- CTAs -->
+        <!-- CTAs — phone is the GHL tracking number; WhatsApp is the paired secondary CTA -->
         <div class="flex flex-wrap gap-4 mb-10">
-          <a href="tel:+15550000000" class="btn-primary text-base px-7 py-4">
+          <a href="tel:+19563772061" class="btn-primary text-base px-7 py-4">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call Now — (555) 000-0000
+            Call (956) 377-2061
           </a>
-          <a href="/#contact" class="btn-outline text-base px-7 py-4">
-            Get a Free Quote
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+          <a href="https://wa.me/19563779097" class="btn-outline text-base px-7 py-4" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Message on WhatsApp
           </a>
         </div>
 
-        <!-- Stats row -->
+        <!-- Stats row — every figure below is a client-published, confirmed number -->
         <div class="flex flex-wrap gap-8">
           <div>
-            <div class="font-display font-bold text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Upfront</div>
-            <div class="text-muted text-sm mt-0.5">Honest Pricing</div>
+            <div class="font-display font-bold text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">$7,000</div>
+            <div class="text-muted text-sm mt-0.5">Tax Refund Advance</div>
           </div>
           <div class="w-px" style="background: rgba(255,255,255,0.14);"></div>
           <div>
-            <div class="font-display font-bold text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Mobile</div>
-            <div class="text-muted text-sm mt-0.5">Service Available</div>
+            <div class="font-display font-bold text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">30–45 Days</div>
+            <div class="text-muted text-sm mt-0.5">Credit Repair Results</div>
           </div>
           <div class="w-px" style="background: rgba(255,255,255,0.14);"></div>
           <div>
-            <div class="font-display font-bold text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Free</div>
-            <div class="text-muted text-sm mt-0.5">Free Estimates</div>
+            <div class="font-display font-bold text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Mon–Sat</div>
+            <div class="text-muted text-sm mt-0.5">Walk-Ins Welcome</div>
           </div>
         </div>
+
+        <p class="text-xs mt-5" style="color: rgba(255,255,255,0.58); text-shadow: 0 1px 6px rgba(0,0,0,0.4);">
+          Credit repair timelines are typical, not promised — results may vary.
+        </p>
 
       </div>
     </div>
@@ -692,13 +697,13 @@
           <div class="fade-up">
             <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent-deep); margin-bottom: 14px;">Local &amp; Trusted</p>
             <h2 class="font-display text-4xl lg:text-[2.75rem] font-bold text-white mb-6" style="letter-spacing: -0.03em; line-height: 1.1;">
-              Your Local [Primary Service] Team in [City]
+              Four Services, One Office on Expressway 83
             </h2>
             <p class="text-muted text-lg mb-5" style="line-height: 1.7;">
-              Loyalty Pro Services is a local [Primary Service] company serving [City] and the surrounding [Region]. We handle everything from quick fixes to full installations — and our team comes to you, on your schedule.
+              Most people in San Juan end up driving to one place for their taxes, another for credit help, and somewhere else to get a paper notarized. Loyalty Pro Services puts all four under one roof at 200 W Expressway 83 — income tax preparation, credit repair, insurance, and certified notary work.
             </p>
             <p class="text-muted text-lg mb-7" style="line-height: 1.7;">
-              Every job is handled start to finish by our own crew. We explain each step, quote up front, and stand behind clean, careful work — the kind that keeps [City] neighbors sending us their friends.
+              Come in when it suits you. Walk in Monday through Saturday, book a time ahead, or handle it by phone or WhatsApp if getting to the office is hard. You talk to a real person either way, and you leave knowing what happens next.
             </p>
             <a href="/about.html" class="link-arrow">
               Learn more about our team
@@ -709,7 +714,7 @@
           <!-- Photo -->
           <div class="fade-up" style="transition-delay: 0.1s;">
             <div class="photo-frame">
-              <img src="https://placehold.co/1200x900" alt="Loyalty Pro Services [Primary Service] team in [City]" loading="lazy" />
+              <img src="https://placehold.co/1200x900" alt="Loyalty Pro Services tax preparation and credit repair office in San Juan, TX" loading="lazy" />
             </div>
           </div>
 
@@ -729,7 +734,7 @@
             Getting Started Is Simple
           </h2>
           <p class="text-muted text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
-            From your first call to a finished job, our team keeps it clear and easy — across [City] and the [Region].
+            No long forms and no runaround. Here is how it goes for most people who come see us in San Juan.
           </p>
         </div>
 
@@ -737,26 +742,26 @@
 
           <div class="feature-card text-center">
             <div class="font-display font-extrabold mb-3" style="font-size: 2.25rem; line-height: 1; color: var(--color-accent-bright);">01</div>
-            <h3 class="font-display font-bold text-white text-lg mb-2">Call or Message Us</h3>
-            <p class="text-muted text-sm" style="line-height: 1.7;">Tell us what you need anywhere in [City] or the [Region]. We answer your questions and get you a fast quote.</p>
+            <h3 class="font-display font-bold text-white text-lg mb-2">Call, Message, or Walk In</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">Reach us at (956) 377-2061, send a WhatsApp message, or stop by the office Monday through Saturday.</p>
           </div>
 
           <div class="feature-card text-center">
             <div class="font-display font-extrabold mb-3" style="font-size: 2.25rem; line-height: 1; color: var(--color-accent-bright);">02</div>
-            <h3 class="font-display font-bold text-white text-lg mb-2">Get Your Free Quote</h3>
-            <p class="text-muted text-sm" style="line-height: 1.7;">You get a clear, upfront price before any work begins — no surprises and no pressure.</p>
+            <h3 class="font-display font-bold text-white text-lg mb-2">Bring What You Have</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">Photo ID, Social Security cards, and your income forms cover most tax returns. Not sure? Ask and we'll tell you.</p>
           </div>
 
           <div class="feature-card text-center">
             <div class="font-display font-extrabold mb-3" style="font-size: 2.25rem; line-height: 1; color: var(--color-accent-bright);">03</div>
-            <h3 class="font-display font-bold text-white text-lg mb-2">Book Your Time</h3>
-            <p class="text-muted text-sm" style="line-height: 1.7;">Pick a time that works for you. Same-day and mobile service are available across the [Region].</p>
+            <h3 class="font-display font-bold text-white text-lg mb-2">We Do the Work</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">We file your return by e-file, open your credit case, or notarize your document while you wait.</p>
           </div>
 
           <div class="feature-card text-center">
             <div class="font-display font-extrabold mb-3" style="font-size: 2.25rem; line-height: 1; color: var(--color-accent-bright);">04</div>
-            <h3 class="font-display font-bold text-white text-lg mb-2">We Handle It</h3>
-            <p class="text-muted text-sm" style="line-height: 1.7;">Our own crew shows up on time, does the job right, and cleans up before we leave.</p>
+            <h3 class="font-display font-bold text-white text-lg mb-2">You Move Forward</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">You leave knowing where things stand, what comes next, and how to reach us if something changes.</p>
           </div>
 
         </div>
@@ -764,26 +769,28 @@
     </section>
 
     <!-- ============================================================
-         4. SERVICES — 6 cards, no icons, centered text, Learn more
+         4. SERVICES — 4 cards, no icons, centered text, Learn more
     ============================================================ -->
-    <section id="services" class="section-mid atmo wash-navy-tr py-24" aria-label="[Primary Service] in [City] and the [Region]">
+    <section id="services" class="section-mid atmo wash-navy-tr py-24" aria-label="Income tax preparation, credit repair, insurance and notary services in San Juan and the Rio Grande Valley">
       <div class="max-w-6xl mx-auto px-5">
 
         <div class="text-center mb-12 fade-up">
           <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
           <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-4" style="letter-spacing: -0.03em;">
-            Our Services in [City] &amp; the [Region]
+            Income Tax Preparation, Credit Repair, Insurance &amp; Certified Notary Public
           </h2>
           <p class="text-muted text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
-            Quality [Primary Service] in [City] shouldn't mean waiting a week to get on the schedule. Loyalty Pro Services handles everything from quick fixes to full installations — and our team comes to you, across San Juan, Pharr, McAllen, Edinburg, and Mission.
+            Four services, one office in San Juan — and we work with people from Pharr, McAllen, Edinburg, and Mission every week.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 fade-up" style="transition-delay: 0.06s;">
+        <!-- 4 services in a 2-up grid: rows always fill at both 1 and 2 columns, so the
+             last row is never ragged (a 3-col grid would orphan the 4th card). -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-4xl mx-auto fade-up" style="transition-delay: 0.06s;">
 
           <a href="/services/income-tax-preparation.html" class="service-card block text-center">
             <h3 class="font-display font-bold text-white text-xl mb-2">Income Tax Preparation</h3>
-            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Our most-requested service in [City]. We handle every job from start to finish with quality materials matched to the work and a clean, precise result — and most jobs are completed the same day.</p>
+            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Personal and business returns filed through our e-file system, built around getting you the biggest refund you qualify for. Ask about the Tax Refund Advance — up to $7,000, approved in minutes, in person.</p>
             <span class="link-arrow">
               Learn more
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
@@ -792,7 +799,7 @@
 
           <a href="/services/credit-repair.html" class="service-card block text-center">
             <h3 class="font-display font-bold text-white text-xl mb-2">Credit Repair</h3>
-            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">A faster, smaller-scale fix handled the right way. Loyalty Pro Services takes care of it efficiently — often in about an hour — and the work in [City] is done with the same care.</p>
+            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Late payments, collections, charge-offs, medical bills, repossessions, and hard inquiries — we work to get them off your report. Starting at $99, with results in as little as 30–45 days. Results may vary.</p>
             <span class="link-arrow">
               Learn more
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
@@ -801,7 +808,10 @@
 
           <a href="/services/insurance.html" class="service-card block text-center">
             <h3 class="font-display font-bold text-white text-xl mb-2">Insurance</h3>
-            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Careful, thorough work you can count on. Our team gets it done right — often in about an hour — and you'll notice the difference right away.</p>
+            <!-- [NEEDS INPUT] Insurance scope is unconfirmed. Copy below is deliberately
+                 claim-free: no carrier names, no coverage types, no outcome promises.
+                 Do NOT expand until Luciano confirms the scope in writing. -->
+            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Not sure what you need or what you already have? Sit down with us, talk through your situation, and let us help you find the right coverage. Come by the office or call to start the conversation.</p>
             <span class="link-arrow">
               Learn more
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
@@ -810,7 +820,7 @@
 
           <a href="/services/notary-public.html" class="service-card block text-center">
             <h3 class="font-display font-bold text-white text-xl mb-2">Certified Notary Public</h3>
-            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">You don't have to come to us. Our team loads up and comes to your home, office, or wherever works for you — across all of San Juan, Pharr, McAllen, Edinburg, and Mission.</p>
+            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Affidavits, jurats, oaths of affirmation, bills of sale, custody and guardianship agreements, wills, trusts, and court documents — notarized while you wait, Monday through Saturday.</p>
             <span class="link-arrow">
               Learn more
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
@@ -831,18 +841,18 @@
           <!-- Photo (left) -->
           <div class="fade-up order-2 lg:order-1">
             <div class="photo-frame">
-              <img src="https://placehold.co/1200x900" alt="Loyalty Pro Services crew at work in [City]" loading="lazy" />
+              <img src="https://placehold.co/1200x900" alt="Working through a tax return with a client at Loyalty Pro Services in San Juan, TX" loading="lazy" />
             </div>
           </div>
 
           <!-- Text (right) -->
           <div class="fade-up order-1 lg:order-2" style="transition-delay: 0.1s;">
-            <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px;">Why [City] Chooses Us</p>
+            <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px;">Why San Juan Chooses Us</p>
             <h2 class="font-display text-4xl lg:text-[2.75rem] font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.1;">
               Honesty. Attention to Detail. Dedication.
             </h2>
             <p class="text-muted text-lg mb-7" style="line-height: 1.7;">
-              We built Loyalty Pro Services around a simple idea: do the job right, be honest about what it costs, show up when you say you will, and stand behind your work. No gimmicks, no upsell, no fine print.
+              Money problems are stressful enough without someone talking over your head. We explain what we're doing in plain words, tell you what it costs before we start, and never promise something we can't do. That is the whole idea behind giving a hand to help you move forward.
             </p>
 
             <!-- 2x2 checklist -->
@@ -853,15 +863,15 @@
               </div>
               <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted-light); line-height: 1.6;">
                 <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                Clear, upfront pricing
+                Certified Notary Public on site
               </div>
               <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted-light); line-height: 1.6;">
                 <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                Mobile service to your door
+                Walk in or book ahead, Mon–Sat
               </div>
               <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted-light); line-height: 1.6;">
                 <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                Workmanship that lasts
+                Credit repair starting at $99
               </div>
             </div>
 
@@ -878,16 +888,16 @@
     <!-- ============================================================
          6. SERVICE AREAS — city list block + one photo
     ============================================================ -->
-    <section id="service-area" class="section-dark atmo wash-navy-bl py-24" aria-label="Serving [City] and the [Region]">
+    <section id="service-area" class="section-dark atmo wash-navy-bl py-24" aria-label="Serving San Juan and the Rio Grande Valley">
       <div class="max-w-6xl mx-auto px-5">
 
         <div class="text-center mb-12 fade-up">
           <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
           <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-4" style="letter-spacing: -0.03em;">
-            Serving [City] &amp; the [Region]
+            Serving San Juan &amp; the Rio Grande Valley
           </h2>
           <p class="text-muted text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
-            Loyalty Pro Services is based in [City] — right in the heart of the [Region]. From here, our team dispatches mobile service to six cities across the [Region].
+            Our office sits on Expressway 83 in San Juan, right where Pharr begins. That puts us a short drive from most of the Rio Grande Valley — and plenty of our clients handle everything by phone or WhatsApp instead.
           </p>
         </div>
 
@@ -895,7 +905,7 @@
 
           <!-- Photo (right on desktop) -->
           <div class="photo-frame lg:order-2">
-            <img src="https://placehold.co/1200x900" alt="Loyalty Pro Services serving [City] and the [Region]" loading="lazy" />
+            <img src="https://placehold.co/1200x900" alt="Loyalty Pro Services office on Expressway 83 serving San Juan and the Rio Grande Valley" loading="lazy" />
           </div>
 
           <!-- City list (left on desktop) -->
@@ -906,10 +916,12 @@
                 <div class="area-dot mt-1"></div>
                 <div>
                   <div class="flex items-center gap-2 mb-1">
-                    <a href="/areas/san-juan.html" class="text-sm font-semibold hover:underline" style="color: var(--color-ink);">[City]</a>
-                    <span class="text-xs px-2 py-0.5 rounded-full font-semibold" style="background: rgba(var(--color-dark-rgb), 0.10); color: var(--color-accent-deep);">Primary</span>
+                    <a href="/areas/san-juan.html" class="text-sm font-semibold hover:underline" style="color: var(--color-ink);">San Juan</a>
+                    <!-- White chip, not a dark tint: accent-deep on the tinted chip measured
+                         3.98:1. On --color-bg it is 4.91:1 and clears AA. -->
+                    <span class="text-xs px-2 py-0.5 rounded-full font-semibold" style="background: var(--color-bg); border: 1px solid rgba(var(--color-accent-deep-rgb), 0.40); color: var(--color-accent-deep);">Primary</span>
                   </div>
-                  <p class="text-xs" style="color: var(--color-muted); line-height: 1.6;">Based in [City]. Same-day service throughout [City] and its neighborhoods.</p>
+                  <p class="text-xs" style="color: var(--color-muted); line-height: 1.6;">Our office is here at 200 W Expressway 83, Suite D. Walk in Monday through Saturday.</p>
                 </div>
               </div>
 
@@ -917,7 +929,7 @@
                 <div class="area-dot mt-1"></div>
                 <div>
                   <a href="/areas/pharr.html" class="text-sm font-semibold hover:underline block mb-1" style="color: var(--color-ink);">Pharr</a>
-                  <p class="text-xs" style="color: var(--color-muted); line-height: 1.6;">Mobile service to Pharr homes and businesses across the [Region].</p>
+                  <p class="text-xs" style="color: var(--color-muted); line-height: 1.6;">San Juan borders Pharr, so we are minutes away — many Pharr clients just walk in.</p>
                 </div>
               </div>
 
@@ -925,7 +937,7 @@
                 <div class="area-dot mt-1"></div>
                 <div>
                   <a href="/areas/mcallen.html" class="text-sm font-semibold hover:underline block mb-1" style="color: var(--color-ink);">McAllen</a>
-                  <p class="text-xs" style="color: var(--color-muted); line-height: 1.6;">Serving McAllen with quick dispatch from [City], usually same morning.</p>
+                  <p class="text-xs" style="color: var(--color-muted); line-height: 1.6;">A straight shot down Expressway 83 from McAllen, the Valley's largest city.</p>
                 </div>
               </div>
 
@@ -933,7 +945,7 @@
                 <div class="area-dot mt-1"></div>
                 <div>
                   <a href="/areas/edinburg.html" class="text-sm font-semibold hover:underline block mb-1" style="color: var(--color-ink);">Edinburg</a>
-                  <p class="text-xs" style="color: var(--color-muted); line-height: 1.6;">Edinburg and Mission are covered in a single run when schedules align.</p>
+                  <p class="text-xs" style="color: var(--color-muted); line-height: 1.6;">Edinburg clients drive down for tax season and handle credit work by phone after.</p>
                 </div>
               </div>
 
@@ -941,14 +953,14 @@
                 <div class="area-dot mt-1"></div>
                 <div>
                   <a href="/areas/mission.html" class="text-sm font-semibold hover:underline block mb-1" style="color: var(--color-ink);">Mission</a>
-                  <p class="text-xs" style="color: var(--color-muted); line-height: 1.6;">Mobile service in Mission — call ahead to confirm same-day availability.</p>
+                  <p class="text-xs" style="color: var(--color-muted); line-height: 1.6;">Mission is west along the expressway. Call or WhatsApp first if you want a set time.</p>
                 </div>
               </div>
 
             </div>
             <p class="text-sm mt-6 pt-5 border-t" style="border-color: rgba(var(--color-dark-rgb), 0.12); color: var(--color-muted);">
-              Not sure if we cover your area?
-              <a href="tel:+15550000000" class="font-semibold hover:underline" style="color: var(--color-accent-deep);">Call us — (555) 000-0000</a>.
+              Have a question before you drive out?
+              <a href="tel:+19563772061" class="font-semibold hover:underline" style="color: var(--color-accent-deep);">Call us — (956) 377-2061</a>.
             </p>
           </div>
 
@@ -959,61 +971,9 @@
     <div class="divider"></div>
 
     <!-- ============================================================
-         7. GALLERY — dedicated uniform grid (8 tiles: 2 & 4 cols fill)
+         7. FAQ — accordion (matches service-page accordion styling)
     ============================================================ -->
-    <section id="gallery" class="dark-section atmo wash-ember-tl py-24" aria-label="Recent [Primary Service] jobs in [City] and the [Region]">
-      <div class="max-w-7xl mx-auto px-5">
-
-        <div class="text-center mb-12 fade-up">
-          <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-          <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px;">Our Work</p>
-          <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-4" style="letter-spacing: -0.03em;">
-            Real [Primary Service] Jobs From Around [City]
-          </h2>
-          <p class="text-muted text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
-            Real jobs from real customers across the [Region] — handled with the same care every time.
-          </p>
-        </div>
-
-        <!-- Uniform gallery grid — every cell is the standard .photo-frame (4:3).
-             8 tiles fill complete rows at 1 and 2 columns (no ragged row). -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 fade-up" style="transition-delay: 0.06s;">
-          <figure class="photo-frame">
-            <img src="https://placehold.co/1200x900" alt="[Primary Service] project in [City] by Loyalty Pro Services" loading="lazy" />
-          </figure>
-          <figure class="photo-frame">
-            <img src="https://placehold.co/1200x900" alt="[Primary Service] team at work in [City] by Loyalty Pro Services" loading="lazy" />
-          </figure>
-          <figure class="photo-frame">
-            <img src="https://placehold.co/1200x900" alt="Recent [Primary Service] project in [City] by Loyalty Pro Services" loading="lazy" />
-          </figure>
-          <figure class="photo-frame">
-            <img src="https://placehold.co/1200x900" alt="Completed [Primary Service] project in [City] by Loyalty Pro Services" loading="lazy" />
-          </figure>
-          <figure class="photo-frame">
-            <img src="https://placehold.co/1200x900" alt="Finished [Primary Service] job in [City] by Loyalty Pro Services" loading="lazy" />
-          </figure>
-          <figure class="photo-frame">
-            <img src="https://placehold.co/1200x900" alt="[Primary Service] job completed in [City] by Loyalty Pro Services" loading="lazy" />
-          </figure>
-          <figure class="photo-frame">
-            <img src="https://placehold.co/1200x900" alt="[Primary Service] work in the [Region] by Loyalty Pro Services" loading="lazy" />
-          </figure>
-          <figure class="photo-frame">
-            <img src="https://placehold.co/1200x900" alt="Local [Primary Service] job by Loyalty Pro Services in [City]" loading="lazy" />
-          </figure>
-        </div>
-
-      </div>
-    </section>
-
-    <div class="divider"></div>
-
-
-    <!-- ============================================================
-         8. FAQ — accordion (matches service-page accordion styling)
-    ============================================================ -->
-    <section id="faq" class="section-dark atmo wash-ember-tl py-24" aria-label="[Primary Service] FAQ for [City] and the [Region]">
+    <section id="faq" class="section-dark atmo wash-ember-tl py-24" aria-label="Frequently asked questions about tax, credit, insurance and notary services in San Juan and the Rio Grande Valley">
       <div class="max-w-4xl mx-auto px-5">
         <div class="text-center mb-12 fade-up">
           <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
@@ -1027,61 +987,61 @@
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);" open>
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              What areas do you serve?
+              What services do you offer?
               <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">We serve [City] and the surrounding [Region], including Pharr, McAllen, Edinburg, Mission. Mobile service comes to your home, office, or job site.</div>
+              <div class="pt-4">Four things: income tax preparation for personal and business returns, credit repair, insurance, and certified notary public services. All four are handled at our San Juan office on Expressway 83.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              How fast can you get to my job?
+              Do I need an appointment?
               <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Most jobs are same-day. Call in the morning and our team can usually take care of it that afternoon, depending on what the job needs.</div>
+              <div class="pt-4">No. Walk in any time Monday through Saturday, 9:00 AM to 5:00 PM. If you would rather lock in a time, call (956) 377-2061 or send a WhatsApp message and we will set one up.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              Do you offer free estimates?
+              What do I need to bring to file my taxes?
               <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Yes. Every job gets a clear, upfront quote before any work begins — no hidden fees and no surprises at the end.</div>
+              <div class="pt-4">For most returns: a photo ID, Social Security cards for everyone on the return, and your income forms such as W-2s or 1099s. Bring last year's return if you have it. If your situation is unusual, call first and we will tell you what applies.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              Do you come to me?
+              How much does credit repair cost, and how long does it take?
               <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">We do. Mobile service is available across San Juan, Pharr, McAllen, Edinburg, and Mission — so most jobs happen wherever works for you.</div>
+              <div class="pt-4">Credit repair starts at $99. Many people see movement in as little as 30 to 45 days, though results may vary depending on what is on your report. We work on late payments, collections, charge-offs, medical bills, repossessions, and hard inquiries.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              How much will my job cost?
+              What is the Tax Refund Advance?
               <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Every job is quoted up front. We look at what you need, explain your options, and give you a clear price before any work begins.</div>
+              <div class="pt-4">It is an advance on your refund of up to $7,000, and approval takes minutes. It has to be done in person at our office. Come in and we will walk you through whether it fits your situation.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              How do I get started?
+              What kinds of documents can you notarize?
               <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Call or text us, or fill out the quote form below. Tell us what you need and we'll get you a price and a time that works.</div>
+              <div class="pt-4">Affidavits, jurats, oaths of affirmation, bills of sale, custody and guardianship agreements, wills, trusts, and court documents, among others. Bring valid photo ID and do not sign the document before you arrive.</div>
             </div>
           </details>
 
@@ -1092,7 +1052,7 @@
     <div class="divider"></div>
 
     <!-- ============================================================
-         9. CONTACT — quote form (target of every "Get a Free Quote" CTA)
+         8. CONTACT — GHL form + NAP + map (target of every contact CTA)
     ============================================================ -->
     <section id="contact" class="section-mid atmo wash-ember-tr py-20" aria-label="Request service or get a free quote">
       <div class="max-w-6xl mx-auto px-5">
@@ -1100,10 +1060,10 @@
         <div class="text-center mb-12 fade-up">
           <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
           <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-4" style="letter-spacing: -0.03em;">
-            Request Service or<br />Get a Free Quote
+            Come See Us or<br />Send a Message
           </h2>
           <p class="text-muted text-lg max-w-xl mx-auto" style="line-height: 1.7;">
-            The fastest way to get started is to call. Our team picks up, answers your questions, and can usually get you on the schedule same day. Prefer to fill out the form? We'll get back to you fast.
+            Calling is the quickest way to get an answer. You can also message us on WhatsApp, or just walk into the office on Expressway 83 any weekday or Saturday. Prefer to write it out? Use the form and we'll get back to you.
           </p>
         </div>
 
@@ -1115,23 +1075,33 @@
               <h3 class="font-display font-bold text-white text-xl mb-6">Get in Touch</h3>
 
               <div class="space-y-5">
-                <a href="tel:+15550000000" class="flex items-start gap-4 group">
+                <a href="tel:+19563772061" class="flex items-start gap-4 group">
                   <div class="icon-wrap flex-shrink-0" style="margin-bottom: 0;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                   </div>
                   <div>
-                    <div class="text-xs font-bold uppercase tracking-widest mb-1" style="color: var(--color-accent-deep); font-family: 'Barlow', sans-serif;">Call or Text</div>
-                    <div class="font-display font-bold text-white text-lg group-hover:text-accent transition-colors duration-150">(555) 000-0000</div>
+                    <div class="text-xs font-bold uppercase tracking-widest mb-1" style="color: var(--color-accent-deep); font-family: 'Barlow', sans-serif;">Call Us</div>
+                    <div class="font-display font-bold text-white text-lg group-hover:text-accent transition-colors duration-150">(956) 377-2061</div>
                   </div>
                 </a>
 
-                <a href="mailto:hello@yourbusiness.com" class="flex items-start gap-4 group">
+                <a href="https://wa.me/19563779097" target="_blank" rel="noopener" class="flex items-start gap-4 group">
+                  <div class="icon-wrap flex-shrink-0" style="margin-bottom: 0;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-bold uppercase tracking-widest mb-1" style="color: var(--color-accent-deep); font-family: 'Barlow', sans-serif;">WhatsApp</div>
+                    <div class="font-display font-bold text-white text-lg group-hover:text-accent transition-colors duration-150">Send us a message</div>
+                  </div>
+                </a>
+
+                <a href="mailto:loyaltycreditrepair@aol.com" class="flex items-start gap-4 group">
                   <div class="icon-wrap flex-shrink-0" style="margin-bottom: 0;">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
                   </div>
                   <div>
                     <div class="text-xs font-bold uppercase tracking-widest mb-1" style="color: var(--color-accent-deep); font-family: 'Barlow', sans-serif;">Email Us</div>
-                    <div class="font-display font-bold text-white text-base group-hover:underline">hello@yourbusiness.com</div>
+                    <div class="font-display font-bold text-white text-base group-hover:underline">loyaltycreditrepair@aol.com</div>
                   </div>
                 </a>
 
@@ -1141,14 +1111,25 @@
                   </div>
                   <div>
                     <div class="text-xs font-bold uppercase tracking-widest mb-1" style="color: var(--color-accent-deep); font-family: 'Barlow', sans-serif;">Visit Us</div>
-                    <div class="font-display font-bold text-white text-base">[Street Address]</div>
-                    <div class="text-muted text-sm">[City], [ST] [ZIP]</div>
+                    <div class="font-display font-bold text-white text-base">200 W Expressway 83, Suite D</div>
+                    <div class="text-muted text-sm">San Juan, TX 78589</div>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="icon-wrap flex-shrink-0" style="margin-bottom: 0;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-bold uppercase tracking-widest mb-1" style="color: var(--color-accent-deep); font-family: 'Barlow', sans-serif;">Hours</div>
+                    <div class="font-display font-bold text-white text-base">Monday–Saturday, 9:00 AM – 5:00 PM</div>
+                    <div class="text-muted text-sm">Closed Sunday · Walk-ins welcome</div>
                   </div>
                 </div>
               </div>
 
               <div class="mt-8 pt-6 border-t" style="border-color: rgba(var(--color-dark-rgb), 0.14);">
-                <p class="text-muted text-sm" style="line-height: 1.7;">Serving San Juan, Pharr, McAllen, Edinburg, Mission, and surrounding [Region] communities.</p>
+                <p class="text-muted text-sm" style="line-height: 1.7;">Serving San Juan, Pharr, McAllen, Edinburg, Mission, and surrounding Rio Grande Valley communities.</p>
               </div>
             </div>
           </div>
@@ -1172,7 +1153,7 @@
             <div style="text-align: center; padding: 40px; color: var(--color-muted);">
               <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 16px; opacity: 0.9;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               <p class="font-display font-bold" style="color: var(--color-ink); font-size: 1rem; margin-bottom: 6px;">Google Map goes here</p>
-              <p class="text-sm" style="color: var(--color-muted);">Paste the client's Google Maps embed for their service area.</p>
+              <p class="text-sm" style="color: var(--color-muted);">Address is confirmed — paste the Maps embed for<br />200 W Expressway 83, Suite D, San Juan, TX 78589.</p>
             </div>
           </div>
         </div>
@@ -1182,7 +1163,7 @@
     <div class="divider"></div>
 
     <!-- ============================================================
-         10. FINAL CTA — standard pattern: cta-background.jpg + dark overlay
+         9. FINAL CTA — standard pattern: cta-background.jpg + dark overlay
     ============================================================ -->
     <section class="dark-section relative py-24 overflow-hidden" aria-label="Final call to action">
       <!-- OFF-LIMITS: cta-background — dedicated named file only, never a content photo -->
@@ -1198,40 +1179,40 @@
       <div class="relative z-10 max-w-3xl mx-auto px-5 text-center fade-up">
         <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
         <h2 class="font-display text-4xl lg:text-5xl font-extrabold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.1;">
-          Ready When<br />You Are.<br /><span style="color: var(--color-accent-bright);">Get It Done Today.</span>
+          Ready When<br />You Are.<br /><span style="color: var(--color-accent-bright);">Let's Move Forward.</span>
         </h2>
         <p class="text-muted text-lg mb-10 max-w-xl mx-auto" style="line-height: 1.7;">
-          Don't put it off any longer. Call Loyalty Pro Services — we offer same-day service across [City] and the [Region], we come to you, and every job is done with the same care.
+          Whether it's your tax return, your credit report, your coverage, or a document that needs a notary — start with one call. We're on Expressway 83 in San Juan, open Monday through Saturday.
         </p>
         <div class="flex flex-wrap gap-4 justify-center">
-          <a href="tel:+15550000000" class="btn-primary text-base px-8 py-4">
+          <a href="tel:+19563772061" class="btn-primary text-base px-8 py-4">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call Now — (555) 000-0000
+            Call (956) 377-2061
           </a>
-          <a href="/#contact" class="btn-outline text-base px-8 py-4">
-            Get a Free Quote
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          <a href="https://wa.me/19563779097" class="btn-outline text-base px-8 py-4" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Message on WhatsApp
           </a>
         </div>
         <div class="flex flex-wrap items-center justify-center gap-5 mt-10">
           <span class="flex items-center gap-1.5 text-muted text-sm">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Free estimates
+            Walk-ins welcome
           </span>
           <span style="color: rgba(255,255,255,0.20);">·</span>
           <span class="flex items-center gap-1.5 text-muted text-sm">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Fair, honest pricing
+            Mon–Sat, 9–5
           </span>
           <span style="color: rgba(255,255,255,0.20);">·</span>
           <span class="flex items-center gap-1.5 text-muted text-sm">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Mobile service
+            E-file returns
           </span>
           <span style="color: rgba(255,255,255,0.20);">·</span>
           <span class="flex items-center gap-1.5 text-muted text-sm">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Same-day availability
+            Certified Notary Public
           </span>
         </div>
       </div>
@@ -1254,18 +1235,29 @@
           <a href="/" class="flex items-center mb-2" aria-label="Loyalty Pro Services home">
             <span class="footer-wordmark">Loyalty <span class="footer-wordmark-accent">Pro</span></span>
           </a>
-          <p style="font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px; opacity: 0.85;">Trusted Local [Primary Service]</p>
-          <p class="text-muted text-sm mb-5" style="line-height: 1.7;">[Primary Service] you can count on — serving [City] and the surrounding [Region].</p>
+          <p style="font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px; opacity: 0.85;">Giving a hand to help YOU move forward!</p>
+          <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Income tax preparation, credit repair, insurance, and certified notary services — serving San Juan and the Rio Grande Valley.</p>
           <div class="space-y-2">
-            <a href="tel:+15550000000" class="flex items-center gap-2 text-white text-sm font-medium hover:opacity-80 transition-opacity duration-150">
+            <a href="tel:+19563772061" class="flex items-center gap-2 text-white text-sm font-medium hover:opacity-80 transition-opacity duration-150">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              (555) 000-0000
+              (956) 377-2061
             </a>
-            <a href="mailto:hello@yourbusiness.com" class="flex items-center gap-2 text-muted text-sm hover:text-white transition-colors duration-150">
+            <a href="https://wa.me/19563779097" target="_blank" rel="noopener" class="flex items-center gap-2 text-muted text-sm hover:text-white transition-colors duration-150">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              WhatsApp us
+            </a>
+            <a href="mailto:loyaltycreditrepair@aol.com" class="flex items-center gap-2 text-muted text-sm hover:text-white transition-colors duration-150">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              hello@yourbusiness.com
+              loyaltycreditrepair@aol.com
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=100063535204012" target="_blank" rel="noopener" class="flex items-center gap-2 text-muted text-sm hover:text-white transition-colors duration-150">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              Facebook
             </a>
           </div>
+          <p class="text-muted text-xs mt-5" style="line-height: 1.6;">
+            200 W Expressway 83, Suite D<br />San Juan, TX 78589<br />Mon–Sat, 9:00 AM – 5:00 PM
+          </p>
         </div>
 
         <!-- Services -->
@@ -1294,7 +1286,7 @@
         <div>
           <h2 class="font-display font-bold text-white text-sm uppercase tracking-widest mb-4">Areas We Serve</h2>
           <ul class="space-y-2.5">
-            <li><a href="/areas/san-juan.html" class="text-muted text-sm hover:text-white transition-colors duration-150">[City]</a></li>
+            <li><a href="/areas/san-juan.html" class="text-muted text-sm hover:text-white transition-colors duration-150">San Juan</a></li>
             <li><a href="/areas/pharr.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Pharr</a></li>
             <li><a href="/areas/mcallen.html" class="text-muted text-sm hover:text-white transition-colors duration-150">McAllen</a></li>
             <li><a href="/areas/edinburg.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Edinburg</a></li>
@@ -1308,7 +1300,8 @@
 
       <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
         <p class="text-muted text-xs text-center sm:text-left">
-          © 2026 Loyalty Pro Services LLC. All rights reserved. Serving [City] &amp; the [Region], [ST].
+          © 2026 Loyalty Pro Services LLC. All rights reserved. Serving San Juan &amp; the Rio Grande Valley, TX.<br />
+          <span style="opacity: 0.75;">Loyalty Insurance, Credit Repair, Income Tax &amp; Notary Public Services LLC</span>
         </p>
         <div class="flex items-center gap-4">
           <a href="#" class="text-xs text-muted hover:text-white transition-colors duration-150">Privacy Policy</a>
