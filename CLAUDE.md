@@ -39,7 +39,7 @@ facts; confirm with the client / Juan before filling.
 | City 4 | Edinburg, TX |
 | City 5 | Mission, TX |
 | City 6 | [NEEDS INPUT — leave blank for now] |
-| City slugs | san-juan, alamo, mcallen, edinburg, mission, [NEEDS INPUT] |
+| City slugs | alamo, mcallen, edinburg, mission, [NEEDS INPUT] — no san-juan slug; see Site Architecture |
 | Region | Rio Grande Valley (RGV), TX |
 | Phone (site / GHL) | (956) 377-2061 — confirmed GHL tracking number |
 | WhatsApp | (956) 377-9097 — Luciano's published number; separate from GHL; confirm before wiring |
@@ -360,21 +360,25 @@ rule. No cannibalization risk between these four — each targets a different se
   - `/services/credit-repair.html`
   - `/services/insurance.html`
   - `/services/notary-public.html`
-- 6 city pages under `/areas/`:
-  - `/areas/san-juan.html`
+- City pages under `/areas/`:
   - `/areas/alamo.html`
   - `/areas/mcallen.html`
   - `/areas/edinburg.html`
   - `/areas/mission.html`
   - `/areas/[NEEDS INPUT].html` (City 6 — leave blank for now)
+
+> **San Juan is NOT a city page.** The homepage owns "Income Tax Preparation San Juan TX"
+> — a city page would cannibalize it. San Juan appears as a geographic reference in copy
+> and schema `areaServed` only.
+
 - Inventory/gallery page: **DELETE** — not applicable to this trade
 
 ### City priority — FROZEN methodology, FILL the order
 Home city anchors the homepage + NAP. Deepest city page = highest-volume target and
 becomes the CITY-PAGE TEMPLATE. Order drives GSC indexing sequence.
 
-1. **San Juan, TX** — primary city; anchors homepage, NAP, all schema. Physical location
-   at 200 W Expressway 83.
+1. **San Juan, TX** — primary city; anchors homepage, NAP, and schema only. No city page
+   built. Homepage is the San Juan page.
 2. **Alamo, TX** — the next city east of San Juan on Business 83; immediate service
    radius, shortest drive of any city page. Replaced Pharr at City 2 (Pharr dropped).
 3. **McAllen, TX** — largest RGV metro; highest regional search volume; builds the
