@@ -80,24 +80,3 @@
 }
 .photo-frame--portrait { aspect-ratio: 3 / 4; }
 .photo-frame--portrait > img { object-position: center top; }
-
-/* ============================================================
-   Nav dropdown panels — flush against the nav bar (no gap).
-
-   The per-page inline <style> sets `.nav-dropdown-menu { margin-top: 14px }`,
-   which drops the panel 14px below the nav and leaves a visible gap, plus a
-   `::before` strip (top:-14px; height:14px) acting as an invisible hover
-   bridge across that gap — without it, moving the cursor from the trigger to
-   the panel leaves the .nav-dropdown subtree and the menu closes.
-
-   Zeroing the margin makes the panel meet the nav bar directly, so the bridge
-   is no longer needed; it is collapsed to nothing so the strip cannot sit over
-   the nav bar and swallow clicks on the nav links while a menu is open.
-
-   brand.css is linked BEFORE the inline <style>, so these must out-specify it:
-   `#navbar .nav-dropdown-menu` is (1,1,0) vs the inline rule's (0,1,0) and
-   wins on specificity regardless of source order. Per CLAUDE.md this is the
-   one place nav geometry is set — never a 13-file sweep.
-   ============================================================ */
-#navbar .nav-dropdown-menu { margin-top: 0; }
-#navbar .nav-dropdown-menu::before { top: 0; height: 0; }

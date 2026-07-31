@@ -130,8 +130,15 @@
     .nav-dropdown:hover .nav-chev,
     .nav-dropdown:focus-within .nav-chev { transform: rotate(180deg); }
     .nav-dropdown-menu {
-      position: absolute; top: 100%; left: 50%;
-      margin-top: 14px; min-width: 252px; padding: 8px;
+      position: absolute; left: 50%;
+      /* Sits just under the trigger text while the nav is transparent over the
+         hero, so the panel reads as attached. .nav-dropdown is --nav-height tall,
+         so 50% = 44px and the text bottom is 54px: +12px clears it by 2px and
+         still stays inside .nav-dropdown, keeping :hover alive with no bridge.
+         The scrolled rule below returns it to top:100% so it meets the solid
+         nav bar edge instead of covering it. */
+      top: calc(50% + 12px);
+      min-width: 252px; padding: 8px;
       background: rgba(var(--color-dark-rgb), 0.97); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
       border: 1px solid rgba(255,255,255,0.08); border-radius: 14px;
       box-shadow: 0 18px 48px rgba(0,0,0,0.34), 0 2px 8px rgba(0,0,0,0.18);
@@ -140,7 +147,6 @@
       transition: opacity 0.22s cubic-bezier(0.4,0,0.2,1), transform 0.22s cubic-bezier(0.4,0,0.2,1);
       z-index: 60;
     }
-    .nav-dropdown-menu::before { content: ''; position: absolute; top: -14px; left: 0; right: 0; height: 14px; }
     .nav-dropdown:hover .nav-dropdown-menu,
     .nav-dropdown:focus-within .nav-dropdown-menu {
       opacity: 1; visibility: visible; pointer-events: auto;
@@ -154,6 +160,9 @@
     }
     .nav-dropdown-menu a:hover { color: var(--color-bg); background: rgba(255,255,255,0.07); }
     #navbar.scrolled .nav-dropdown-menu {
+      /* Solid nav: drop back to the nav bar bottom edge so the panel does not
+         cover the bar or its bottom border. */
+      top: 100%;
       background: rgba(255,255,255,0.98); border-color: rgba(var(--color-dark-rgb), 0.08);
       box-shadow: 0 18px 48px rgba(var(--color-dark-rgb), 0.14), 0 2px 8px rgba(var(--color-dark-rgb), 0.06);
     }
