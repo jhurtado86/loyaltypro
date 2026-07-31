@@ -51,7 +51,9 @@ facts; confirm with the client / Juan before filling.
 > - **Site / GHL tracking number (publish this):** (956) 377-2061
 > - **Luciano's personal / WhatsApp number (never publish as site number):** (956) 377-9097
 > - **Other number seen in flyer (never publish):** (956) 337-9097
-> Run grep before deploy — zero hits for both personal numbers.
+> Pre-deploy grep checks visible text only. Zero hits required for (956) 337-9097 and for
+> any visible rendering of (956) 377-9097. wa.me/19563779097 in href attributes is
+> explicitly exempt.
 
 > ⚠️ **Email domain may differ from website domain.** loyaltycreditrepair@aol.com is the
 > confirmed contact email — do NOT "fix" it to match the website domain, and never build
@@ -256,7 +258,7 @@ Every field is confirmed from onboarding or flagged `[NEEDS INPUT]`. Nothing inf
   This is the ONE canonical address. The alternate "1201 N. Raul Longoria Rd, Suite P-B"
   variant is disregarded — never published on this site.
 - **Phone (site / GHL tracking number):** (956) 377-2061 — ONLY number published on site and in schema
-- **Phone (personal — NOT FOR PUBLICATION):** (956) 377-9097 and (956) 337-9097 — personal/other numbers; must return zero grep hits before deploy
+- **Phone (personal — NOT FOR PUBLICATION):** (956) 377-9097 and (956) 337-9097 — personal/other numbers. Pre-deploy grep checks visible text only. Zero hits required for (956) 337-9097 and for any visible rendering of (956) 377-9097. wa.me/19563779097 in href attributes is explicitly exempt.
 - **WhatsApp:** (956) 377-9097 — wire as secondary CTA button sitewide; separate from GHL number
 - **Email:** loyaltycreditrepair@aol.com
 - **Facebook:** https://www.facebook.com/profile.php?id=100063535204012
@@ -711,8 +713,9 @@ Freeze anything that must never drift:
 - No relationship claim without written confirmation.
 - No review widgets/stars/counts/`aggregateRating` until GHL widget is confirmed and wired.
 - Never infer ownership/roles/relationships from social posts.
-- Never publish the owner's personal number — GHL tracking number only; grep returns zero
-  hits for the personal number before deploy.
+- Never publish the owner's personal number — GHL tracking number only. Pre-deploy grep
+  checks visible text only. Zero hits required for (956) 337-9097 and for any visible
+  rendering of (956) 377-9097. wa.me/19563779097 in href attributes is explicitly exempt.
 - Never promote a client photo into the `hero-background` / `cta-background` slots.
 - No readable license plates or privacy-sensitive photos.
 - Strip the template's red; no default Tailwind blue/indigo as primary.
@@ -750,7 +753,7 @@ Freeze anything that must never drift:
 - GHL chat widget script [NEEDS INPUT]
 - GHL external tracking script [NEEDS INPUT]
 - og-image 1200×630 (`brand_assets/og-image.jpg`) — create before launch
-- Pre-deploy grep check: zero hits for (956) 377-9097 and (956) 337-9097 in published code
+- Pre-deploy grep check: visible text only. Zero hits required for (956) 337-9097 and for any visible rendering of (956) 377-9097. wa.me/19563779097 in href attributes is explicitly exempt.
 
 **Backfillable (build against placeholders, swap in one pass):**
 - Hero background image (`brand_assets/hero-background.*`)
