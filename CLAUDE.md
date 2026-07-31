@@ -34,12 +34,13 @@ facts; confirm with the client / Juan before filling.
 | Service Four | Certified Notary Public |
 | Service slugs | income-tax-preparation, credit-repair, insurance, notary-public |
 | Primary city | San Juan, TX |
-| City 2 | Alamo, TX |
-| City 3 | McAllen, TX |
-| City 4 | Edinburg, TX |
-| City 5 | Mission, TX |
-| City 6 | [NEEDS INPUT — leave blank for now] |
-| City slugs | alamo, mcallen, edinburg, mission, [NEEDS INPUT] — no san-juan slug; see Site Architecture |
+| City 2 | Pharr, TX |
+| City 3 | Alamo, TX |
+| City 4 | McAllen, TX |
+| City 5 | Edinburg, TX |
+| City 6 | Mission, TX |
+| City 7 | Weslaco, TX |
+| City slugs | pharr, alamo, mcallen, edinburg, mission, weslaco — no san-juan slug; see Site Architecture |
 | Region | Rio Grande Valley (RGV), TX |
 | Phone (site / GHL) | (956) 377-2061 — confirmed GHL tracking number |
 | WhatsApp | (956) 377-9097 — Luciano's published number; separate from GHL; confirm before wiring |
@@ -361,11 +362,12 @@ rule. No cannibalization risk between these four — each targets a different se
   - `/services/insurance.html`
   - `/services/notary-public.html`
 - City pages under `/areas/`:
+  - `/areas/pharr.html`
   - `/areas/alamo.html`
   - `/areas/mcallen.html`
   - `/areas/edinburg.html`
   - `/areas/mission.html`
-  - `/areas/[NEEDS INPUT].html` (City 6 — leave blank for now)
+  - `/areas/weslaco.html`
 
 > **San Juan is NOT a city page.** The homepage owns "Income Tax Preparation San Juan TX"
 > — a city page would cannibalize it. San Juan appears as a geographic reference in copy
@@ -379,20 +381,31 @@ becomes the CITY-PAGE TEMPLATE. Order drives GSC indexing sequence.
 
 1. **San Juan, TX** — primary city; anchors homepage, NAP, and schema only. No city page
    built. Homepage is the San Juan page.
-2. **Alamo, TX** — the next city east of San Juan on Business 83; immediate service
-   radius, shortest drive of any city page. Replaced Pharr at City 2 (Pharr dropped).
-3. **McAllen, TX** — largest RGV metro; highest regional search volume; builds the
+2. **Pharr, TX** — ~1.8 miles west on Expressway 83; San Juan borders Pharr. The closest
+   city page of all and the shortest drive; immediate service radius with strong local
+   spillover volume.
+3. **Alamo, TX** — the next city east of San Juan on Business 83; immediate service
+   radius, second-shortest drive.
+4. **McAllen, TX** — largest RGV metro; highest regional search volume; builds the
    CITY-PAGE TEMPLATE as the "deepest city."
-4. **Edinburg, TX** — ~8 miles north; major RGV city; strong population and search volume
+5. **Edinburg, TX** — ~8 miles north; major RGV city; strong population and search volume
    for tax and credit services.
-5. **Mission, TX** — ~12 miles west; solid RGV market; rounds out westward coverage.
-6. **[NEEDS INPUT — leave blank for now]** — no confirmed sixth city.
+6. **Mission, TX** — ~12 miles west; solid RGV market; anchors westward coverage.
+7. **Weslaco, TX** — ~20 miles east on the same Expressway 83 corridor; Mid-Valley hub;
+   anchors eastward coverage.
 
-> **Pharr status:** dropped as a city page (2026-07-30). Pharr remains factually correct
-> as a *geographic waypoint* in copy — San Juan borders Pharr to the west, and Pharr sits
-> between McAllen and San Juan on Expressway 83. Those references stay. What was removed
-> is Pharr as a *service-area list entry*: nav dropdown, footer, sitemap, and schema
-> `areaServed`. Do not re-add Pharr to a service-area list.
+> **Pharr status: REINSTATED 2026-07-30.** Pharr was briefly dropped as a city page
+> earlier the same day and Alamo took the City 2 slot. That is reversed — Pharr is a
+> full city page again at City 2, and the earlier "do not re-add Pharr to a service-area
+> list" rule no longer applies. Pharr is back in the nav dropdown, footer, sitemap, and
+> homepage `areaServed`. Its existing use as a *geographic waypoint* in copy ("San Juan
+> borders Pharr", "with Pharr in between" on the McAllen page) was always factually
+> correct and is unchanged.
+
+> **Closest-city claim — one page only.** Pharr (~1.8 mi) is nearer than Alamo (~5 mi),
+> so "closest / shortest drive" superlatives belong to the **Pharr** page. The Alamo page
+> was written before Pharr existed and originally claimed them; its copy was corrected
+> when Pharr was built. Never let two city pages both claim to be the closest.
 
 ---
 
@@ -500,7 +513,18 @@ intro + unique "why [City] chooses us" per page.
   John J. Conway, 1907); Shary Road (John Shary, "Father of the Texas Citrus Industry");
   "home of the grapefruit"; Texas Citrus Fiesta, annual since 1932, held late January;
   Expressway 83 / Bus-83 runs through Mission. ~12 mi west of San Juan.
-- Pharr: dropped as a city page — keep only as a geographic waypoint (see City priority).
+- Pharr: **VERIFIED 2026-07-30** — San Juan borders Pharr to the west; ~1.8 miles /
+  ~2 miles by road between the two on Business 83. Pharr–Reynosa International Bridge,
+  9901 S Cage Blvd 78577 (major commercial port of entry; northbound Reynosa trucks route
+  here). Cage Boulevard (FM 1015) is the main north-south corridor. Las Milpas is the
+  south-Pharr neighborhood by the bridge, at the 365 Toll Road / Las Milpas Rd junction.
+  US-83 / Expressway 83 runs east-west.
+- Weslaco: **VERIFIED 2026-07-30** — ~20 miles east of San Juan on the Expressway 83 /
+  Business 83 corridor (Bus-83 order: San Juan → Alamo → Donna → Weslaco). Hub of the
+  "Mid-Valley." Texas Boulevard meets Expressway 83 near Palm Plaza. Knapp Medical Center,
+  1401 E Eighth St 78596 (227-bed acute care). Estero Llano Grande State Park,
+  3301 S International Blvd (FM 1015). Mid Valley Airport (KTXW), 1909 Joe Stephens Ave.
+  Texas A&amp;M AgriLife Extension, 2401 E Business 83.
 - Flag every landmark as `[VERIFY]` until ground-truthed. Never invent local anchors.
 
 **Technical SEO files — FROZEN:** `sitemap.xml` (all indexable pages; exclude thank-you);
