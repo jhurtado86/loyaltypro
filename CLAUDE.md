@@ -34,12 +34,12 @@ facts; confirm with the client / Juan before filling.
 | Service Four | Certified Notary Public |
 | Service slugs | income-tax-preparation, credit-repair, insurance, notary-public |
 | Primary city | San Juan, TX |
-| City 2 | Pharr, TX |
+| City 2 | Alamo, TX |
 | City 3 | McAllen, TX |
 | City 4 | Edinburg, TX |
 | City 5 | Mission, TX |
-| City 6 | [NEEDS INPUT — leave blank for now; Alamo, TX is next candidate] |
-| City slugs | san-juan, pharr, mcallen, edinburg, mission, [NEEDS INPUT] |
+| City 6 | [NEEDS INPUT — leave blank for now] |
+| City slugs | san-juan, alamo, mcallen, edinburg, mission, [NEEDS INPUT] |
 | Region | Rio Grande Valley (RGV), TX |
 | Phone (site / GHL) | (956) 377-2061 — confirmed GHL tracking number |
 | WhatsApp | (956) 377-9097 — Luciano's published number; separate from GHL; confirm before wiring |
@@ -362,11 +362,11 @@ rule. No cannibalization risk between these four — each targets a different se
   - `/services/notary-public.html`
 - 6 city pages under `/areas/`:
   - `/areas/san-juan.html`
-  - `/areas/pharr.html`
+  - `/areas/alamo.html`
   - `/areas/mcallen.html`
   - `/areas/edinburg.html`
   - `/areas/mission.html`
-  - `/areas/[NEEDS INPUT].html` (City 6 — leave blank for now; Alamo, TX is next candidate)
+  - `/areas/[NEEDS INPUT].html` (City 6 — leave blank for now)
 - Inventory/gallery page: **DELETE** — not applicable to this trade
 
 ### City priority — FROZEN methodology, FILL the order
@@ -375,15 +375,20 @@ becomes the CITY-PAGE TEMPLATE. Order drives GSC indexing sequence.
 
 1. **San Juan, TX** — primary city; anchors homepage, NAP, all schema. Physical location
    at 200 W Expressway 83.
-2. **Pharr, TX** — ~1 mile from the business; immediate service radius; strong local
-   spillover volume.
+2. **Alamo, TX** — the next city east of San Juan on Business 83; immediate service
+   radius, shortest drive of any city page. Replaced Pharr at City 2 (Pharr dropped).
 3. **McAllen, TX** — largest RGV metro; highest regional search volume; builds the
    CITY-PAGE TEMPLATE as the "deepest city."
 4. **Edinburg, TX** — ~8 miles north; major RGV city; strong population and search volume
    for tax and credit services.
 5. **Mission, TX** — ~12 miles west; solid RGV market; rounds out westward coverage.
-6. **[NEEDS INPUT — leave blank for now]** — Alamo, TX is the next closest candidate
-   (~5 miles east of San Juan); confirm before building.
+6. **[NEEDS INPUT — leave blank for now]** — no confirmed sixth city.
+
+> **Pharr status:** dropped as a city page (2026-07-30). Pharr remains factually correct
+> as a *geographic waypoint* in copy — San Juan borders Pharr to the west, and Pharr sits
+> between McAllen and San Juan on Expressway 83. Those references stay. What was removed
+> is Pharr as a *service-area list entry*: nav dropdown, footer, sitemap, and schema
+> `areaServed`. Do not re-add Pharr to a service-area list.
 
 ---
 
@@ -475,11 +480,23 @@ intro + unique "why [City] chooses us" per page.
 **RGV-specific local anchors confirmed for copy:**
 - San Juan: Expressway 83 / US-83 / I-2 (same road — use "Expressway 83" per address);
   borders Pharr to the west, Alamo to the east
-- Pharr: [NEEDS INPUT — verify landmarks before writing; e.g. Pharr-McAllen bridge area `[VERIFY]`]
-- McAllen: [NEEDS INPUT — verify landmarks before writing; e.g. La Plaza Mall area `[VERIFY]`]
-- Edinburg: [NEEDS INPUT — verify landmarks; e.g. UTRGV campus area `[VERIFY]`]
-- Mission: [NEEDS INPUT — verify landmarks before writing]
-- City 6 / Alamo: [NEEDS INPUT — verify if confirmed]
+- Alamo: **VERIFIED 2026-07-30** — next city east of San Juan on Business 83 (west→east
+  order: Pharr → San Juan → Alamo → Donna); City of Alamo offices, 420 N Tower Rd 78516;
+  Alamo Municipal Court, 502 E Duranta Ave; FM 907 runs south from Bus-83 toward Santa Ana
+  National Wildlife Refuge (~7.5 mi south); Alamo H-E-B, 1211 E Frontage Rd.
+- McAllen: **VERIFIED** — I-2 / US-83 (Expressway 83) east-west; La Plaza Mall,
+  2200 S 10th St; 10th Street (SH 336), Ware Rd, Nolana Ave; McAllen Convention Center at
+  S Ware Rd & W Expressway 83; 17th Street Entertainment District; McAllen Heritage
+  Center, 301 S Main St. San Juan is ~5 mi / ~7 min east with Pharr between.
+- Edinburg: **VERIFIED 2026-07-30** — county seat of Hidalgo County; Hidalgo County
+  Courthouse, 100 N Closner Blvd 78539 (US-281 diverted around the downtown square);
+  US-281 / I-69C runs north-south; UTRGV Edinburg campus, 1201 W University Dr 78539;
+  Bert Ogden Arena, 4900 S I-69C. ~8 mi north of San Juan.
+- Mission: **VERIFIED 2026-07-30** — Conway Avenue (main north-south, named for founder
+  John J. Conway, 1907); Shary Road (John Shary, "Father of the Texas Citrus Industry");
+  "home of the grapefruit"; Texas Citrus Fiesta, annual since 1932, held late January;
+  Expressway 83 / Bus-83 runs through Mission. ~12 mi west of San Juan.
+- Pharr: dropped as a city page — keep only as a geographic waypoint (see City priority).
 - Flag every landmark as `[VERIFY]` until ground-truthed. Never invent local anchors.
 
 **Technical SEO files — FROZEN:** `sitemap.xml` (all indexable pages; exclude thank-you);

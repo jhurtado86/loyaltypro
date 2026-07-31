@@ -3,29 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Home Services in McAllen, [ST] | Your Business Name</title>
-  <meta name="description" content="Professional home services in McAllen, [ST] — same-day appointments, free estimates, and clear, upfront pricing. Call Your Business Name at (555) 000-0000." />
-  <meta name="keywords" content="home services McAllen [ST], home services McAllen, local home services McAllen, mobile home services McAllen, professional home services McAllen, home services near me McAllen, Your Business Name McAllen" />
+  <title>Income Tax &amp; Credit Repair in McAllen TX | Loyalty Pro</title>
+  <meta name="description" content="Income tax prep, credit repair, insurance and notary services for McAllen, TX. Five miles east on Expressway 83, open Mon–Sat. Walk-ins welcome." />
+  <meta name="keywords" content="income tax preparation McAllen TX, tax preparer McAllen Texas, credit repair McAllen TX, notary public McAllen, insurance McAllen TX, tax office near La Plaza Mall, tax preparation Rio Grande Valley, McAllen 10th Street tax service" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <link rel="canonical" href="https://yourbusiness.com/areas/mcallen.html" />
+  <link rel="canonical" href="https://www.loyaltyproservices.com/areas/mcallen.html" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Home Services in McAllen, [ST] | Your Business Name" />
-  <meta property="og:description" content="Professional home services in McAllen, [ST]. Same-day appointments, free estimates, clear upfront pricing, and mobile service to your door. Call (555) 000-0000." />
-  <meta property="og:url" content="https://yourbusiness.com/areas/mcallen.html" />
+  <meta property="og:title" content="Income Tax &amp; Credit Repair in McAllen TX | Loyalty Pro" />
+  <meta property="og:description" content="Income tax prep, credit repair, insurance and notary services for McAllen, TX. Five miles east on Expressway 83, open Mon–Sat. Walk-ins welcome." />
+  <meta property="og:url" content="https://www.loyaltyproservices.com/areas/mcallen.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://placehold.co/1200x630" /><!-- PLACEHOLDER: create 1200×630 social share image -->
+  <meta property="og:image" content="https://placehold.co/1200x630" /><!-- PLACEHOLDER: brand_assets/og-image.jpg does not exist yet — create 1200×630 before launch -->
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:site_name" content="Your Business Name" />
+  <meta property="og:site_name" content="Loyalty Pro Services" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Home Services in McAllen, [ST] | Your Business Name" />
-  <meta name="twitter:description" content="Professional home services in McAllen, [ST]. Same-day appointments, free estimates, and clear, upfront pricing. Call (555) 000-0000." />
+  <meta name="twitter:title" content="Income Tax &amp; Credit Repair in McAllen TX | Loyalty Pro" />
+  <meta name="twitter:description" content="Income tax prep, credit repair, insurance and notary services for McAllen, TX. Five miles east on Expressway 83, open Mon–Sat. Walk-ins welcome." />
   <meta name="twitter:image" content="https://placehold.co/1200x630" /><!-- PLACEHOLDER: same 1200×630 image -->
-
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="/brand.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,7 +44,6 @@
             muted:   { DEFAULT: 'var(--color-muted)', light: 'var(--color-muted-light)' },
             line:    'var(--color-line)',
             bg:      { DEFAULT: 'var(--color-bg)', 2: 'var(--color-bg-2)' },
-            rating:  'var(--color-rating)',
           },
           fontFamily: {
             display: ['Barlow', 'sans-serif'],
@@ -63,7 +61,6 @@
       },
     };
   </script>
-
   <style>
     /* Color tokens live in /brand.css (single source of truth). */
 
@@ -72,7 +69,6 @@
     body { font-family: 'Nunito', sans-serif; background: var(--color-bg); color: var(--color-ink); }
     h1,h2,h3,h4 { font-family: 'Barlow', sans-serif; }
 
-    /* ── Section backgrounds ── */
     .section-dark { background: var(--color-bg); }
     .section-mid  {
       background:
@@ -81,58 +77,114 @@
     }
     .dark-section { background: var(--color-dark); }
 
-    /* ── Dark-section text overrides ── */
+    /* ---- Atmospheric depth for light sections (grain + corner wash) ---- */
+    .atmo { position: relative; overflow: hidden; }
+    .atmo > * { position: relative; z-index: 1; }
+    .atmo::before {
+      content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+      opacity: 0.05; background-size: 160px 160px;
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.85'%20numOctaves='2'%20stitchTiles='stitch'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    .atmo::after {
+      content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+      background: var(--wash, transparent);
+    }
+    .wash-navy-tr  { --wash: radial-gradient(ellipse 55% 48% at 100% 0%,   rgba(var(--color-dark-rgb), 0.06) 0%, transparent 60%); }
+    .wash-navy-br  { --wash: radial-gradient(ellipse 55% 48% at 100% 100%, rgba(var(--color-dark-rgb), 0.06) 0%, transparent 60%); }
+    .wash-navy-bl  { --wash: radial-gradient(ellipse 55% 48% at 0% 100%,   rgba(var(--color-dark-rgb), 0.06) 0%, transparent 60%); }
+    .wash-ember-tl { --wash: radial-gradient(ellipse 55% 48% at 0% 0%,     rgba(var(--color-accent-rgb), 0.05) 0%, transparent 60%); }
+    .wash-ember-tr { --wash: radial-gradient(ellipse 55% 48% at 100% 0%,   rgba(var(--color-accent-rgb), 0.05) 0%, transparent 60%); }
+
+
     .dark-section .text-white        { color: var(--color-bg) !important; }
     .dark-section .text-muted  { color: var(--color-muted-light) !important; }
     .dark-section .btn-outline       { color: var(--color-bg); border-color: rgba(255,255,255,0.28); }
     .dark-section .btn-outline:hover { border-color: rgba(255,255,255,0.60); background: rgba(255,255,255,0.06); }
     .dark-section .divider           { background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent); }
-    .dark-section .section-title-accent { background: linear-gradient(90deg, transparent 0%, var(--color-accent) 25%, var(--color-accent) 75%, transparent 100%); }
+    .dark-section .section-title-accent { background: linear-gradient(90deg, transparent 0%, var(--color-accent-bright) 25%, var(--color-accent-bright) 75%, transparent 100%); }
     .dark-section .link-arrow        { color: var(--color-accent-bright); }
     .dark-section .link-arrow:hover  { color: var(--color-line); }
 
-    /* ── Light-section text overrides ── */
     .section-dark .text-white,
     .section-mid  .text-white       { color: var(--color-ink); }
     .section-dark .text-muted,
     .section-mid  .text-muted { color: var(--color-muted); }
     .hero-bg .text-muted      { color: var(--color-muted-light); }
 
-    /* ── Divider ── */
     .divider {
       height: 1px;
       background: linear-gradient(90deg, transparent 0%, rgba(var(--color-dark-rgb), 0.12) 30%, rgba(var(--color-dark-rgb), 0.12) 70%, transparent 100%);
     }
 
-    /* ── Dark CTA ramp ── */
     .dark-cta-ramp {
       position: absolute; top: 0; left: 0; right: 0;
       height: 90px; pointer-events: none; z-index: 3;
       background: linear-gradient(180deg, rgba(255,255,255,0.04) 0%, transparent 100%);
     }
 
-    /* ── Nav wordmark ── */
     .nav-wordmark {
       font-family: 'Barlow', sans-serif;
-      font-weight: 800; font-size: 24px;
-      letter-spacing: -0.02em; color: var(--color-bg); line-height: 1;
+      font-weight: 800; font-size: 23px;
+      letter-spacing: 0.004em; text-transform: uppercase;
+      color: var(--color-bg); line-height: 1;
       transition: color 0.25s cubic-bezier(0.4,0,0.2,1);
     }
     #navbar.scrolled .nav-wordmark { color: var(--color-ink); }
+    /* Accent half of the wordmark lockup — mirrors the logo's amber.
+       Follows the accent on-light/on-dark rule: accent-bright while the nav
+       is transparent over the dark hero, accent-deep once it goes solid
+       white on scroll (raw --color-accent is only 1.88:1 on white). */
+    .nav-wordmark-accent {
+      color: var(--color-accent-bright);
+      transition: color 0.25s cubic-bezier(0.4,0,0.2,1);
+    }
+    #navbar.scrolled .nav-wordmark-accent { color: var(--color-accent-deep); }
 
     /* Nav bar + logo sizing — driven by --nav-height / --nav-logo-height /
        --footer-logo-height in brand.css (size the nav off the client logo). */
     #navbar .nav-row { height: var(--nav-height); }
-    .nav-logo    { height: var(--nav-logo-height); width: auto; display: block; }
-    .footer-logo { height: var(--footer-logo-height); width: auto; display: block; }
+    /* LOGO TEMP — see the LOGO TEMP comments on the two <img> tags.
+       Two things are being corrected in CSS until the reversed file arrives:
+
+       1. CROP. logo.png is a 1024x1024 canvas whose artwork occupies only
+          x 89-957, y 346-655 — 2.80:1, about 30% of the canvas height. At
+          width:auto the <img> would be a 36px square and the wordmark would
+          render ~11px tall. Sizing the box to the artwork ratio and using
+          object-fit: cover + object-position at the artwork's vertical centre
+          (500.5/1024 = 48.9%) crops the dead space and fills the height token.
+       2. COLOUR. The ink is 76.4% pure black, which is invisible on the dark
+          nav (1.51:1). brightness(0) invert(1) drives it to white. The scrolled
+          nav is rgba(255,255,255,0.72) — light — so white would then be
+          invisible there; the scrolled rule flips it back to black, mirroring
+          how .nav-wordmark switches to --color-ink. The footer is always dark,
+          so it stays white. Amber on "PRO"/"LLC" is flattened in both states —
+          accepted as temporary. */
+    .nav-logo {
+      height: var(--nav-logo-height);
+      width: calc(var(--nav-logo-height) * 2.80);
+      object-fit: cover; object-position: center 48.9%;
+      display: block;
+      filter: brightness(0) invert(1);
+      transition: filter 0.25s cubic-bezier(0.4,0,0.2,1);
+    }
+    #navbar.scrolled .nav-logo { filter: brightness(0); }
+    .footer-logo {
+      height: var(--footer-logo-height);
+      width: calc(var(--footer-logo-height) * 2.80);
+      object-fit: cover; object-position: center 48.9%;
+      display: block;
+      filter: brightness(0) invert(1);
+    }
 
     .footer-wordmark {
       font-family: 'Barlow', sans-serif;
       font-weight: 800; font-size: 28px;
-      letter-spacing: -0.02em; color: var(--color-bg); line-height: 1;
+      letter-spacing: 0.004em; text-transform: uppercase;
+      color: var(--color-bg); line-height: 1;
     }
+    /* Footer sits on --color-dark, so the accent half uses accent-bright. */
+    .footer-wordmark-accent { color: var(--color-accent-bright); }
 
-    /* ── Nav ── */
     #navbar {
       position: fixed; top: 0; left: 0; right: 0; z-index: 50;
       background: transparent;
@@ -163,7 +215,6 @@
     #navbar.scrolled #mobile-menu a.mobile-nav-link:hover { color: var(--color-ink) !important; background: rgba(var(--color-dark-rgb), 0.04) !important; }
     #navbar.scrolled #mobile-menu { border-top-color: rgba(var(--color-dark-rgb), 0.08) !important; }
 
-    /* ── Nav animated underline ── */
     .nav-link { position: relative; }
     .nav-link::after {
       content: ''; position: absolute; bottom: -2px; left: 0;
@@ -171,6 +222,8 @@
       transition: width 0.25s cubic-bezier(0.4,0,0.2,1);
     }
     .nav-link:hover::after { width: 100%; }
+    /* Solid-white scrolled nav: the amber underline drops to 1.88:1 there. */
+    #navbar.scrolled .nav-link::after { background: var(--color-accent-deep); }
 
     /* ── Services dropdown (desktop) ── */
     .nav-dropdown { position: relative; height: var(--nav-height); display: flex; align-items: center; }
@@ -240,7 +293,6 @@
     #navbar.scrolled .mobile-services-submenu a { color: var(--color-muted); }
     #navbar.scrolled .mobile-services-submenu a:hover { color: var(--color-ink); background: rgba(var(--color-dark-rgb), 0.04); }
 
-    /* ── Hero — real photo background ── */
     .hero-bg { background: var(--color-dark); }
     .hero-vignette {
       background: radial-gradient(ellipse 120% 100% at 50% 50%, transparent 35%, rgba(0,0,0,0.50) 100%);
@@ -250,9 +302,12 @@
     .hero-bg .btn-outline:hover { border-color: rgba(var(--color-accent-rgb), 0.50); background: rgba(var(--color-dark-rgb), 0.14); transform: translateY(-2px); }
     @media (max-width: 767px) { .hero-text-block h1 { font-size: 2.15rem !important; } }
 
-    /* ── Buttons ── */
+    /* Label is --color-ink, NOT white: white on the amber fill measures 1.88:1 and fails
+       WCAG AA. Ink on --color-accent is 9.45:1, and on the --color-accent-bright hover
+       state 10.35:1, so both states stay readable. Hover lightens (accent -> accent-bright)
+       rather than darkening to accent-deep, which would drop ink to 3.78:1. */
     .btn-primary {
-      background: var(--color-accent); color: var(--color-bg);
+      background: var(--color-accent); color: var(--color-ink);
       font-weight: 700; border-radius: 8px; padding: 14px 28px; font-size: 15px;
       letter-spacing: 0.01em;
       box-shadow: 0 4px 18px rgba(var(--color-accent-rgb), 0.30);
@@ -261,9 +316,9 @@
                   background 0.18s cubic-bezier(0.4,0,0.2,1);
       display: inline-flex; align-items: center; gap: 8px;
     }
-    .btn-primary:hover  { background: var(--color-accent-deep); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(var(--color-accent-rgb), 0.38); }
+    .btn-primary:hover  { background: var(--color-accent-bright); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(var(--color-accent-rgb), 0.38); }
     .btn-primary:active { transform: translateY(0); box-shadow: 0 2px 10px rgba(var(--color-accent-rgb), 0.22); }
-    .btn-primary:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+    .btn-primary:focus-visible { outline: 2px solid var(--color-accent-deep); outline-offset: 3px; }
 
     .btn-outline {
       background: transparent; color: var(--color-ink);
@@ -274,11 +329,14 @@
                   background 0.18s cubic-bezier(0.4,0,0.2,1);
       display: inline-flex; align-items: center; gap: 8px;
     }
-    .btn-outline:hover  { border-color: var(--color-accent); background: rgba(var(--color-dark-rgb), 0.05); transform: translateY(-2px); }
+    .btn-outline:hover  { border-color: var(--color-accent-deep); background: rgba(var(--color-dark-rgb), 0.05); transform: translateY(-2px); }
     .btn-outline:active { transform: translateY(0); }
-    .btn-outline:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+    .btn-outline:focus-visible { outline: 2px solid var(--color-accent-deep); outline-offset: 3px; }
 
-    /* ── Cards ── */
+    /* a.service-card, not .service-card: the anchors also carry Tailwind's `block`
+       utility, which wins on source order at equal specificity and would defeat
+       the flex column that bottom-anchors the CTA. */
+    a.service-card { display: flex; flex-direction: column; }
     .service-card {
       background: var(--color-bg); border: 1px solid rgba(var(--color-dark-rgb), 0.07); border-radius: 16px; padding: 30px;
       box-shadow: 0 1px 2px rgba(var(--color-dark-rgb), 0.05), 0 6px 18px rgba(var(--color-dark-rgb), 0.10), 0 16px 40px rgba(var(--color-dark-rgb), 0.09), 0 0 0 1px rgba(var(--color-dark-rgb), 0.05);
@@ -291,7 +349,7 @@
       box-shadow: 0 4px 12px rgba(0,0,0,0.06), 0 20px 48px rgba(var(--color-dark-rgb), 0.13), 0 0 0 1.5px rgba(var(--color-dark-rgb), 0.20);
       border-color: transparent;
     }
-    .service-card:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+    .service-card:focus-visible { outline: 2px solid var(--color-accent-deep); outline-offset: 3px; }
 
     .feature-card {
       background: var(--color-bg); border: 1px solid rgba(var(--color-dark-rgb), 0.07); border-radius: 16px; padding: 28px 24px;
@@ -300,19 +358,16 @@
     }
     .feature-card:hover { transform: translateY(-5px); box-shadow: 0 4px 12px rgba(0,0,0,0.06), 0 16px 36px rgba(var(--color-dark-rgb), 0.11); }
 
-    /* ── Insurance pill ── */
-    .insurer-pill {
-      background: rgba(var(--color-dark-rgb), 0.07); border: 1px solid rgba(var(--color-dark-rgb), 0.16);
-      border-radius: 100px; padding: 8px 20px; font-size: 14px; font-weight: 600;
-      color: var(--color-accent); display: inline-flex; align-items: center;
-      transition: background 0.18s, border-color 0.18s, transform 0.18s cubic-bezier(0.34,1.56,0.64,1);
+    /* Dark-card treatment for feature-cards placed on a dark section (e.g. How It Works). */
+    #how-it-works .feature-card {
+      background: linear-gradient(135deg, rgba(255,255,255,0.055) 0%, rgba(255,255,255,0.02) 100%), rgba(var(--color-dark-rgb), 0.45);
+      border: 1px solid rgba(255,255,255,0.10);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.30), 0 20px 50px rgba(0,0,0,0.38), inset 0 1px 0 rgba(255,255,255,0.06);
     }
-    .insurer-pill:hover { background: rgba(var(--color-dark-rgb), 0.14); border-color: rgba(var(--color-dark-rgb), 0.30); transform: translateY(-1px); }
 
-    /* ── Badges & accents ── */
     .section-title-accent {
       display: inline-block; width: 64px; height: 3px;
-      background: linear-gradient(90deg, transparent 0%, var(--color-accent) 25%, var(--color-accent) 75%, transparent 100%);
+      background: linear-gradient(90deg, transparent 0%, var(--color-accent-deep) 25%, var(--color-accent-deep) 75%, transparent 100%);
       border-radius: 2px; margin-bottom: 12px;
     }
     .icon-wrap {
@@ -323,22 +378,17 @@
       margin-bottom: 16px; flex-shrink: 0;
       box-shadow: 0 2px 8px rgba(var(--color-dark-rgb), 0.09), inset 0 1px 0 rgba(255,255,255,0.60);
     }
-    .trust-icon {
-      width: 44px; height: 44px;
-      background: linear-gradient(135deg, rgba(var(--color-dark-rgb), 0.10) 0%, rgba(var(--color-dark-rgb), 0.06) 100%);
-      border: 1px solid rgba(var(--color-dark-rgb), 0.14); border-radius: 12px;
-      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-      box-shadow: 0 2px 8px rgba(var(--color-dark-rgb), 0.09), inset 0 1px 0 rgba(255,255,255,0.60);
-    }
     .link-arrow {
       display: inline-flex; align-items: center; gap: 6px;
-      font-size: 14px; font-weight: 600; color: var(--color-accent);
+      font-size: 14px; font-weight: 600; color: var(--color-accent-deep);
       transition: color 0.18s cubic-bezier(0.4,0,0.2,1), gap 0.18s cubic-bezier(0.4,0,0.2,1);
     }
-    .link-arrow:hover { color: var(--color-accent-deep); gap: 10px; }
-    .link-arrow:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; border-radius: 4px; }
+    .link-arrow:hover { color: var(--color-ink); gap: 10px; }
+    /* Bottom-anchor the card CTA so "Learn more" lands on one baseline across a
+       row no matter how long each card's copy runs. */
+    .service-card .link-arrow { margin-top: auto; align-self: center; }
+    .link-arrow:focus-visible { outline: 2px solid var(--color-accent-deep); outline-offset: 2px; border-radius: 4px; }
 
-    /* ── Area card ── */
     .area-card {
       background: linear-gradient(135deg, rgba(var(--color-dark-rgb), 0.04) 0%, rgba(var(--color-dark-rgb), 0.015) 100%), var(--color-bg);
       border: 1px solid rgba(var(--color-dark-rgb), 0.12); border-radius: 18px; padding: 36px 40px;
@@ -350,7 +400,6 @@
       box-shadow: 0 0 6px rgba(var(--color-dark-rgb), 0.40); flex-shrink: 0;
     }
 
-    /* ── Mobile menu ── */
     #mobile-menu {
       display: none;
       max-height: calc(100vh - var(--nav-height) - 12px);
@@ -359,14 +408,12 @@
     }
     #mobile-menu.open { display: block; }
 
-    /* ── Scroll animations ── */
     .fade-up {
       opacity: 0; transform: translateY(24px);
       transition: opacity 0.55s cubic-bezier(0.4,0,0.2,1), transform 0.55s cubic-bezier(0.4,0,0.2,1);
     }
     .fade-up.visible { opacity: 1; transform: translateY(0); }
 
-    /* ── Phone pulse ── */
     .phone-pulse { position: relative; }
     .phone-pulse::after {
       content: ""; position: absolute; inset: -3px; border-radius: 11px;
@@ -379,7 +426,6 @@
       70%, 100% { transform: scale(1.15); opacity: 0; }
     }
 
-    /* ── Hero layout left-aligned on desktop ── */
     @media (min-width: 1024px) {
       .hero-outer {
         max-width: none !important; margin-left: 0 !important; margin-right: 0 !important;
@@ -388,7 +434,6 @@
       .hero-text-block { max-width: 600px !important; }
     }
 
-    /* ── Scrollbar ── */
     /* ── Skip link, anchor offset, FAQ chevron, reduced motion ── */
     .skip-link {
       position: absolute; top: 0; left: -9999px; z-index: 100;
@@ -409,135 +454,90 @@
     ::-webkit-scrollbar { width: 6px; }
     ::-webkit-scrollbar-track { background: var(--color-bg-2); }
     ::-webkit-scrollbar-thumb { background: var(--color-line); border-radius: 3px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--color-accent); }
-
-    /* ── Breadcrumb ── */
-    .breadcrumb { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; }
-    .breadcrumb a { color: rgba(255,255,255,0.55); transition: color 0.18s; }
-    .breadcrumb a:hover { color: rgba(255,255,255,0.90); }
-    .breadcrumb .sep { color: rgba(255,255,255,0.30); }
-    .breadcrumb .current { color: rgba(255,255,255,0.80); }
-  
-    /* ---- Atmospheric depth for light sections (grain + corner wash) ---- */
-    .atmo { position: relative; overflow: hidden; }
-    .atmo > * { position: relative; z-index: 1; }
-    .atmo::before {
-      content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
-      opacity: 0.05; background-size: 160px 160px;
-      background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.85'%20numOctaves='2'%20stitchTiles='stitch'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'/%3E%3C/svg%3E");
-    }
-    .atmo::after {
-      content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
-      background: var(--wash, transparent);
-    }
-    .wash-navy-tr  { --wash: radial-gradient(ellipse 55% 48% at 100% 0%,   rgba(var(--color-dark-rgb), 0.06) 0%, transparent 60%); }
-    .wash-navy-br  { --wash: radial-gradient(ellipse 55% 48% at 100% 100%, rgba(var(--color-dark-rgb), 0.06) 0%, transparent 60%); }
-    .wash-navy-bl  { --wash: radial-gradient(ellipse 55% 48% at 0% 100%,   rgba(var(--color-dark-rgb), 0.06) 0%, transparent 60%); }
-    .wash-ember-tl { --wash: radial-gradient(ellipse 55% 48% at 0% 0%,     rgba(var(--color-accent-rgb), 0.05) 0%, transparent 60%); }
-    .wash-ember-tr { --wash: radial-gradient(ellipse 55% 48% at 100% 0%,   rgba(var(--color-accent-rgb), 0.05) 0%, transparent 60%); }
-
-    /* ---- Insurance section: deep-navy treatment (page rhythm) ---- */
-    #insurance.dark-section {
-      background:
-        radial-gradient(ellipse 90% 70% at 12% 0%,   rgba(var(--color-dark-rgb), 0.20) 0%, transparent 55%),
-        radial-gradient(ellipse 85% 65% at 100% 100%, rgba(var(--color-accent-rgb), 0.08) 0%, transparent 52%),
-        var(--color-dark);
-    }
-    #insurance .area-card {
-      background: linear-gradient(135deg, rgba(255,255,255,0.055) 0%, rgba(255,255,255,0.02) 100%), rgba(var(--color-dark-rgb), 0.45);
-      border: 1px solid rgba(255,255,255,0.10);
-      box-shadow: 0 1px 3px rgba(0,0,0,0.30), 0 20px 50px rgba(0,0,0,0.38), inset 0 1px 0 rgba(255,255,255,0.06);
-    }
-    #insurance .area-card > .text-center span { color: var(--color-muted-light) !important; }
-    #insurance .area-card p { color: var(--color-muted-light) !important; }
-    #insurance .insurer-pill {
-      background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.16); color: var(--color-line);
-    }
-    #insurance .insurer-pill:hover {
-      background: rgba(255,255,255,0.12); border-color: rgba(var(--color-accent-rgb), 0.45); transform: translateY(-1px);
-    }
-
-    /* ---- Why-Us section: deep-navy treatment (page rhythm, matches insurance) ---- */
-    #why-us.dark-section {
-      background:
-        radial-gradient(ellipse 90% 70% at 12% 0%,   rgba(var(--color-dark-rgb), 0.20) 0%, transparent 55%),
-        radial-gradient(ellipse 85% 65% at 100% 100%, rgba(var(--color-accent-rgb), 0.08) 0%, transparent 52%),
-        var(--color-dark);
-    }
-    #insurance strong { color: var(--color-accent) !important; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--color-accent-deep); }
   </style>
 
-  <!-- LocalBusiness ref — same @id as the homepage business entity (NOT a re-declaration). Single-city areaServed. -->
+  <!-- CITY-PAGE SCHEMA — 3 blocks per CLAUDE.md.
+
+       Block 1 is a REFERENCE to the homepage business node, not a re-declaration: it
+       carries the same @id and @type as the homepage FinancialService and adds only the
+       areaServed for THIS city. Name, address, telephone, email, hours and the offer
+       catalog are deliberately NOT repeated — they live on the homepage node, and
+       restating them here would create a competing duplicate of the same entity.
+
+       areaServed is McAllen ONLY — never the full city list on a city page.
+       No offers, no priceRange, no aggregateRating. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "[BUSINESS @TYPE]",
-    "@id": "https://yourbusiness.com/#business",
-    "name": "Your Business Name",
-    "url": "https://yourbusiness.com/",
-    "telephone": "+15550000000",
-    "email": "hello@yourbusiness.com",
-    "description": "Professional home services in McAllen, [ST] — covering all six core services, with same-day appointments, free estimates, and mobile service across McAllen and the [Region].",
+    "@type": "FinancialService",
+    "@id": "https://www.loyaltyproservices.com/#business",
     "areaServed": {
       "@type": "City",
       "name": "McAllen",
-      "containedInPlace": { "@type": "State", "name": "[State]" }
+      "containedInPlace": { "@type": "State", "name": "Texas" }
     }
   }
   </script>
 
-  <!-- FAQPage Structured Data — REQUIRED on every city page (min 4 city-scoped
-       Q&As). Keep in sync with the visible #faq section (CITY-SWAP: faq zone). -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    "@id": "https://www.loyaltyproservices.com/areas/mcallen.html#faq",
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Do you come to me in McAllen?",
+        "name": "Where do I go if I'm coming from McAllen?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Our team runs mobile service across all of McAllen, so most jobs happen at your home, office, or wherever works for you. Prefer to reach us another way? Just call and we'll sort it out."
+          "text": "The office is at 200 W Expressway 83, Suite D in San Juan — about five miles east of McAllen, roughly a seven-minute drive with Pharr in between. Stay on Expressway 83 heading east and you will run straight into us."
         }
       },
       {
         "@type": "Question",
-        "name": "How fast can you get to my McAllen job?",
+        "name": "Do I have to drive out to San Juan, or can we start from McAllen?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Most McAllen jobs are same-day. Call in the morning and we can usually take care of it by that afternoon, depending on what the job needs."
+          "text": "Most things can start remotely. Call (956) 377-2061 or send a WhatsApp message and we will tell you what to gather before you make the trip. Tax returns and credit files can move a long way by phone. Notarization is the exception — that one has to be done in person."
         }
       },
       {
         "@type": "Question",
-        "name": "How much will the job cost?",
+        "name": "Are you open outside of tax season?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Every job is quoted up front. We look at what you need, explain your options, and give you a clear price before any work begins — no surprises after the fact."
+          "text": "Yes. We are open Monday through Saturday, 9:00 AM to 5:00 PM, year round. If an IRS letter lands in July or a credit dispute needs following up in October, the same office is still here and so are the people who handled your file."
         }
       },
       {
         "@type": "Question",
-        "name": "My problem seems small — should I wait?",
+        "name": "Do I need an appointment?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Usually not. Small problems tend to get bigger — and more expensive — the longer they wait. Most jobs are quick and quoted upfront, so it's worth calling early."
+          "text": "No. Walk-ins are welcome six days a week. If you are driving in from the north side of McAllen and want to be certain someone is free when you arrive, call ahead and we will hold a time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What do you handle for McAllen clients?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The same four services we handle for everyone: income tax preparation for personal and business returns, credit repair, insurance, and certified notary public work. All four are under one roof, so a tax visit and a notarization can happen in the same trip."
         }
       }
     ]
   }
   </script>
 
-  <!-- BreadcrumbList Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://yourbusiness.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://yourbusiness.com/#service-area" },
-      { "@type": "ListItem", "position": 3, "name": "McAllen", "item": "https://yourbusiness.com/areas/mcallen.html" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.loyaltyproservices.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Areas We Serve", "item": "https://www.loyaltyproservices.com/#service-area" },
+      { "@type": "ListItem", "position": 3, "name": "McAllen", "item": "https://www.loyaltyproservices.com/areas/mcallen.html" }
     ]
   }
   </script>
@@ -552,9 +552,9 @@
   <nav id="navbar">
     <div class="nav-row max-w-6xl mx-auto px-5 flex items-center justify-between">
 
-      <!-- LOGO PLACEHOLDER — swap the <span> for <img class="nav-logo" ...>; height comes from --nav-logo-height in brand.css -->
-      <a href="/" class="flex items-center group" aria-label="Your Business Name home">
-        <span class="nav-wordmark">Your Business Name</span>
+      <!-- LOGO TEMP: CSS filter applied — swap for white-reversed variant from Luciano when received -->
+      <a href="/" class="flex items-center group" aria-label="Loyalty Pro Services home">
+        <img class="nav-logo" src="/brand_assets/logo.png" alt="Loyalty Pro Services" />
       </a>
 
       <!-- Desktop Nav -->
@@ -579,21 +579,19 @@
             <svg class="nav-chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
           <div class="nav-dropdown-menu" aria-label="Areas We Serve">
-            <a href="/areas/san-juan.html" aria-current="page">[City]</a>
-            <a href="/areas/pharr.html">Pharr</a>
+            <a href="/areas/san-juan.html">San Juan</a>
+            <a href="/areas/alamo.html">Alamo</a>
             <a href="/areas/mcallen.html">McAllen</a>
             <a href="/areas/edinburg.html">Edinburg</a>
             <a href="/areas/mission.html">Mission</a>
           </div>
         </div>
         <!-- END SHARED ZONE: Areas We Serve dropdown -->
-        <!-- OPTIONAL MODULE LINK (desktop nav, #insurance): re-enable with the Insurance module: <a href="/#insurance"   class="nav-link text-sm font-medium text-muted hover:text-white transition-colors duration-150">Insurance</a> -->
         <a href="/about.html" class="nav-link text-sm font-medium text-muted hover:text-white transition-colors duration-150">About</a>
-        <!-- OPTIONAL MODULE LINK (desktop nav, #reviews): re-enable with the Review widget module: <a href="/#reviews"     class="nav-link text-sm font-medium text-muted hover:text-white transition-colors duration-150">Reviews</a> -->
         <a href="/#contact"     class="nav-link text-sm font-medium text-muted hover:text-white transition-colors duration-150">Contact</a>
-        <a href="tel:+15550000000" class="btn-primary text-sm py-2.5 px-5 phone-pulse ml-4">
+        <a href="tel:+19563772061" class="btn-primary text-sm py-2.5 px-5 phone-pulse ml-4">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          (555) 000-0000
+          (956) 377-2061
         </a>
       </div>
 
@@ -627,239 +625,240 @@
           <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
         <div id="mobile-areas-submenu" class="mobile-services-submenu">
-          <a href="/areas/san-juan.html" aria-current="page">[City]</a>
-          <a href="/areas/pharr.html">Pharr</a>
+          <a href="/areas/san-juan.html">San Juan</a>
+          <a href="/areas/alamo.html">Alamo</a>
           <a href="/areas/mcallen.html">McAllen</a>
           <a href="/areas/edinburg.html">Edinburg</a>
           <a href="/areas/mission.html">Mission</a>
         </div>
         <!-- END SHARED ZONE: Areas We Serve dropdown -->
-        <!-- OPTIONAL MODULE LINK (mobile nav, #insurance): re-enable with the Insurance module: <a href="/#insurance" class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Insurance</a> -->
         <a href="/about.html" class="mobile-nav-link py-3 px-3 rounded-lg font-medium">About</a>
-        <!-- OPTIONAL MODULE LINK (mobile nav, #reviews): re-enable with the Review widget module: <a href="/#reviews"   class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Reviews</a> -->
         <a href="/#contact"   class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Contact</a>
-        <a href="tel:+15550000000" class="btn-primary mt-3 justify-center">
+        <a href="tel:+19563772061" class="btn-primary mt-3 justify-center">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          Call (555) 000-0000
+          Call (956) 377-2061
         </a>
       </div>
     </div>
   </nav>
 
+
   <!-- ============================================================
-       HERO
+       HERO — full-bleed hero-background, left-anchored text block
   ============================================================ -->
-  <section class="hero-bg relative min-h-screen flex items-center overflow-hidden" style="padding-top: clamp(88px, 14vw, 128px); padding-bottom: clamp(56px, 8vw, 96px);" aria-label="Home Services in McAllen, [ST]">
+  <section class="hero-bg relative min-h-screen flex items-center overflow-hidden" style="padding-top: clamp(88px, 14vw, 128px); padding-bottom: clamp(56px, 8vw, 96px);" aria-label="Income tax preparation and credit repair for McAllen, TX">
 
     <!-- OFF-LIMITS: hero-background — dedicated named file only, never a content photo -->
     <img
-      src="https://placehold.co/1920x1080"
-      alt="Professional home services in McAllen, [ST] — Your Business Name serving the [Region]"
+      src="/brand_assets/hero-background.png"
+      alt="Tax preparation and credit repair office serving McAllen, Texas from Expressway 83"
       fetchpriority="high"
       style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; z-index: 0;"
     />
 
-    <!-- Overlay -->
     <div style="position: absolute; inset: 0; z-index: 1; background:
-      linear-gradient(180deg, rgba(var(--color-dark-rgb), 0.72) 0%, rgba(var(--color-dark-rgb), 0.32) 25%, rgba(var(--color-dark-rgb), 0.28) 65%, rgba(var(--color-dark-rgb), 0.75) 100%),
-      radial-gradient(ellipse 65% 100% at 0% 50%, rgba(var(--color-dark-rgb), 0.78) 0%, transparent 65%);
+      linear-gradient(180deg, rgba(var(--color-dark-rgb), 0.86) 0%, rgba(var(--color-dark-rgb), 0.68) 28%, rgba(var(--color-dark-rgb), 0.66) 62%, rgba(var(--color-dark-rgb), 0.88) 100%),
+      radial-gradient(ellipse 65% 100% at 0% 50%, rgba(var(--color-dark-rgb), 0.62) 0%, transparent 65%);
     "></div>
-
-    <!-- Edge vignette -->
     <div class="hero-vignette absolute inset-0 z-[2]"></div>
 
     <div class="hero-outer relative z-10 max-w-5xl mx-auto px-5 w-full">
-      <div class="hero-text-block max-w-2xl fade-up">
+      <div class="hero-text-block fade-up">
 
-        <!-- Breadcrumb -->
-        <nav class="breadcrumb mb-5" aria-label="Breadcrumb">
-          <a href="/">Home</a>
-          <span class="sep" aria-hidden="true">/</span>
-          <a href="/#service-area">Service Areas</a>
-          <span class="sep" aria-hidden="true">/</span>
-          <span class="current">McAllen</span>
-        </nav>
+        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-line); margin-bottom: 20px; text-shadow: 0 1px 8px rgba(0,0,0,0.45);">Serving McAllen, Texas</p>
 
-
-        <!-- Eyebrow -->
-        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-line); margin-bottom: 20px; text-shadow: 0 1px 8px rgba(0,0,0,0.45);">Trusted Local Home Services</p>
-
-        <h1 class="font-display text-white mb-5" style="font-size: clamp(2.4rem, 6vw, 3.8rem); letter-spacing: -0.03em; line-height: 1.06; font-weight: 800; text-shadow: 0 2px 24px rgba(0,0,0,0.45);">
-          Home Services<br />
-          <span style="color: var(--color-accent-bright);">in McAllen, [ST]</span>
+        <h1 class="font-display text-white mb-5" style="font-size: clamp(2.1rem, 4.6vw, 2.75rem); letter-spacing: -0.03em; line-height: 1.08; font-weight: 800; text-shadow: 0 2px 24px rgba(0,0,0,0.45);">
+          Income Tax &amp; Credit Repair in McAllen, TX<br />
+          <span style="color: var(--color-accent-bright);">Five Miles East.</span>
         </h1>
 
-        <p class="mb-8 max-w-xl" style="color: rgba(255,255,255,0.88); font-size: clamp(1rem, 2.2vw, 1.125rem); line-height: 1.72; text-shadow: 0 1px 8px rgba(0,0,0,0.35);">
-          From small fixes to full projects, McAllen homeowners call Your Business Name for honest work and a fair price. We come to you, finish most jobs the same day, and <strong style="color: var(--color-bg);">do the work ourselves, start to finish</strong>.
+        <p class="mb-8" style="max-width: 40rem; color: rgba(255,255,255,0.88); font-size: clamp(1rem, 2.2vw, 1.125rem); line-height: 1.7; text-shadow: 0 1px 8px rgba(0,0,0,0.35);">
+          McAllen has no shortage of places to file a return. What it has fewer of is an office that is <strong style="color: var(--color-bg);">still open in July</strong> when the letter arrives. We are on Expressway 83 in San Juan — about seven minutes east — Monday through Saturday, all year.
         </p>
 
-        <!-- CTAs -->
-        <div class="flex flex-wrap gap-4 mb-10">
-          <a href="tel:+15550000000" class="btn-primary text-base px-7 py-4">
+        <!-- CTAs — GHL tracking number + the paired WhatsApp secondary -->
+        <div class="flex flex-wrap gap-4 mb-8">
+          <a href="tel:+19563772061" class="btn-primary text-base px-7 py-4">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call Now — (555) 000-0000
+            Call (956) 377-2061
           </a>
-          <a href="/#contact" class="btn-outline text-base px-7 py-4">
-            Get a Free Quote
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+          <a href="https://wa.me/19563779097" class="btn-outline text-base px-7 py-4" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Message on WhatsApp
           </a>
         </div>
 
-        <!-- Stats row -->
-        <div class="flex flex-wrap gap-8">
-          <div>
-            <div class="font-display font-bold text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Upfront</div>
-            <div class="text-muted text-sm mt-0.5">Honest Pricing</div>
-          </div>
-          <div class="w-px" style="background: rgba(255,255,255,0.14);"></div>
-          <div>
-            <div class="font-display font-bold text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Mobile</div>
-            <div class="text-muted text-sm mt-0.5">Service Available</div>
-          </div>
-          <div class="w-px" style="background: rgba(255,255,255,0.14);"></div>
-          <div>
-            <div class="font-display font-bold text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Free</div>
-            <div class="text-muted text-sm mt-0.5">Free Estimates</div>
-          </div>
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-2" style="font-family: 'Barlow', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; color: rgba(255,255,255,0.92); text-shadow: 0 1px 8px rgba(0,0,0,0.4);">
+          <span>~7 Min From McAllen</span>
+          <span style="color: rgba(255,255,255,0.28); font-weight: 400;">|</span>
+          <span>Open Year Round</span>
+          <span style="color: rgba(255,255,255,0.28); font-weight: 400;">|</span>
+          <span>Mon–Sat 9–5</span>
         </div>
+
       </div>
     </div>
 
-    <!-- Ember accent bridge -->
     <div class="absolute bottom-0 left-0 right-0 z-20" style="height: 4px; background: linear-gradient(90deg, transparent 0%, var(--color-accent) 18%, var(--color-accent) 82%, transparent 100%); opacity: 0.90;"></div>
   </section>
 
-  <!-- ============================================================
-       MAIN CONTENT
-  ============================================================ -->
   <main id="main-content">
 
-    <!-- SECTION: intro -->
-    <div class="divider"></div>
-    <!-- CITY-SWAP: intro — replace city name, opening hook, distance reference -->
-    <section id="intro" class="section-dark atmo wash-navy-tr py-20" aria-label="Local home services in McAllen">
+    <!-- BREADCRUMB — mirrors the BreadcrumbList JSON-LD -->
+    <nav class="section-dark" aria-label="Breadcrumb" style="border-bottom: 1px solid rgba(var(--color-dark-rgb), 0.07);">
+      <ol class="max-w-6xl mx-auto px-5 py-4 flex flex-wrap items-center gap-2 text-sm" style="color: var(--color-muted);">
+        <li><a href="/" class="hover:underline" style="color: var(--color-accent-deep); font-weight: 600;">Home</a></li>
+        <li aria-hidden="true" style="opacity: 0.45;">/</li>
+        <li><a href="/#service-area" class="hover:underline" style="color: var(--color-accent-deep); font-weight: 600;">Areas We Serve</a></li>
+        <li aria-hidden="true" style="opacity: 0.45;">/</li>
+        <li aria-current="page" style="color: var(--color-ink); font-weight: 600;">McAllen</li>
+      </ol>
+    </nav>
+
+    <!-- CITY-SWAP: intro -->
+    <section class="section-dark atmo wash-navy-tr py-20" aria-label="Serving McAllen from San Juan">
       <div class="max-w-3xl mx-auto px-5 text-center fade-up">
         <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 14px;">McAllen, [ST] · The [Region]</p>
-        <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.1;">
-          Your Local Home Services Team in McAllen
+        <h2 class="font-display text-4xl lg:text-[2.75rem] font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.12;">
+          The Biggest City in the Valley, and the Shortest Drive
         </h2>
-        <p class="text-muted text-lg mb-4" style="line-height: 1.7;">
-          Your Business Name is based right here in McAllen. We are not a call center or an out-of-town franchise — we live and work in the [Region], and when you call, you talk to the same team that does the work.
+        <p class="text-muted text-lg mb-5" style="line-height: 1.75;">
+          McAllen is the largest city in the Rio Grande Valley, which means residents here have more options than anyone — and more places that open in January and are gone by May. Every year people come to us in the summer holding a notice about a return somebody else filed for them, and no way to reach whoever did it.
         </p>
-        <p class="text-muted text-lg mb-4" style="line-height: 1.7;">
-          Homes in the [Region] take a beating from the weather, and small problems do not stay small for long. Put off a repair and it usually costs more later — we know how fast you need it handled.
-        </p>
-        <p class="text-muted text-lg" style="line-height: 1.7;">
-          From [Neighborhood] to the [Highway] corridor and out toward [Landmark], our team keeps McAllen homes in good shape. Most jobs are done the same day you call.
+        <p class="text-muted text-lg" style="line-height: 1.75;">
+          That is the gap we fill. The office sits five miles east on Expressway 83, past Pharr, and it is the same office in February, June and November. Income tax preparation, credit repair, insurance and notary work, handled by people you can go back and find.
         </p>
       </div>
     </section>
     <!-- END CITY-SWAP: intro -->
 
-    <div class="divider"></div>
-
-    <!-- SECTION: coverage split (text left / photo right) -->
-    <section class="section-mid atmo wash-navy-br py-24" aria-label="McAllen neighborhoods Your Business Name serves">
+    <!-- SHARED — services offered, cross-links (identical on every city page) -->
+    <section class="section-mid atmo wash-navy-tr py-24" aria-label="Services available to McAllen residents">
       <div class="max-w-6xl mx-auto px-5">
-        <div class="grid lg:grid-cols-2 gap-14 items-center">
-
-          <!-- Text left -->
-          <div class="fade-up lg:order-1">
-            <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 14px;">Coverage Across McAllen</p>
-            <h2 class="font-display text-4xl lg:text-[2.5rem] font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.12;">
-              Home Services in Every McAllen Neighborhood
-            </h2>
-            <p class="text-muted text-lg mb-6" style="line-height: 1.7;">
-              From one side of town to the other, our team covers all of McAllen. Here is where McAllen homeowners find us most.
-            </p>
-            <!-- CITY-SWAP: local-anchors — replace highways/neighborhoods/landmarks -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">McAllen &amp; central neighborhoods</div>
-                  <p class="text-sm" style="color: var(--color-muted); line-height: 1.6;">Our home turf — jobs in central McAllen near [Landmark] are usually same-day.</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Downtown McAllen</div>
-                  <p class="text-sm" style="color: var(--color-muted); line-height: 1.6;">Homes and businesses across downtown McAllen, handled on-site.</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">The [Highway] corridor</div>
-                  <p class="text-sm" style="color: var(--color-muted); line-height: 1.6;">Quick to reach along the [Highway] — we cover the busy McAllen corridors.</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Out toward [Landmark]</div>
-                  <p class="text-sm" style="color: var(--color-muted); line-height: 1.6;">Out toward [Landmark] and the edge of town, same fast turnaround.</p>
-                </div>
-              </div>
-            </div>
-            <!-- END CITY-SWAP: local-anchors -->
-          </div>
-
-          <!-- Photo right -->
-          <div class="fade-up lg:order-2">
-            <div class="photo-frame">
-              <img src="https://placehold.co/1200x900" alt="Home services in McAllen by Your Business Name" loading="lazy" />
-            </div>
-          </div>
-
+        <div class="text-center mb-12 fade-up">
+          <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
+          <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-4" style="letter-spacing: -0.03em;">
+            What We Handle for McAllen
+          </h2>
+          <p class="text-muted text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
+            Four services in one office, which means one trip instead of three.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-4xl mx-auto fade-up" style="transition-delay: 0.06s;">
+          <a href="/services/income-tax-preparation.html" class="service-card block text-center">
+            <h3 class="font-display font-bold text-white text-xl mb-2">Income Tax Preparation</h3>
+            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Personal and business returns filed by e-file, with refund advance options handled in person.</p>
+            <span class="link-arrow">Learn more
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+            </span>
+          </a>
+          <a href="/services/credit-repair.html" class="service-card block text-center">
+            <h3 class="font-display font-bold text-white text-xl mb-2">Credit Repair</h3>
+            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Late payments, collections, charge-offs and hard inquiries — we work to get them off your report.</p>
+            <span class="link-arrow">Learn more
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+            </span>
+          </a>
+          <a href="/services/insurance.html" class="service-card block text-center">
+            <h3 class="font-display font-bold text-white text-xl mb-2">Insurance</h3>
+            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Bring the policy you already have and let us help you find the right coverage for your situation.</p>
+            <span class="link-arrow">Learn more
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+            </span>
+          </a>
+          <a href="/services/notary-public.html" class="service-card block text-center">
+            <h3 class="font-display font-bold text-white text-xl mb-2">Certified Notary Public</h3>
+            <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Affidavits, bills of sale, wills, trusts and court documents — notarized while you wait.</p>
+            <span class="link-arrow">Learn more
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+            </span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- SECTION: why-us -->
-    <!-- CITY-SWAP: why-city — replace the "why McAllen chooses us" angle -->
-    <section id="why-us" class="dark-section atmo py-24" aria-label="Why McAllen chooses Your Business Name">
+    <!-- CITY-SWAP: local-anchors
+         Every place name below is verified, not asserted:
+         · Interstate 2 / US-83 (Expressway 83) runs east-west through McAllen
+         · La Plaza Mall, 2200 S 10th St — at 10th Street and I-2
+         · 10th Street (SH 336), Ware Road and Nolana Avenue are major city corridors
+         · McAllen Convention Center sits at S Ware Rd & W Expressway 83
+         · 17th Street Entertainment District, McAllen 78501
+         · McAllen Heritage Center, 301 S Main St (downtown)
+         · San Juan is ~5 miles / ~7 minutes east, with Pharr as the halfway point
+         Sources checked before writing; nothing here is invented. -->
+    <section class="dark-section py-24" aria-label="Getting here from McAllen">
+      <div class="max-w-6xl mx-auto px-5">
+        <div class="grid lg:grid-cols-2 gap-14 items-center">
+          <div class="fade-up order-2 lg:order-1">
+            <!-- City pages get exactly ONE body photo per the CLAUDE.md photo tier. -->
+            <div class="photo-frame">
+              <img src="https://placehold.co/1200x900" alt="Expressway 83 corridor between McAllen and the Loyalty Pro Services office in San Juan, TX" loading="lazy" />
+            </div>
+          </div>
+          <div class="fade-up order-1 lg:order-2" style="transition-delay: 0.1s;">
+            <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px;">Finding Us</p>
+            <h2 class="font-display text-4xl lg:text-[2.5rem] font-bold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.12;">
+              One Road, Straight Through
+            </h2>
+            <p class="text-muted text-lg mb-5" style="line-height: 1.7;">
+              Expressway 83 — Interstate 2 — runs the length of McAllen and keeps going east. Whether you get on near La Plaza Mall at 10th Street, come down Ware Road past the Convention Center, or cut over from Nolana, it is the same road out to us.
+            </p>
+            <p class="text-muted text-lg mb-7" style="line-height: 1.7;">
+              Five miles and about seven minutes later, with Pharr in between, you are at 200 W Expressway 83, Suite D in San Juan. Closer than crossing McAllen at five o'clock.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3">
+              <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted-light); line-height: 1.6;">
+                <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                From 10th St &amp; I-2
+              </div>
+              <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted-light); line-height: 1.6;">
+                <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                From Ware Rd &amp; Expressway 83
+              </div>
+              <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted-light); line-height: 1.6;">
+                <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                From Nolana Ave
+              </div>
+              <div class="flex items-start gap-2.5 text-sm" style="color: var(--color-muted-light); line-height: 1.6;">
+                <svg class="mt-0.5 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                From downtown &amp; Main St
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END CITY-SWAP: local-anchors -->
+
+    <div class="divider"></div>
+
+    <!-- CITY-SWAP: why-city -->
+    <section class="section-mid atmo wash-ember-tl py-24" aria-label="Why McAllen residents choose Loyalty Pro Services">
       <div class="max-w-4xl mx-auto px-5">
-        <div class="text-center mb-10 fade-up">
+        <div class="text-center mb-12 fade-up">
           <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-          <h2 class="font-display text-4xl font-bold text-white mb-4" style="letter-spacing: -0.03em; line-height: 1.1;">
-            Why McAllen Chooses Your Business Name
+          <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent-deep); margin-bottom: 14px;">Why McAllen Chooses Us</p>
+          <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-4" style="letter-spacing: -0.03em;">
+            Still Here in July
           </h2>
           <p class="text-muted text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
-            Your Business Name was built on honesty, attention to detail, and dedication. Every job gets the same care — the kind that keeps McAllen coming back.
+            In a city this size, the question is not who can file your return. It is who is going to pick up the phone in August.
           </p>
         </div>
-        <div class="grid sm:grid-cols-2 gap-x-10 gap-y-5 max-w-3xl mx-auto fade-up">
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Service You Can Trust</div>
-                  <p class="text-sm" style="color: var(--color-muted-light); line-height: 1.6;">You deal with the same team every time — the people McAllen homeowners count on.</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Straight Answers</div>
-                  <p class="text-sm" style="color: var(--color-muted-light); line-height: 1.6;">Our team explains what your home needs and why — no upsell, no runaround.</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Fair, Honest Pricing</div>
-                  <p class="text-sm" style="color: var(--color-muted-light); line-height: 1.6;">You get your price before any work starts — no hidden fees, no surprises.</p>
-                </div>
-              </div>
-              <div class="flex items-start gap-3">
-                <svg class="mt-1 flex-shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                <div>
-                  <div class="font-display font-bold text-white text-sm mb-0.5">Quick Response</div>
-                  <p class="text-sm" style="color: var(--color-muted-light); line-height: 1.6;">Same-day service across McAllen, with a clear step-by-step from our team.</p>
-                </div>
-              </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 fade-up" style="transition-delay: 0.06s;">
+          <div class="service-card text-center">
+            <h3 class="font-display font-bold text-white text-xl mb-2">Open All Year</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">Monday through Saturday, 9 to 5, every month — not just January through April. Your file does not go into storage in May.</p>
+          </div>
+          <div class="service-card text-center">
+            <h3 class="font-display font-bold text-white text-xl mb-2">The Same People</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">You come back to the person who handled it, at the same address. No call centre, no ticket number, no starting the story over.</p>
+          </div>
+          <div class="service-card text-center">
+            <h3 class="font-display font-bold text-white text-xl mb-2">Four Things, One Trip</h3>
+            <p class="text-muted text-sm" style="line-height: 1.7;">Taxes, credit, insurance and notary under one roof. Worth the five miles when it saves you three separate errands.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -867,98 +866,66 @@
 
     <div class="divider"></div>
 
-    <!-- OPTIONAL MODULE: Insurance carrier row — delete this entire block if not used by this client -->
-    <!--
-    <section id="insurance" class="dark-section py-20" aria-label="Insurance for home services in McAllen">
-      <div class="max-w-6xl mx-auto px-5">
-        <div class="grid lg:grid-cols-2 gap-14 items-center">
-          <div class="fade-up">
-            <div class="section-title-accent mb-3"></div>
-            <h2 class="font-display text-4xl font-bold text-white mb-6" style="letter-spacing: -0.03em; line-height: 1.1;">
-              Insurance in McAllen
-            </h2>
-            <p class="text-muted text-lg mb-5" style="line-height: 1.7;">
-              If your project is covered by your insurance, there is a good chance much of the cost is already taken care of. Your Business Name helps McAllen homeowners make sense of what their policy covers — and what it doesn't — before any work begins.
-            </p>
-            <p class="text-muted text-lg mb-8" style="line-height: 1.7;">
-              We work directly with your insurance carrier, so you are not stuck sorting out the paperwork alone. We tell you your out-of-pocket cost upfront, before any work starts. Not sure if you are covered? Call and we will check it together.
-            </p>
-            <a href="tel:+15550000000" class="btn-primary text-base px-7 py-4">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              Check Your Coverage — (555) 000-0000
-            </a>
-          </div>
-          <div class="fade-up">
-            <p class="text-muted text-sm font-semibold uppercase tracking-widest mb-5">We Work Directly With These Carriers</p>
-            <div class="flex flex-wrap gap-3">
-              <span class="insurer-pill">Allstate</span>
-              <span class="insurer-pill">USAA</span>
-              <span class="insurer-pill">Geico</span>
-              <span class="insurer-pill">Nationwide</span>
-              <span class="insurer-pill">Progressive</span>
-              <span class="insurer-pill">Liberty Mutual</span>
-              <span class="insurer-pill">Farmers Insurance</span>
-              <span class="insurer-pill">Assurance</span>
-            </div>
-            <p class="text-muted text-sm mt-5" style="line-height: 1.7;">Don't see your carrier? Call <a href="tel:+15550000000" class="text-white font-semibold hover:opacity-80 transition-opacity">(555) 000-0000</a> and we'll check your coverage together.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-    -->
-    <!-- END OPTIONAL MODULE: Insurance carrier row -->
-
-    <!-- SECTION: faq -->
-    <!-- CITY-SWAP: faq — replace city-scoped FAQ Q&As and areaServed field -->
-    <section id="faq" class="section-mid atmo wash-navy-bl py-24" aria-label="McAllen home services FAQ">
+    <!-- CITY-SWAP: faq — 5 city-scoped Q&As (CLAUDE.md minimum is 4) -->
+    <section class="section-dark atmo wash-ember-tl py-24" aria-label="McAllen FAQ">
       <div class="max-w-4xl mx-auto px-5">
         <div class="text-center mb-12 fade-up">
           <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-          <h2 class="font-display text-4xl font-bold text-white mb-4" style="letter-spacing: -0.03em; line-height: 1.1;">
-            Common Questions About Home Services in McAllen
+          <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent-deep); margin-bottom: 14px;">Good to Know</p>
+          <h2 class="font-display text-4xl lg:text-5xl font-bold text-white mb-4" style="letter-spacing: -0.03em;">
+            Questions From McAllen
           </h2>
         </div>
 
-        <div class="space-y-4 fade-up">
+        <div class="space-y-4 fade-up" style="transition-delay: 0.06s;">
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);" open>
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              Do you come to me in McAllen?
-              <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              Where do I go if I'm coming from McAllen?
+              <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Yes. Our team runs mobile service across all of McAllen, so most jobs happen at your home, office, or wherever works for you. Prefer to reach us another way? Just call and we'll sort it out.</div>
+              <div class="pt-4">The office is at 200 W Expressway 83, Suite D in San Juan — about five miles east of McAllen, roughly a seven-minute drive with Pharr in between. Stay on Expressway 83 heading east and you will run straight into us.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              How fast can you get to my McAllen job?
-              <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              Do I have to drive out to San Juan, or can we start from McAllen?
+              <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Most McAllen jobs are same-day. Call in the morning and we can usually take care of it by that afternoon, depending on what the job needs.</div>
+              <div class="pt-4">Most things can start remotely. Call (956) 377-2061 or send a WhatsApp message and we will tell you what to gather before you make the trip. Tax returns and credit files can move a long way by phone. Notarization is the exception — that one has to be done in person.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              How much will the job cost?
-              <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              Are you open outside of tax season?
+              <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Every job is quoted up front. We look at what you need, explain your options, and give you a clear price before any work begins — no surprises after the fact.</div>
+              <div class="pt-4">Yes. We are open Monday through Saturday, 9:00 AM to 5:00 PM, year round. If an IRS letter lands in July or a credit dispute needs following up in October, the same office is still here and so are the people who handled your file.</div>
             </div>
           </details>
 
           <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
             <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
-              My problem seems small — should I wait?
-              <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              Do I need an appointment?
+              <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </summary>
             <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
-              <div class="pt-4">Usually not. Small problems tend to get bigger — and more expensive — the longer they wait. Most jobs are quick and quoted upfront, so it's worth calling early.</div>
+              <div class="pt-4">No. Walk-ins are welcome six days a week. If you are driving in from the north side of McAllen and want to be certain someone is free when you arrive, call ahead and we will hold a time.</div>
+            </div>
+          </details>
+
+          <details class="rounded-2xl border overflow-hidden" style="border-color: rgba(var(--color-dark-rgb), 0.09); background: var(--color-bg);">
+            <summary class="flex items-center justify-between gap-4 px-7 py-5 cursor-pointer select-none list-none font-display font-bold text-lg" style="color: var(--color-ink);">
+              What do you handle for McAllen clients?
+              <svg class="faq-chevron flex-shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-deep)" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="px-7 pb-6 text-sm" style="color: var(--color-muted); line-height: 1.75; border-top: 1px solid rgba(var(--color-dark-rgb), 0.06);">
+              <div class="pt-4">The same four services we handle for everyone: income tax preparation for personal and business returns, credit repair, insurance, and certified notary public work. All four are under one roof, so a tax visit and a notarization can happen in the same trip.</div>
             </div>
           </details>
 
@@ -969,63 +936,61 @@
 
     <div class="divider"></div>
 
-    <!-- SECTION: final-cta -->
-    <!-- Standard pattern: cta-background.jpg + dark overlay + gradient layers -->
-    <section class="dark-section relative py-24 overflow-hidden" aria-label="Get home services in McAllen today">
+    <!-- SHARED — final CTA, identical pattern to the service pages -->
+    <section class="dark-section relative py-24 overflow-hidden" aria-label="Visit us from McAllen">
       <!-- OFF-LIMITS: cta-background — dedicated named file only, never a content photo -->
-      <div class="absolute inset-0" style="background: url('https://placehold.co/1920x1080') center center / cover no-repeat;"></div>
+      <div class="absolute inset-0" style="background: url('/brand_assets/cta-background.png') center center / cover no-repeat;"></div>
       <div class="absolute inset-0" style="background: rgba(var(--color-dark-rgb), 0.62);"></div>
       <div class="dark-cta-ramp"></div>
       <div class="absolute inset-0" style="background: radial-gradient(ellipse 70% 80% at 50% 40%, rgba(var(--color-dark-rgb), 0.44) 0%, transparent 65%);"></div>
       <div class="absolute inset-0" style="background: radial-gradient(ellipse 50% 45% at 0% 100%, rgba(var(--color-accent-deep-rgb), 0.16) 0%, transparent 55%);"></div>
-      <div class="absolute inset-0" style="background: radial-gradient(ellipse 50% 45% at 100% 100%, rgba(var(--color-accent-deep-rgb), 0.12) 0%, transparent 55%);"></div>
       <div class="absolute inset-0" style="background: radial-gradient(ellipse 45% 35% at 50% 78%, rgba(var(--color-accent-rgb), 0.12) 0%, transparent 55%);"></div>
       <div class="absolute inset-0" style="background: radial-gradient(ellipse 120% 110% at 50% 50%, transparent 35%, rgba(0,0,0,0.36) 100%); pointer-events: none;"></div>
 
       <div class="relative z-10 max-w-3xl mx-auto px-5 text-center fade-up">
         <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
         <h2 class="font-display text-4xl lg:text-5xl font-extrabold text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.1;">
-          Need Home Services in McAllen?<br /><span style="color: var(--color-accent-bright);">Call Your Business Name Today.</span>
+          Head East on 83.<br /><span style="color: var(--color-accent-bright);">We're Open Till Five.</span>
         </h2>
         <p class="text-muted text-lg mb-10 max-w-xl mx-auto" style="line-height: 1.7;">
-          Same-day service, mobile to your door, and every job handled by our own crew. Our team covers all of McAllen and the [Region]. Call now or fill out the quote form and we'll reach out fast.
+          200 W Expressway 83, Suite D, San Juan — Monday through Saturday, 9 to 5. Call or send a WhatsApp message first if you want us expecting you.
         </p>
-        <div class="flex flex-wrap gap-4 justify-center mb-10">
-          <a href="tel:+15550000000" class="btn-primary text-base px-8 py-4">
+        <div class="flex flex-wrap gap-4 justify-center">
+          <a href="tel:+19563772061" class="btn-primary text-base px-8 py-4">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call Now — (555) 000-0000
+            Call (956) 377-2061
           </a>
-          <a href="/#contact" class="btn-outline text-base px-8 py-4">
-            Get a Free Quote
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+          <a href="https://wa.me/19563779097" class="btn-outline text-base px-8 py-4" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Message on WhatsApp
           </a>
         </div>
-        <div class="flex flex-wrap items-center justify-center gap-5">
-          <span class="flex items-center gap-1.5 text-muted text-sm">
+        <!-- Pills sit on the cta-background photo — near-white, per the flagship fix. -->
+        <div class="flex flex-wrap items-center justify-center gap-5 mt-10">
+          <span class="flex items-center gap-1.5 text-sm" style="color: rgba(255,255,255,0.88);">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Free estimates
+            ~7 minutes from McAllen
           </span>
           <span style="color: rgba(255,255,255,0.20);">·</span>
-          <span class="flex items-center gap-1.5 text-muted text-sm">
+          <span class="flex items-center gap-1.5 text-sm" style="color: rgba(255,255,255,0.88);">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Fair, honest pricing
+            Walk-ins welcome
           </span>
           <span style="color: rgba(255,255,255,0.20);">·</span>
-          <span class="flex items-center gap-1.5 text-muted text-sm">
+          <span class="flex items-center gap-1.5 text-sm" style="color: rgba(255,255,255,0.88);">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Mobile service
+            Open year round
           </span>
           <span style="color: rgba(255,255,255,0.20);">·</span>
-          <span class="flex items-center gap-1.5 text-muted text-sm">
+          <span class="flex items-center gap-1.5 text-sm" style="color: rgba(255,255,255,0.88);">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Same-day availability
+            Mon–Sat, 9–5
           </span>
         </div>
       </div>
     </section>
 
   </main>
-
   <!-- ============================================================
        FOOTER
   ============================================================ -->
@@ -1035,32 +1000,43 @@
 
         <!-- Brand -->
         <div class="col-span-2 md:col-span-1">
-          <!-- LOGO PLACEHOLDER — swap the <span> for <img class="footer-logo" ...>; height comes from --footer-logo-height in brand.css -->
-          <a href="/" class="flex items-center mb-2" aria-label="Your Business Name home">
-            <span class="footer-wordmark">Your Business Name</span>
+          <!-- LOGO TEMP: CSS filter applied — swap for white-reversed variant from Luciano when received -->
+          <a href="/" class="flex items-center mb-2" aria-label="Loyalty Pro Services home">
+            <img class="footer-logo" src="/brand_assets/logo.png" alt="Loyalty Pro Services" />
           </a>
-          <p style="font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px; opacity: 0.85;">Trusted Local Home Services</p>
-          <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Professional home services you can count on — serving [City] and the surrounding [Region].</p>
+          <p style="font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--color-accent-bright); margin-bottom: 14px; opacity: 0.85;">Giving a hand to help YOU move forward!</p>
+          <p class="text-muted text-sm mb-5" style="line-height: 1.7;">Income tax preparation, credit repair, insurance, and certified notary services — serving San Juan and the Rio Grande Valley.</p>
           <div class="space-y-2">
-            <a href="tel:+15550000000" class="flex items-center gap-2 text-white text-sm font-medium hover:opacity-80 transition-opacity duration-150">
+            <a href="tel:+19563772061" class="flex items-center gap-2 text-white text-sm font-medium hover:opacity-80 transition-opacity duration-150">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              (555) 000-0000
+              (956) 377-2061
             </a>
-            <a href="mailto:hello@yourbusiness.com" class="flex items-center gap-2 text-muted text-sm hover:text-white transition-colors duration-150">
+            <a href="https://wa.me/19563779097" target="_blank" rel="noopener" class="flex items-center gap-2 text-muted text-sm hover:text-white transition-colors duration-150">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              WhatsApp us
+            </a>
+            <a href="mailto:loyaltycreditrepair@aol.com" class="flex items-center gap-2 text-muted text-sm hover:text-white transition-colors duration-150">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              hello@yourbusiness.com
+              loyaltycreditrepair@aol.com
+            </a>
+            <a href="https://www.facebook.com/profile.php?id=100063535204012" target="_blank" rel="noopener" class="flex items-center gap-2 text-muted text-sm hover:text-white transition-colors duration-150">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-bright)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              Facebook
             </a>
           </div>
+          <p class="text-muted text-xs mt-5" style="line-height: 1.6;">
+            200 W Expressway 83, Suite D<br />San Juan, TX 78589<br />Mon–Sat, 9:00 AM – 5:00 PM
+          </p>
         </div>
 
         <!-- Services -->
         <div>
           <h2 class="font-display font-bold text-white text-sm uppercase tracking-widest mb-4">Services</h2>
           <ul class="space-y-2.5">
-            <li><a href="/services/income-tax-preparation.html"       class="text-muted text-sm hover:text-white transition-colors duration-150">Income Tax Preparation</a></li>
-            <li><a href="/services/credit-repair.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Credit Repair</a></li>
-            <li><a href="/services/insurance.html"        class="text-muted text-sm hover:text-white transition-colors duration-150">Insurance</a></li>
-            <li><a href="/services/notary-public.html"    class="text-muted text-sm hover:text-white transition-colors duration-150">Certified Notary Public</a></li>
+            <li><a href="/services/income-tax-preparation.html"        class="text-muted text-sm hover:text-white transition-colors duration-150">Income Tax Preparation</a></li>
+            <li><a href="/services/credit-repair.html"  class="text-muted text-sm hover:text-white transition-colors duration-150">Credit Repair</a></li>
+            <li><a href="/services/insurance.html"         class="text-muted text-sm hover:text-white transition-colors duration-150">Insurance</a></li>
+            <li><a href="/services/notary-public.html"     class="text-muted text-sm hover:text-white transition-colors duration-150">Certified Notary Public</a></li>
           </ul>
         </div>
 
@@ -1069,11 +1045,9 @@
           <h2 class="font-display font-bold text-white text-sm uppercase tracking-widest mb-4">Company</h2>
           <ul class="space-y-2.5">
             <li><a href="/about.html"   class="text-muted text-sm hover:text-white transition-colors duration-150">About Us</a></li>
-            <!-- OPTIONAL MODULE LINK (footer, #reviews): re-enable with the Review widget module: <li><a href="/#reviews"      class="text-muted text-sm hover:text-white transition-colors duration-150">Reviews</a></li> -->
-            <!-- OPTIONAL MODULE LINK (footer, #insurance): re-enable with the Insurance module: <li><a href="/#insurance"    class="text-muted text-sm hover:text-white transition-colors duration-150">Insurance Partners</a></li> -->
             <li><a href="/#service-area" class="text-muted text-sm hover:text-white transition-colors duration-150">Service Areas</a></li>
             <li><a href="/#contact"      class="text-muted text-sm hover:text-white transition-colors duration-150">Contact</a></li>
-            <li><a href="#"              class="text-muted text-sm hover:text-white transition-colors duration-150">Privacy Policy</a></li>
+            <li><a href="#"             class="text-muted text-sm hover:text-white transition-colors duration-150">Privacy Policy</a></li>
           </ul>
         </div>
 
@@ -1081,8 +1055,8 @@
         <div>
           <h2 class="font-display font-bold text-white text-sm uppercase tracking-widest mb-4">Areas We Serve</h2>
           <ul class="space-y-2.5">
-            <li><a href="/areas/san-juan.html" class="text-muted text-sm hover:text-white transition-colors duration-150">[City]</a></li>
-            <li><a href="/areas/pharr.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Pharr</a></li>
+            <li><a href="/areas/san-juan.html" class="text-muted text-sm hover:text-white transition-colors duration-150">San Juan</a></li>
+            <li><a href="/areas/alamo.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Alamo</a></li>
             <li><a href="/areas/mcallen.html" class="text-muted text-sm hover:text-white transition-colors duration-150">McAllen</a></li>
             <li><a href="/areas/edinburg.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Edinburg</a></li>
             <li><a href="/areas/mission.html" class="text-muted text-sm hover:text-white transition-colors duration-150">Mission</a></li>
@@ -1095,7 +1069,8 @@
 
       <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
         <p class="text-muted text-xs text-center sm:text-left">
-          © 2026 Your Business Name. All rights reserved. Serving [City] &amp; the [Region], [ST].
+          © 2026 Loyalty Pro Services LLC. All rights reserved. Serving San Juan &amp; the Rio Grande Valley, TX.<br />
+          <span style="opacity: 0.75;">Loyalty Insurance, Credit Repair, Income Tax &amp; Notary Public Services LLC</span>
         </p>
         <div class="flex items-center gap-4">
           <a href="#" class="text-xs text-muted hover:text-white transition-colors duration-150">Privacy Policy</a>
@@ -1107,13 +1082,11 @@
   </footer>
 
   <script>
-    /* ── Sticky nav scrolled state ── */
     const navbar = document.getElementById('navbar');
     window.addEventListener('scroll', () => {
       navbar.classList.toggle('scrolled', window.scrollY > 10);
     }, { passive: true });
 
-    /* ── Mobile hamburger toggle ── */
     const hamburger = document.getElementById('hamburger');
     const mobileMenu = document.getElementById('mobile-menu');
     hamburger.addEventListener('click', () => {
@@ -1135,7 +1108,6 @@
       }
     });
 
-    /* ── Scroll-triggered fade-up ── */
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -1147,9 +1119,15 @@
     document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
   </script>
 
-  <!-- GHL CHAT WIDGET SCRIPT GOES HERE -->
+  <!-- GHL CHAT WIDGET SCRIPT — widget id 6a6a030d4f917f065623bf84 -->
+  <script src="https://widgets.leadconnectorhq.com/loader.js"
+    data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+    data-widget-id="6a6a030d4f917f065623bf84"></script>
 
-  <!-- GHL EXTERNAL TRACKING SCRIPT GOES HERE -->
+  <!-- GHL EXTERNAL TRACKING SCRIPT GOES HERE — still [NEEDS INPUT], the last outstanding GHL item -->
+
+  <!-- GHL FORM EMBED SCRIPT — not needed on service pages: the GHL contact form lives on
+       the homepage contact section, and every CTA here routes to phone or WhatsApp. -->
 
 </body>
 </html>
