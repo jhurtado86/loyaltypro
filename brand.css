@@ -80,3 +80,12 @@
 }
 .photo-frame--portrait { aspect-ratio: 3 / 4; }
 .photo-frame--portrait > img { object-position: center top; }
+
+/* --contain: for artwork/documents that must not be cropped (seals, certificates).
+   Keeps the sitewide 4/3 container; fits the whole graphic inside it instead of
+   filling. White plate so art already on a white background has no visible seam. */
+.photo-frame--contain { background: #FFFFFF; }
+.photo-frame--contain > img {
+  object-fit: contain;
+  padding: 6%;
+}
