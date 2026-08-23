@@ -331,9 +331,26 @@ rule. No cannibalization risk between these four — each targets a different se
     DO NOT write coverage claims, carrier names, or outcome promises until confirmed.]
   - Slug: `insurance`
 
-- **Standard:** Certified Notary Public
-  - Affidavits, jurats, oaths of affirmation, bill of sale, custody & guardianship
-    agreements, wills, trusts, court documents, and more
+- **Standard:** Certified Notary Public — **SCOPE WIDENED 2026-08-23** (client-confirmed;
+  page rebuilt to match). This is a full-service notary and DOCUMENT OFFICE, not a
+  signatures-only desk. Never "correct" the page back to the old affidavits/wills-only scope.
+  - **Document notarization & preparation:** affidavits, acknowledgements, jurats,
+    certified copies, bills of sale, title transfer forms, warranty deeds, wills,
+    guardianship authorizations, school letters, address verification forms,
+    employment contracts
+  - **Translations & apostilles:** document translations + apostille requests handled
+    via the Texas Secretary of State, for documents used internationally
+  - **Business services:** LLC & DBA formation, EIN registration, and sales tax setup
+    with the Texas State Comptroller — ALWAYS framed as "we prepare and file the
+    paperwork," never legal or tax advice; entity-structure choice is routed to an
+    attorney or tax professional
+  - **Mobile notary — THE page differentiator; hero leads with it:** appointments to
+    homes, hospitals, nursing facilities, offices, and detention facilities across
+    the RGV (all seven cities)
+  - Page state: Service schema carries **13 offer-catalog sub-services**; FAQ has
+    **11 Q&As**, visible accordion mirroring the FAQPage JSON-LD 1:1. The legal-role
+    disclaimer (notary verifies identity and witnesses signatures; cannot advise which
+    document you need — see an attorney) is preserved throughout — keep it.
   - Slug: `notary-public`
 
 - **Folded-in sub-services (sections/FAQ, not their own pages):**
@@ -448,6 +465,16 @@ implementation.
   - Court Document Notarization
   - Custody & Guardianship Agreements
   - Bill of Sale Notarization
+  - Mobile Notary Service
+  - Apostille Service
+  - Document Translations
+  - Document Preparation
+  - Certified Copies
+  - Warranty Deed Notarization
+  - Title Transfer Notarization
+  - LLC & DBA Formation Filing
+  - EIN Registration
+  - Sales Tax Permit Setup
 - [NEEDS INPUT — confirm which recommended services Luciano adds to GBP before writing copy for those pages]
 
 ---
