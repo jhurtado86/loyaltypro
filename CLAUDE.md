@@ -273,8 +273,8 @@ Every field is confirmed from onboarding or flagged `[NEEDS INPUT]`. Nothing inf
   Unattributed testimonials are never published. `aggregateRating` + on-site widget:
   [DECIDE — item 4].
 - **Price range:** Credit Repair starting at $99 (client-published). Tax Refund Advance
-  up to $7,000 (client-published). Full JSON-LD `priceRange` [NEEDS INPUT — confirm with
-  Luciano].
+  up to $9,000 with $0 up front (client-published; raised from $7,000 on 2026-08-23).
+  Full JSON-LD `priceRange` [NEEDS INPUT — confirm with Luciano].
 
 ### Key operational facts — (must be accurate everywhere once filled)
 - **Service model:** Walk-in + appointment + phone/remote — all three confirmed
@@ -285,15 +285,17 @@ Every field is confirmed from onboarding or flagged `[NEEDS INPUT]`. Nothing inf
 - **WhatsApp as CTA:** Confirmed primary contact channel for the RGV market. Include
   WhatsApp button as a secondary CTA sitewide alongside the primary phone/form CTA.
 - **Bilingual market note:** RGV is heavily Spanish-speaking. [DECIDE — item 9]
-- **Tax Refund Advance:** Up to $7,000, approved in minutes, in-person. Fold into the
-  Income Tax Preparation page as a section — not a standalone page. No APR, fees, or
-  approval criteria published until confirmed.
+- **Tax Refund Advance:** Up to $9,000 with $0 up front, approved in minutes, in-person.
+  Promotional advance loans starting January 2; restrictions may apply (all
+  client-published). Fold into the Income Tax Preparation page as a section — not a
+  standalone page. No APR, fees, or approval criteria published beyond these until
+  confirmed.
 - **Credit Repair results claim:** "Results as little as 30–45 days" — client's own
   published claim. Safe to reference; always frame as "results as little as 30–45 days"
   and append "results may vary." Never write "guaranteed."
 - **Confirmed differentiators:** Results in 30–45 days; starting at $99 for credit
-  repair; walk-in + remote + WhatsApp access; Tax Refund Advance up to $7,000; e-file
-  system for maximum refund; Certified Notary Public on staff
+  repair; walk-in + remote + WhatsApp access; Tax Refund Advance up to $9,000 with $0
+  up front; e-file system for maximum refund; Certified Notary Public on staff
 
 ### Hours — (for `openingHoursSpecification`)
 - Monday–Saturday: 9:00 AM – 5:00 PM
@@ -312,10 +314,24 @@ genuinely needs more/fewer.
 **This client has 4 distinct service categories. Flexing to 4 service pages per FROZEN
 rule. No cannibalization risk between these four — each targets a different search intent.**
 
-- **Flagship (highest volume + call volume):** Income Tax Preparation
+- **Flagship (highest volume + call volume):** Income Tax Preparation — **SCOPE EXPANDED
+  2026-08-23** (client-confirmed; page updated to match). Never trim the page back to
+  personal/business-only.
   - Personal & business income tax prep via e-file system, maximum refund focus
-  - Tax Refund Advance (up to $7,000, in-person, approved in minutes) — section within page
+  - **Full tax services list (all client-confirmed, all on the page):** Individual Income
+    Taxes · Corporation Taxes · Partnership Taxes · Schedule C (Self-Employed) · K-1
+    Forms · 1040X Amendments · ITIN Applications · Small Business Bookkeeping & Binder
+    Structure · 1099-NEC & W-2 E-File Assistance · Prior Year Tax Filing · Year-Round
+    Bond Assistance
+  - ⚠️ **"Year-Round Bond Assistance" is name-only.** [NEEDS INPUT — descriptor from
+    Luciano before any copy is written about what it is.] It appears on the page and in
+    the offer catalog as a bare name; do not invent a description.
+  - Tax Refund Advance (up to $9,000, $0 up front, in-person, approved in minutes;
+    promotional advance loans starting January 2, restrictions may apply) — section
+    within page
   - Taxpayer Document Checklist — section or FAQ within page
+  - Page state: Service schema carries **17 offer-catalog sub-services**; FAQ has
+    **11 Q&As**, visible accordion mirroring the FAQPage JSON-LD 1:1.
   - Slug: `income-tax-preparation`
 
 - **Secondary push (differentiator / strongest market presence):** Credit Repair
@@ -718,9 +734,11 @@ Freeze anything that must never drift:
 - **Testimonials/reviews:** 33 Facebook reviews at 100% recommend are confirmed and
   public. Reference the count and rating only if the GHL widget is wired. No verbatim
   quotes without attribution. No made-up testimonials ever.
-- **Tax Refund Advance framing:** "Tax Refund Advance up to $7,000 — get approved in
-  minutes" — client-published, safe to use. No APR, fees, or approval conditions until
-  confirmed.
+- **Tax Refund Advance framing:** "Tax Refund Advance up to $9,000 with $0 up front —
+  get approved in minutes" — client-published, safe to use. Promotional detail (locked
+  wording, client-published): "Promotional advance loans starting January 2 · Approval
+  in minutes · Restrictions may apply." No APR, fees, or approval conditions beyond
+  these until confirmed.
 - **Credit repair pricing:** "Starting at $99" — client-published, safe to use. No other
   pricing until confirmed.
 - **Credit repair results:** Always "results as little as 30–45 days" + "results may
@@ -734,8 +752,9 @@ Freeze anything that must never drift:
 - No invented facts; confirm before filling any `[NEEDS INPUT]`.
 - No price / range / "starting at" unless explicitly confirmed here — route pricing intent
   to the quote CTA (applies to copy, FAQ, AND JSON-LD Offer blocks). **Exception:**
-  "$99 credit repair starting price" and "Tax Refund Advance up to $7,000" are both
-  client-published and may be used with the locked framing above.
+  "$99 credit repair starting price" and "Tax Refund Advance up to $9,000 with $0 up
+  front" (plus its promotional-loans detail) are all client-published and may be used
+  with the locked framing above.
 - No insurance coverage-outcome claims.
 - No relationship claim without written confirmation.
 - No review widgets/stars/counts/`aggregateRating` until GHL widget is confirmed and wired.
